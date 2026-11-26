@@ -1,7 +1,7 @@
-import type { Session, SessionSummary, StudySetId } from './model'
-import { periodBounds } from './resultsPeriod'
-import type { Period } from './resultsPeriod'
-import Icon from './Icon'
+import type { Session, SessionSummary, StudySetId } from './model.ts'
+import { periodBounds } from './resultsPeriod.ts'
+import type { Period } from './resultsPeriod.ts'
+import Icon from './Icon.tsx'
 
 export const formatSessionDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })
 const chartDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
@@ -65,9 +65,9 @@ export default function Results({ rows, sources, sourceId, onSource, period, fro
   const invalidRange = period === 'custom' && Boolean(from && through && from > through)
   const visible = invalidRange ? [] : rows.filter(({ session }) => session.finishedAt! >= start && session.finishedAt! < end)
     .sort((a, b) => b.session.finishedAt! - a.session.finishedAt!)
-  const scored = visible.filter(row => row.score.total > 0)
+  const scored = visible.filter(row => row.score.answered > 0)
   const average = scored.length ? Math.round(scored.reduce((sum, row) => sum + row.score.percentage, 0) / scored.length) : null
-  const answered = visible.reduce((sum, row) => sum + Object.keys(row.session.answers).length, 0)
+  const answered = visible.reduce((sum, row) => sum + row.score.answered, 0)
 
   return <>
     <div className="page-heading"><h1>Results</h1></div>
@@ -95,7 +95,7 @@ export default function Results({ rows, sources, sourceId, onSource, period, fro
       <div className="history-metrics">
         <div className="metric-card"><Icon name="checkCircle" /><strong>{visible.length}</strong><span>completed sessions</span></div>
         <div className="metric-card"><Icon name="target" /><strong>{average === null ? '—' : `${average}%`}</strong><span>average score</span></div>
-        <div className="metric-card"><Icon name="book" /><strong>{answered}</strong><span>questions answered</span></div>
+        <div className="metric-card"><Icon name="book" /><strong>{answered}</strong><span>scored answers</span></div>
       </div>
       {scored.length > 0 && <ScoreChart rows={[...scored].reverse()} />}
       <section className="panel history-panel">
@@ -104,7 +104,7 @@ export default function Results({ rows, sources, sourceId, onSource, period, fro
           <span className="history-icon"><Icon name={session.mode === 'practice' ? 'book' : 'flag'} /></span>
           <span><strong>{session.mode === 'practice' ? 'Practice' : 'Mock exam'} · {session.questionIds.length} {session.questionIds.length === 1 ? 'question' : 'questions'}</strong>
             <small>{formatSessionDate.format(session.finishedAt!)}{legacy ? ' · Legacy sample content' : ''}</small></span>
-          <span className="history-score"><strong>{score.total ? `${score.percentage}%` : '—'}</strong><small>{score.total ? `${score.correct} of ${score.total} correct` : 'Not scored'}</small></span>
+          <span className="history-score"><strong>{score.answered ? `${score.percentage}%` : '—'}</strong><small>{score.answered ? `${score.correct} of ${score.answered} correct` : 'No scored answers'}</small></span>
           <Icon name="chevron" />
         </button>)}
       </section>

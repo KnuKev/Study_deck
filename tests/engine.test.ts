@@ -50,7 +50,7 @@ test('elapsed wall time expires a session even if no timer ticks ran while the t
   assert.equal(summarizeSession(expired, QUESTIONS).elapsedSeconds, 900)
 })
 
-test('score counts unanswered questions and finishing is idempotent', () => {
+test('score uses submitted answers while unfinished questions remain neutral and finishing is idempotent', () => {
   const initial = create()
   const answered = answerQuestion(initial, first.id, first.correctOptionId, QUESTIONS, 5_000)
   const finished = finishSession(answered, 'manual', 20_000)
@@ -60,9 +60,11 @@ test('score counts unanswered questions and finishing is idempotent', () => {
   assert.equal(summary.correct, 1)
   assert.equal(summary.answered, 1)
   assert.equal(summary.total, 2)
-  assert.equal(summary.percentage, 50)
+  assert.equal(summary.percentage, 100)
+  assert.equal(summary.incorrect, 0)
+  assert.equal(summary.unanswered, 1)
   assert.equal(summary.elapsedSeconds, 19)
-  assert.equal(summary.topics.reduce((total, topic) => total + topic.total, 0), 2)
+  assert.equal(summary.topics.reduce((total, topic) => total + topic.total, 0), 1)
 })
 
 test('broken source items remain answerable but do not change scores or topic totals', () => {

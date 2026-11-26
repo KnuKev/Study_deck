@@ -11,7 +11,8 @@ I built Study Deck with AI to revise for **IN3050** and **IN3230**, primarily fo
 - **Past exams** defaults to Fall 2024 and Fall 2025. Turn off **Current exam topics only** for complete papers; the 2025 trial is extra practice. Source errors are explained, and ambiguous items are excluded from scores.
 - **Mock exam** in IN3050 defaults to about 50 multiple-choice questions. Lecture slides determine the scope. Lecture 14 Part 2 is excluded; included introduction/Part 1 concepts remain relevant. A dedicated Lecture 7 slide PDF is still missing.
 - In **Syllabus**, use **Practise this topic** or **Summary of this topic**. **Key terms** has short definitions with topic filters. **Slide illustrations** offers visual questions in both courses; select **Enlarge** for a closer view.
-- **Results** shows progress graphs and lets you choose a period. Existing sessions retain their original question records when an item is revised or archived.
+- **Results** shows progress graphs with period filters. Scores use answered, scorable questions; unanswered and unscored items do not count as wrong. Saved results use the same calculation.
+- Every new session draws and shuffles questions again, in both courses and custom decks. Source priorities affect selection; question order is shuffled independently. Original answer alternatives keep their source order.
 
 ## Create and share decks
 

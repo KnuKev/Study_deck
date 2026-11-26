@@ -64,6 +64,23 @@ export function filterQuestions(questions: readonly Question[], courseId: StudyS
   return questions.filter(question => question.courseId === courseId && selected.has(question.topicId))
 }
 
+/** Fresh question order for each new attempt; saved sessions keep their order. */
+export function shuffleQuestionIds(ids: readonly string[], previousIds?: readonly string[]): string[] {
+  const shuffled = [...ids]
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[shuffled[i], shuffled[j]] = [shuffled[j]!, shuffled[i]!]
+  }
+  if (shuffled.length > 1 && previousIds?.length === shuffled.length
+    && shuffled.every((id, i) => id === previousIds[i])) {
+    const i = Math.floor(Math.random() * shuffled.length)
+    const offset = Math.floor(Math.random() * (shuffled.length - 1))
+    const j = offset >= i ? offset + 1 : offset
+    ;[shuffled[i], shuffled[j]] = [shuffled[j]!, shuffled[i]!]
+  }
+  return shuffled
+}
+
 export function createSession(input: { courseId: StudySetId; mode: SessionMode; questionIds: string[]; durationMinutes: number | null; priority?: ReadonlyMap<string, number> }, now = Date.now()): Session {
   const questionIds = [...new Set(input.questionIds)]
   if (!questionIds.length || questionIds.some(id => typeof id !== 'string' || !id)) throw new Error('Choose at least one question.')
@@ -71,10 +88,10 @@ export function createSession(input: { courseId: StudySetId; mode: SessionMode; 
   if (input.durationMinutes !== null && (!Number.isFinite(input.durationMinutes) || input.durationMinutes <= 0 || input.durationMinutes > 1440)) throw new Error('Invalid session duration.')
   // Independent exponential draws rank questions without replacement. Higher weights
   // make a question more likely to appear early when the list is cut to session size.
-  const rankedIds = questionIds.map(id => ({
+  const rankedIds = input.priority ? questionIds.map(id => ({
     id,
     draw: -Math.log(1 - Math.random()) / (input.priority?.get(id) ?? 1),
-  })).sort((a, b) => a.draw - b.draw).map(({ id }) => id)
+  })).sort((a, b) => a.draw - b.draw).map(({ id }) => id) : shuffleQuestionIds(questionIds)
   return { id: crypto.randomUUID(), courseId: input.courseId, mode: input.mode, questionIds: rankedIds, answers: {}, currentIndex: 0, startedAt: now, deadline: input.durationMinutes === null ? null : now + input.durationMinutes * 60_000, finishedAt: null, endReason: null }
 }
 
@@ -98,25 +115,43 @@ export function answerQuestion(session: Session, questionId: string, optionId: s
   return { ...session, answers: { ...session.answers, [questionId]: answerIds(optionId).sort().join(',') } }
 }
 
+export function getAnswerStatus(question: Question, answer?: string): 'correct' | 'incorrect' | 'unanswered' | 'unscored' {
+  if (question.unscored) return 'unscored'
+  if (!answer) return 'unanswered'
+  return answer === question.correctOptionId ? 'correct' : 'incorrect'
+}
+
+export type ReviewSelection = 'incorrect' | 'unanswered'
+export function getReviewQuestionIds(session: Session, questions: readonly Question[], selection: ReviewSelection): string[] {
+  const index = new Map(questions.map(question => [question.id, question]))
+  return session.questionIds.filter(id => {
+    const question = index.get(id)
+    return question && getAnswerStatus(question, session.answers[id]) === selection
+  })
+}
+
 export function summarizeSession(session: Session, questions: readonly Question[], now = Date.now()): SessionSummary {
   const index = new Map(questions.map(question => [question.id, question]))
   const topics = new Map<string, { topicId: string; correct: number; answered: number; total: number }>()
   let correct = 0
   let answered = 0
+  let total = 0
   let unscored = 0
   for (const id of session.questionIds) {
     const question = index.get(id)
     if (!question) continue
     if (question.unscored) { unscored++; continue }
+    total++
+    const status = getAnswerStatus(question, session.answers[id])
+    if (status === 'unanswered') continue
     let topic = topics.get(question.topicId)
     if (!topic) { topic = { topicId: question.topicId, correct: 0, answered: 0, total: 0 }; topics.set(question.topicId, topic) }
     topic.total++
-    if (Object.hasOwn(session.answers, id)) {
-      answered++; topic.answered++
-      if (session.answers[id] === question.correctOptionId) { correct++; topic.correct++ }
-    }
+    answered++; topic.answered++
+    if (status === 'correct') { correct++; topic.correct++ }
   }
-  const total = session.questionIds.length - unscored
   const end = Math.min(session.finishedAt ?? now, session.deadline ?? Infinity)
-  return { correct, answered, total, unscored, percentage: total ? Math.round(correct / total * 100) : 0, elapsedSeconds: Math.max(0, Math.floor((end - session.startedAt) / 1000)), topics: [...topics.values()] }
+  return { correct, incorrect: answered - correct, answered, total, unanswered: total - answered, unscored,
+    percentage: answered ? Math.round(correct / answered * 100) : 0,
+    elapsedSeconds: Math.max(0, Math.floor((end - session.startedAt) / 1000)), topics: [...topics.values()] }
 }

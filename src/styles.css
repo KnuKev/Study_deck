@@ -260,6 +260,8 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 4px; }
 .result-copy h2 { font-size: 25px; margin: 14px 0 9px; }
 .result-copy p { font-size: 12px; color: var(--text-secondary); margin: 0; }
 .result-copy .primary-button { margin-top: 20px; }
+.result-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.result-actions > .primary-button, .result-actions > .secondary-button { margin-top: 0; }
 .topic-results { margin-bottom: 30px; }
 .topic-result-row { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(100px, 1.5fr) 45px; gap: 20px; align-items: center; margin-top: 20px; font-size: 12px; }
 .topic-result-row > span { color: var(--text-secondary); }
@@ -277,7 +279,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 4px; }
 .review-item[open] > summary > .ui-icon { transform: rotate(90deg); }
 .review-marker { display: grid; place-items: center; flex: 0 0 30px; height: 30px; background: var(--danger-soft); color: var(--danger); border-radius: 50%; }
 .review-marker .ui-icon { width: 15px; height: 15px; }
-.review-marker.unscored { background: var(--surface-muted); color: var(--text-secondary); }
+.review-marker.unscored, .review-marker.unanswered { background: var(--surface-muted); color: var(--text-secondary); }
 .review-marker.correct { background: var(--success-soft); color: var(--success); }
 .review-body { padding: 0 25px 22px 66px; }
 .review-body p { font-size: 12px; }

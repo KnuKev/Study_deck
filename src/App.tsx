@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ALL_QUESTIONS, COURSES, QUESTIONS, QUESTION_INDEX, SOURCE_INDEX, SOURCES, LEGACY_TOPICS, DIFFICULTY_LABELS } from './data'
-import { answerIds, answerQuestion, createSession, finishSession, getRemainingSeconds, getOrderedOptions, getPracticePool, requiredAnswerCount, summarizeSession } from './engine'
-import type { QuestionFocus } from './engine'
+import { answerIds, answerQuestion, createSession, finishSession, getRemainingSeconds, getOrderedOptions, getPracticePool, getAnswerStatus, getReviewQuestionIds, shuffleQuestionIds, requiredAnswerCount, summarizeSession } from './engine'
+import type { QuestionFocus, ReviewSelection } from './engine'
 import type { CourseId, Deck, DeckId, Difficulty, Question, Session, StudySetId } from './model'
 import { loadProgress, saveProgress } from './storage'
 import Icon from './Icon'
@@ -236,9 +236,9 @@ export default function App() {
     navigate('practice')
   }
 
-  function start(retry?: Session) {
+  function start(retry?: Session, selection: ReviewSelection = 'incorrect') {
     const sourceDeck = retry ? retry.deck : deck
-    const ids = retry?.questionIds.filter(id => !resultIndex.get(id)?.unscored && retry.answers[id] !== resultIndex.get(id)?.correctOptionId)
+    const ids = retry ? getReviewQuestionIds(retry, questionsFor(retry), selection) : undefined
     const shuffled = createSession({
       courseId: retry?.courseId ?? studySetId,
       mode: retry ? 'practice' : mode,
@@ -248,10 +248,14 @@ export default function App() {
         ? new Map(pool.map(question => [question.id, getPracticePriority(question)]))
         : undefined,
     })
-    const chosenIds = !retry && !deck && !sourceLocked && courseId === 'IN3050'
+    const chosenIds = retry ? shuffled.questionIds : !deck && !sourceLocked && courseId === 'IN3050'
       ? selectExamPractice(pool, shuffled.questionIds, selectedCount)
       : shuffled.questionIds.slice(0, selectedCount)
-    const session = retry ? shuffled : { ...shuffled, questionIds: chosenIds }
+    const chosenSet = new Set(chosenIds)
+    const previous = history.find(item => item.courseId === shuffled.courseId
+      && item.questionIds.length === chosenIds.length && item.questionIds.every(id => chosenSet.has(id)))
+    // Priority chooses the questions, then a fresh shuffle chooses their order.
+    const session = { ...shuffled, questionIds: shuffleQuestionIds(chosenIds, previous?.questionIds) }
     if (sourceDeck) {
       const used = new Set(session.questionIds)
       session.deck = { ...sourceDeck, questions: sourceDeck.questions.filter(question => used.has(question.id)) }
@@ -434,7 +438,7 @@ export default function App() {
             </section>
             {courseHistory[0] && <section className="panel last-session">
               <div className="panel-heading"><h2>Last session</h2><Icon name="chart" /></div>
-              <strong className="last-score">{lastScore?.total ? `${lastScore.percentage}%` : '—'}<small>{lastScore?.total ? 'correct' : 'not scored'}</small></strong>
+              <strong className="last-score">{lastScore?.answered ? `${lastScore.percentage}%` : '—'}<small>{lastScore?.answered ? 'correct' : 'not scored'}</small></strong>
               <p>{dateFormat.format(courseHistory[0].finishedAt!)}</p>
               <button className="text-button" onClick={() => { setResultId(courseHistory[0]!.id); window.scrollTo(0, 0) }}>Review answers<Icon name="arrow" /></button>
             </section>}
@@ -472,11 +476,26 @@ export default function App() {
 
       {view === 'practice' && !active && result && summary && <>
         <div className="page-heading"><div><h1>Session complete</h1><p>{sessionTitle(result)} · {dateFormat.format(result.finishedAt!)}{result.endReason === 'timeout' ? ' · Time ran out' : ''}</p></div><button className="secondary-button" onClick={() => setResultId(null)}>New session<Icon name="arrow" /></button></div>
-        <section className="panel result-overview"><div className="score-ring" style={{ '--score': `${summary.percentage}%` } as React.CSSProperties}><div><strong>{summary.total ? `${summary.percentage}%` : '—'}</strong><span>{summary.total ? 'correct' : 'not scored'}</span></div></div><div className="result-copy">{hasLegacyQuestions(result) && <span className="sample-pill">Legacy sample content</span>}<h2>{summary.total ? `${summary.correct} of ${summary.total} correct` : 'No scored questions'}</h2><p>{summary.answered} answered · {summary.total - summary.answered} unanswered · {time(summary.elapsedSeconds)} elapsed</p>{summary.unscored > 0 && <p>{summary.unscored} {summary.unscored === 1 ? 'source issue excluded' : 'source issues excluded'} from the score.</p>}{summary.correct < summary.total && <button className="primary-button" onClick={() => start(result)}><Icon name="refresh" />Retry missed and unanswered questions</button>}</div></section>
-        <section className="panel topic-results"><div className="panel-heading"><h2>Results by topic</h2><span>Correct / total</span></div>{summary.topics.map(topic => <div key={topic.topicId} className="topic-result-row"><span>{sessionTopic(result, topic.topicId)}</span><progress value={topic.correct} max={topic.total} aria-label={`${sessionTopic(result, topic.topicId)}: ${topic.correct} of ${topic.total} correct`} /><strong>{topic.correct} / {topic.total}</strong></div>)}</section>
+        <section className="panel result-overview">
+          <div className="score-ring" style={{ '--score': `${summary.percentage}%` } as React.CSSProperties}><div>
+            <strong>{summary.answered ? `${summary.percentage}%` : '—'}</strong><span>{summary.answered ? 'correct' : 'not scored'}</span>
+          </div></div>
+          <div className="result-copy">
+            {hasLegacyQuestions(result) && <span className="sample-pill">Legacy sample content</span>}
+            <h2>{summary.answered ? `${summary.correct} of ${summary.answered} correct` : 'No scored answers'}</h2>
+            <p>{summary.incorrect} incorrect · {summary.unanswered} not answered · {time(summary.elapsedSeconds)} elapsed</p>
+            {summary.unscored > 0 && <p>{summary.unscored} {summary.unscored === 1 ? 'question excluded' : 'questions excluded'} from scoring.</p>}
+            {(summary.incorrect > 0 || summary.unanswered > 0) && <div className="result-actions">
+              {summary.incorrect > 0 && <button className="primary-button" onClick={() => start(result, 'incorrect')}><Icon name="refresh" />Retry incorrect answers</button>}
+              {summary.unanswered > 0 && <button className="secondary-button" onClick={() => start(result, 'unanswered')}>Practise unanswered questions<Icon name="arrow" /></button>}
+            </div>}
+          </div>
+        </section>
+        {summary.topics.length > 0 && <section className="panel topic-results"><div className="panel-heading"><h2>Results by topic</h2><span>Correct / answered</span></div>{summary.topics.map(topic => <div key={topic.topicId} className="topic-result-row"><span>{sessionTopic(result, topic.topicId)}</span><progress value={topic.correct} max={topic.answered} aria-label={`${sessionTopic(result, topic.topicId)}: ${topic.correct} of ${topic.answered} answered questions correct`} /><strong>{topic.correct} / {topic.answered}</strong></div>)}</section>}
         <section className="answer-review"><div className="section-heading"><h2>Answers and explanations</h2><span>{countLabel(result.questionIds.length, 'question')}</span></div>{result.questionIds.map((id, index) => {
-          const question = resultIndex.get(id)!, answer = result.answers[id], correct = !question.unscored && answer === question.correctOptionId
-          return <details className="panel review-item" key={id}><summary><span className={'review-marker' + (question.unscored ? ' unscored' : correct ? ' correct' : '')}><Icon name={question.unscored ? 'info' : correct ? 'check' : answer ? 'close' : 'info'} /></span><span><small>Question {index + 1} · {sessionTopic(result, question.topicId)}</small><strong><MathText>{question.prompt}</MathText></strong></span><Icon name="chevron" /></summary><div className="review-body"><QuestionMaterial question={question} /><p><strong>Your answer:</strong> <AnswerReview question={question} answer={answer} /></p>{question.unscored ? <p><strong>Not scored · source issue</strong></p> : <p><strong>{question.type === 'multi' ? 'Correct answers:' : 'Correct answer:'}</strong> <AnswerReview question={question} answer={question.correctOptionId} /></p>}<QuestionExplanation question={question} />{!result.deck && <QuestionSources question={question} />}</div></details>
+          const question = resultIndex.get(id)!, answer = result.answers[id], status = getAnswerStatus(question, answer), correct = status === 'correct'
+          const label = { correct: 'Correct', incorrect: 'Incorrect', unanswered: 'Not answered', unscored: 'Not scored' }[status]
+          return <details className="panel review-item" key={id}><summary><span className={'review-marker' + (status === 'unscored' ? ' unscored' : status === 'unanswered' ? ' unanswered' : correct ? ' correct' : '')}><Icon name={question.unscored ? 'info' : correct ? 'check' : answer ? 'close' : 'info'} /></span><span><small>Question {index + 1} · {sessionTopic(result, question.topicId)} · {label}</small><strong><MathText>{question.prompt}</MathText></strong></span><Icon name="chevron" /></summary><div className="review-body"><QuestionMaterial question={question} /><p><strong>Your answer:</strong> <AnswerReview question={question} answer={answer} /></p>{question.unscored ? <p><strong>Not scored · source issue</strong></p> : <p><strong>{question.type === 'multi' ? 'Correct answers:' : 'Correct answer:'}</strong> <AnswerReview question={question} answer={question.correctOptionId} /></p>}<QuestionExplanation question={question} />{!result.deck && <QuestionSources question={question} />}</div></details>
         })}</section>
       </>}
 
@@ -530,6 +549,6 @@ export default function App() {
       onClose={() => setSummaryTopicId(null)}
       onPractise={practiseTopic}
     />
-    <dialog ref={endDialog} className="confirm-dialog" onCancel={() => setConfirmEnd(false)} onClose={() => setConfirmEnd(false)} aria-labelledby="end-title"><h2 id="end-title">End this session?</h2><p>Your submitted answers will be saved. Skipped questions count as unanswered.</p><div><button className="secondary-button" autoFocus onClick={() => setConfirmEnd(false)}>Resume session</button><button className="primary-button" onClick={() => active && finish(active, 'manual')}>End and view results</button></div></dialog>
+    <dialog ref={endDialog} className="confirm-dialog" onCancel={() => setConfirmEnd(false)} onClose={() => setConfirmEnd(false)} aria-labelledby="end-title"><h2 id="end-title">End this session?</h2><p>Your answers will be saved. Only answered, scorable questions count toward your score.</p><div><button className="secondary-button" autoFocus onClick={() => setConfirmEnd(false)}>Resume session</button><button className="primary-button" onClick={() => active && finish(active, 'manual')}>End and view results</button></div></dialog>
   </div>
 }

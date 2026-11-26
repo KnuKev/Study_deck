@@ -100,8 +100,12 @@ export interface Session {
 export interface Progress { active: Session | null; history: Session[] }
 export interface SessionSummary {
   correct: number
+  incorrect: number
+  // Submitted, scorable answers; this is the percentage denominator.
   answered: number
+  // Scorable questions in the selection, including those not answered.
   total: number
+  unanswered: number
   unscored: number
   percentage: number
   elapsedSeconds: number
