@@ -1,0 +1,466 @@
+[
+  {
+    "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
+    "sha256": "15efec2ccef95385e8ec9425ea41ea29fdd143ebf804dfb6898b2edce2ccf32e",
+    "cells": 64
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
+    "sha256": "e783c660b06b51ef0d48089b4e7dfbf5bebdd665dc31ccbcc646ffd7e0d4b3c6",
+    "cells": 7
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
+    "sha256": "f6ebeb3384da5ea86a98d7f00b19373928e0358d88c9ef3fbef13840e6e35899",
+    "cells": 7
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/01_theory_linear_algebra.ipynb",
+    "sha256": "410fa12ce0e5e8de9c3e131c5967e8468e806afc49403880043e87043270e301",
+    "cells": 32
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/02_practice_linear_algebra.ipynb",
+    "sha256": "6fa042b7b54b559063d97915b7a266279c5c8e568331e6ac90a9be35ed9d55b5",
+    "cells": 49
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/01_theory_optimization_search.ipynb",
+    "sha256": "107b56cefdbb111a163d34eda575281004dccc2af8b9728a3b5ba97a1a21343a",
+    "cells": 25
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/02_practice_optimization_search.ipynb",
+    "sha256": "681885bf2e9d97679d45805cca048b70c6918e4ba3c04384fa9ea9cb383e8291",
+    "cells": 31
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/01_theory_supervised_learning_knn.ipynb",
+    "sha256": "accbd8d621c51fb8bae4ad9a08c335f31919fd0185458ffe9a5f0a6b58fb39c9",
+    "cells": 50
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/02_practice_build_knn_classifier.ipynb",
+    "sha256": "8c6f41f7f57d8379188e6d1025a5142d866fe3cebd9f10658ab4afe03fe816a1",
+    "cells": 38
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/classifiers.py",
+    "sha256": "6c8d9c118e5977731aa64c1f7c2a59855baae50cd3fa09b9f31104a9e6dcb41e"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/mnist_tools.py",
+    "sha256": "a0c37adb1e112612264ea5a23c3b1ad0faec2016eb618383ca7910431c8864a1"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/week3.pdf",
+    "sha256": "fb59e07b9ef6809335be6e4811a8fe2aa57b7d211eb3a9b9b51266a26bb5d4fe",
+    "pages": 18
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/01_theory_perceptron_linear_regression.ipynb",
+    "sha256": "1ac116c77c289ea5f41884f68a68dcd9630fc6672b5f4cbb81ea460fdb3ba008",
+    "cells": 46
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/02_practice_perceptron_linear_regression.ipynb",
+    "sha256": "50fbf9f740278c9d129a85dbc2d532db02aab1a1471729031e613686d1c90b5b",
+    "cells": 69
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/week4.pdf",
+    "sha256": "b6130c35ed0ed208be91eba32656372f21ddef7d71a214a5e9c4af893467edee",
+    "pages": 15
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/01_theory_evolutionary_algorithms.ipynb",
+    "sha256": "903707ef79ea6184bb5a28f332b955d09fc08e9e3f20cf1770970e5803db8fdc",
+    "cells": 27
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/02_practice_binary_evolutionary_algorithm.ipynb",
+    "sha256": "7427d497923fc8c338470e8ddb356ecbd94b0024e85c313774ff2fc0b157d303",
+    "cells": 70
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/03_survivor_selection_example.ipynb",
+    "sha256": "84fbf3cd0723a36eddc530b27a47eddeae25f6d9ae3ac82e7283c5eb3a0d2a18",
+    "cells": 9
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/EA_example.py",
+    "sha256": "03d811f1a7205542ed8725e26989473ee31db736cf54cd2aa8a5b29f748b64ff"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/week5.pdf",
+    "sha256": "3d7fadacdae169131be850164a49f285891c781851b6962e633718d8d473cb4e",
+    "pages": 21
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/01_evolutionary_applications_flight_lab.ipynb",
+    "sha256": "f400ac16a552cc83db424b4fd6ff69370bf1a03ffe90cfb82ea60e2503a2ad03",
+    "cells": 24
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/week6.pdf",
+    "sha256": "6f68c3589cf031a5a7e5994f7c1681a53c483ba22a6697542da2072ff105c4af",
+    "pages": 16
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+    "sha256": "8c33eecf3c4b9c76bdd87e4b4b59aa9c0994ec43b97af103f241f16dfe7d9582",
+    "cells": 35
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/02_practice_logistic_regression.ipynb",
+    "sha256": "322502462e79d7d657e4fbcaedd9f1aac6052a0923f0ad853f616a1316001b35",
+    "cells": 19
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/03_solutions_logistic_regression.ipynb",
+    "sha256": "42b877fbf23645eb285bb17a4bf812854bc89dcbdc0d7567400fa8d1a25ec44b",
+    "cells": 19
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
+    "sha256": "2edd5b4cc7d5aac03f75bec3b714eded5949bac3203a5c0ae5ddbb4845953bcd",
+    "cells": 29
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/02_practice_backpropagation.ipynb",
+    "sha256": "aaa1fd56f40866133e60bd17e58bcc8785482dd3efcb10abe14b77680b3d176f",
+    "cells": 15
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/03_solutions_backpropagation.ipynb",
+    "sha256": "457ec2f448c2b7c049187713e5e67a19acf0c56916a90c66bb6c06c347c3a4e7",
+    "cells": 15
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/week8.pdf",
+    "sha256": "898c24eb77755dd437192cd657273498c18bc5fb227012123497109a42515a08",
+    "pages": 30
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
+    "sha256": "57830e34594392be97ccf9a69c8bf6d6a1c9b2bf0a4f11aa34cb9ec0c880dc44",
+    "cells": 30
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/02_practice_generalization_and_regularization.ipynb",
+    "sha256": "0b72d373ab34e269a5efdf5f460c4fa01b665930cbe4753d1b4df9c8ec2cdb73",
+    "cells": 17
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/03_solutions_generalization_and_regularization.ipynb",
+    "sha256": "7b22ae9b21e07ae82cd0f929038401ece7102b5a1178ea93a2c9d0d16916b140",
+    "cells": 17
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/01_theory_regularization_and_ensembles.ipynb",
+    "sha256": "2b96c2621d5d5188812db2ccd974fbfd7892d4e71aa28140cad9d8f2d65f54e7",
+    "cells": 29
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+    "sha256": "1a39e8e404fac029bf3191118058031ed4b80ab4378852dbfa5bb7f083cd3ecd",
+    "cells": 21
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/03_solutions_regularization_and_ensembles.ipynb",
+    "sha256": "9ab3809b5b26127de7ffd2c1ced403134c15d3a9b588f1bc2a89d70d45fc5121",
+    "cells": 21
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/week10.pdf",
+    "sha256": "21057d2b3ca5bc9f9a54fd73c34ce2e95f89a8f4c67625a4a93cc5c03362cf3a",
+    "pages": 19
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+    "sha256": "9c04bb39a60871ff84fc3fb73fb04db79a59f6fa670735e0facc1034a4023855",
+    "pages": 11
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_theory_unsupervised_learning.ipynb",
+    "sha256": "e78ff07cbe991a3b7cb444b9bdc8ac0991e3d9f64f774cb7463ee34b1cc7493f",
+    "cells": 42
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
+    "sha256": "97524c22fc261fb1e99ef4a8c48be1858dd4b910722fe528874c535e0d46d570",
+    "pages": 5
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
+    "sha256": "7ff71b0bf5123e6b0dab96db251fc95f6668b2a048c3398ee7394bfd738727a1",
+    "pages": 5
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/README.md",
+    "sha256": "807fc1222ede4aeef0bde819bfa0522f0b01905a933f4be5c7ffab02434f5560"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/requirements.txt",
+    "sha256": "ec98fc425080f4e7e97f8fd4897d414d61586ff168a267073ec7f223e74c048c"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/setup_env.bat",
+    "sha256": "b12cb6678efc8b0d21728b0ad7c984f9d5c14500f2e87ebb4168bafc86c45aaf"
+  },
+  {
+    "path": "IN3050/Github/IN3050-main/setup_env.sh",
+    "sha256": "204ff1eeaff29f8df7e85a18c62ddc9763799181b783e254eacdb857399d130f"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/european_cities.csv",
+    "sha256": "c6c35f0e8a9e7f91c90361f7c6b59296fc9180013c94721a3705478cde1967f6"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/kevinmkn_in3050_assignment1.ipynb",
+    "sha256": "2558520b5cf6b1e7753dc3e606cb4fb67fd7167fa6fc67d5e83ab97f6bedfc4f",
+    "cells": 24
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/kevinmkn_in3050_assignment1.pdf",
+    "sha256": "f68e2329025f6503bc42a04226f170c111c1bc05af47c8ea14695d1fe690d59c",
+    "pages": 26
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/map.png",
+    "sha256": "f2748ec4920891e0041a4f7975aad7ecddb55ecb9ff819baea01767f29e649c5"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026.zip",
+    "sha256": "191d89d4f974aec1a90a620cd1e6910a30d61e8eb112acd827c46ea255156b34"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment2_2026/kevinmkn_in3050_assignment2_2026.ipynb",
+    "sha256": "af628e00b6fd4a8714651e7c896b8593611840a3a84249090257111de1bf715c",
+    "cells": 84
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment2_2026/kevinmkn_in3050_assignment2_2026.pdf",
+    "sha256": "29a21e039755b13824f5f010aa1548c7531cdda38e4f8e162daff6feb638292a",
+    "pages": 46
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment2_2026.zip",
+    "sha256": "9e633e99f45f9ff9089728dfcd8b7949d2d157913deb53a0712a2e49ca35d55f"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/kevinmk_in3050_assignment2_2026.html",
+    "sha256": "38c7f8771b2fc3e76df052a6286ef1ed449281538456ebbdbf04433ac69e1e07"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/kevinmkn_in3050_assignment1.html",
+    "sha256": "d553b4c679244b9131fa58d80be151a0623ab34af527ea811b2ac6e5ef9854b8"
+  },
+  {
+    "path": "IN3050/Slides/back_propagation.pdf",
+    "sha256": "9f948c8c03e4bdf04d743706023195453d4930833c70cf0f4c953816068c0cd6",
+    "pages": 62
+  },
+  {
+    "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+    "sha256": "c056ed9583e0a83465173130ac2bdbfa08a1fc900e5c41e84d2bc53aaabae8c7",
+    "pages": 86
+  },
+  {
+    "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+    "sha256": "7966f559502ed540d820ad023652e8d71d85dcfd6b0d0d75cf157a80e39bb4c0",
+    "pages": 41
+  },
+  {
+    "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+    "sha256": "e79c20cf347442158c0429ecdba83034c9e915ba534cbcb6461961424d254964",
+    "pages": 48
+  },
+  {
+    "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+    "sha256": "922b2556602c1d737422097a005b714699cb8be5bd3d147facff4de04d336da8",
+    "pages": 72
+  },
+  {
+    "path": "IN3050/Slides/lecture-14-philosophy-ethics-and-the-history-of-ai-and-machine-learning_part2_2026.pdf",
+    "sha256": "eea754f64d4dcd86bef87b1f2679c88bd611542982b35e16ca71790e28123ea2",
+    "pages": 56
+  },
+  {
+    "path": "IN3050/Slides/lecture-15-philosophy-ethics-and-the-history-of-ai-and-machine-learning_part2_2026.pdf",
+    "sha256": "0c48e0fd0399a15b6dc0a17a40b7553b971a236543f5ef967954c1b8be31c50e",
+    "pages": 56
+  },
+  {
+    "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+    "sha256": "9278f098dae04613b738e98fb55ed37d7325bb67722c99df10a9d4e9516c85a6",
+    "pages": 65
+  },
+  {
+    "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+    "sha256": "21a54678917a209d7d430776f89f59280bb855bae9082108bf4357cfdf2d9770",
+    "pages": 41
+  },
+  {
+    "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+    "sha256": "452d647c2a508d5efb268fd31c203bf639f5535478b9ee7dcceb131f709cdca5",
+    "pages": 76
+  },
+  {
+    "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+    "sha256": "adee615d0031e7cd1d72f74279082656e229aeef124ae58995d85255f5491949",
+    "pages": 58
+  },
+  {
+    "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+    "sha256": "c245e560a9c3dbeea7e4b67a7571c74a3cdd8f7c979f4a53ad257bdaa7232e4b",
+    "pages": 88
+  },
+  {
+    "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+    "sha256": "5f821309a504b32540ec10a9c1659016388f058d0a54afb996be44a9e4846fa1",
+    "pages": 49
+  },
+  {
+    "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+    "sha256": "2c5a7230910c34eb4f718463b8853a6e4605b07dcd19d4578cbc9f2cdc0bf520",
+    "pages": 91
+  },
+  {
+    "path": "IN3050/Slides/linear_algebra.pdf",
+    "sha256": "fd5ccc783379b29bf6d75f3ca2d57ab06c0eae768bf4907cd0836cc3e078ee92",
+    "pages": 25
+  },
+  {
+    "path": "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+    "sha256": "836e86773cb7ec11dfa2e0d39a58eacb4e0e8701ecbeaa92e14085aafa02a15a",
+    "pages": 53
+  },
+  {
+    "path": "IN3050/Slides/vectors_matrices.pdf",
+    "sha256": "622432d19fadf70297d813243ebfe5a30f114c2a9d8567091284f874d2134f71",
+    "pages": 35
+  },
+  {
+    "path": "IN3050/old_exams/in3050-2022-solutions_take2.pdf",
+    "sha256": "dac4c23999c7300d4b3e6d56e048d147211a9f7d493a4c504afe6d33831296fd",
+    "pages": 10
+  },
+  {
+    "path": "IN3050/old_exams/in3050_2021_exam_with_solutions.pdf",
+    "sha256": "218bab3494deb8eb3caae3cb390d2cd9d9a3985cb975f173730039d5bb370118",
+    "pages": 16
+  },
+  {
+    "path": "IN3050/old_exams/in3050_2022_exam.pdf",
+    "sha256": "1636f5ee995ff53c1acb07b35272820a594312d0f11c78c01ff59b83e3046d6f",
+    "pages": 8
+  },
+  {
+    "path": "IN3050/old_exams/in3050_4050_exam_2020_solutions.pdf",
+    "sha256": "802e95bd0550ade28fbaa1a199831fd3cf4bfa854797d989da2529107fe6e25d",
+    "pages": 24
+  },
+  {
+    "path": "IN3050/old_exams/in3050_4050_trial_exam_2020_solutions.pdf",
+    "sha256": "678ee31bba67b6f038c7f7d62ac43333c2721f5c0dd185cb637b23205bc72567",
+    "pages": 39
+  },
+  {
+    "path": "IN3050/old_exams/in3050_in4050_exam_2023_solutions_guide.pdf",
+    "sha256": "b077feb2ffe824d35c449ac6d75cdb9ba3c904cc6e5eb9d165323734baa952d9",
+    "pages": 16
+  },
+  {
+    "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
+    "sha256": "e9ec165cbf02b91641cb592df7ab1561c8124645297bef56c6f51d0f75990f7e",
+    "pages": 13
+  },
+  {
+    "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+    "sha256": "fd66bffc59581d4ddca167694770372fedb0fe388a37124f44c384aac0dd23ca",
+    "pages": 32
+  },
+  {
+    "path": "IN3050/old_exams/trial-exam-2021-combined-without-solutions.pdf",
+    "sha256": "69d06fdd55958b64bb569469b712ed4cbec2015a76f36e649205b8bffa85aea3",
+    "pages": 7
+  },
+  {
+    "path": "IN3050/old_exams/trial-exam-2025.pdf",
+    "sha256": "25de9f6a57db2f854705da3f569a41c5292d77da762b48a83e55cbc5499572c6",
+    "pages": 9
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Deep learning.docx",
+    "sha256": "c5842ed33f2cdb6a2967140b91af8dc71401c78944dd637742d007f0f19bc0e2"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Evolutionary algorithms 1.docx",
+    "sha256": "2c28bb6bf4e78bda5397d23e0fd17842efe8423239324fd1ebf62b255c6ae23f"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Evolutionary algorithms 2.docx",
+    "sha256": "c9d6d344906b9f723c695e85a2d8275d8fddd66f4cedbb1bdeabafd29a7f9701"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
+    "sha256": "b9e3d14632d7824a83eff99c941bc5d2305596b3d66db7f9d24942379e0b9fb2"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Logistic Regression and Multi-class Classification.docx",
+    "sha256": "113d012198be89c47c2da5d0d23207f73c9e4643f7e73eb637c74e107de90ae0"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/More on supervised learning.docx",
+    "sha256": "247ba3f735e743c76778ae93a6d6eeca6819317b6dc3e422960155c2c133c970"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Neural Networks and Black Propagation.docx",
+    "sha256": "15aed6fcc1275931251a7c6e337123e49a297459c512de27bb7939dcbd4f6867"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Optimization and Search.docx",
+    "sha256": "7e780459e64ecfe094246c879970da05b5a00b5dacb1e821cb485f15788d4dc5"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Perceptron and Linear Regression.docx",
+    "sha256": "43c6d9331db4ebc48ef9b4d15104da7e40fd1fd051fdd664a622405714fe0ddc"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Supervised Learning.docx",
+    "sha256": "45059da10dea8ac9b4890fec7b7e0608b6d3f519664ed2b8cd9b988d706b1d84"
+  },
+  {
+    "path": "IN3050/personal_notes/Forelesning/Unsupervised learning.docx",
+    "sha256": "46d5dc20cdedff25469bcfbbc32c52e45af3da678a81f7669385a9e36906a92f"
+  },
+  {
+    "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
+    "sha256": "f05847c3bbb987b097fb23473fae738c1562fd9f6c362155ba626da17c9583da"
+  },
+  {
+    "path": "IN3050/personal_notes/Gruppetimer/Plenary - evolutionary algorithms.docx",
+    "sha256": "fda8a0ddd98eadfcb437f2e70b64572043a126455fbcb6b1e2710b30c086b333"
+  },
+  {
+    "path": "IN3050/personal_notes/Gruppetimer/Plenary session 6.docx",
+    "sha256": "6676a4cd4eb3a74c84f816621f9305258559ea055261fd6f654f6caa733a620a"
+  },
+  {
+    "path": "IN3050/personal_notes/Notater/Exam preperation.docx",
+    "sha256": "f1d4cf116b2a393277564d0f12b0bea5592403ae0d7244072b25d347da170186"
+  },
+  {
+    "path": "IN3050/personal_notes/Notater/Forberedelser til IN3050.docx",
+    "sha256": "aad549f49d19121a2c8c6a60931bdf25306aa492f2052485840712f7234b2475"
+  },
+  {
+    "path": "IN3050/personal_notes/Obliger/IN3050_kevinmkn_Assignment1_2026/european_cities.csv",
+    "sha256": "c6c35f0e8a9e7f91c90361f7c6b59296fc9180013c94721a3705478cde1967f6"
+  },
+  {
+    "path": "IN3050/personal_notes/Obliger/IN3050_kevinmkn_Assignment1_2026.zip",
+    "sha256": "191d89d4f974aec1a90a620cd1e6910a30d61e8eb112acd827c46ea255156b34"
+  }
+]

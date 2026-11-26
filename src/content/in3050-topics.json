@@ -1,10 +1,27 @@
 [
   {
+    "id": "ai-context-history",
+    "title": "AI Approaches and Model Capabilities",
+    "description": "AI/ML relationships, connectionism, margins, transfer, attention, interpretability and model limitations. Includes material from the introduction and Lecture 13 Part 1.",
+    "order": 0,
+    "sourcePaths": [
+      "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+      "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+      "IN3050/Slides/in3050_4050_question_2026.pdf"
+    ],
+    "objectives": [
+      "Distinguish rule-based, learned, generative and agentic behavior using concrete examples.",
+      "Explain margins, feature reuse, attention and foundation-model adaptation at a conceptual level.",
+      "Reason about Moravec’s paradox, opacity, compute costs and the limits of explanations without claiming human-like understanding."
+    ]
+  },
+  {
     "id": "ai-linear-algebra",
     "title": "Linear Algebra and Geometry",
     "description": "Vectors, distances, projections, matrices, and linear decision boundaries.",
     "order": 1,
     "sourcePaths": [
+      "IN3050/Slides/vectors_matrices.pdf",
       "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/01_theory_linear_algebra.ipynb"
     ],
     "objectives": [
@@ -19,6 +36,7 @@
     "description": "Search spaces, local optima, hill climbing, simulated annealing, and gradient methods.",
     "order": 2,
     "sourcePaths": [
+      "IN3050/Slides/lecture2_searchopt_2026.pdf",
       "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/01_theory_optimization_search.ipynb"
     ],
     "objectives": [
@@ -33,6 +51,7 @@
     "description": "Data representations, distance metrics, neighbour voting, and choosing k.",
     "order": 3,
     "sourcePaths": [
+      "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
       "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/01_theory_supervised_learning_knn.ipynb"
     ],
     "objectives": [
@@ -47,6 +66,7 @@
     "description": "Linear models, thresholds, learning rules, MSE, and gradient updates.",
     "order": 4,
     "sourcePaths": [
+      "IN3050/Slides/lecture4_linearmodel.pdf",
       "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/01_theory_perceptron_linear_regression.ipynb"
     ],
     "objectives": [
@@ -61,12 +81,13 @@
     "description": "Representations, fitness, variation, randomness, and valid genotypes.",
     "order": 5,
     "sourcePaths": [
+      "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
       "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/01_theory_evolutionary_algorithms.ipynb"
     ],
     "objectives": [
-      "Match problem representations to valid variation operators.",
-      "Calculate expected mutation counts and simple crossover outcomes.",
-      "Explain selection pressure, diversity, and stochastic evaluation."
+      "Explain how an encoding constrains mutation and recombination.",
+      "Trace binary, permutation and tree variation without producing invalid solutions.",
+      "Relate mutation, selection, diversity and repeated-run evidence to exploration and exploitation."
     ]
   },
   {
@@ -75,6 +96,7 @@
     "description": "Selection, replacement, diversity, differential evolution, and wrapper search.",
     "order": 6,
     "sourcePaths": [
+      "IN3050/Slides/lecture6_eas_2_fall26.pdf",
       "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/01_evolutionary_applications_flight_lab.ipynb"
     ],
     "objectives": [
@@ -86,9 +108,11 @@
   {
     "id": "ai-logistic-regression",
     "title": "Logistic Regression and Multiclass Classification",
-    "description": "Sigmoid, cross-entropy, gradients, one-vs-rest, and softmax.",
+    "description": "Probabilities, sigmoid, softmax and cross-entropy. The dedicated Lecture 7 slide PDF has not been supplied.",
     "order": 7,
     "sourcePaths": [
+      "IN3050/Slides/in3050_4050_question_2026.pdf",
+      "IN3050/Slides/back_propagation.pdf",
       "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb"
     ],
     "objectives": [
@@ -103,6 +127,7 @@
     "description": "Hidden layers, forward passes, the chain rule, and gradient computation.",
     "order": 8,
     "sourcePaths": [
+      "IN3050/Slides/back_propagation.pdf",
       "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
       "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/week8.pdf"
     ],
@@ -118,14 +143,15 @@
     "description": "Data splits, cross-validation, error metrics, class imbalance, and generalisation.",
     "order": 9,
     "sourcePaths": [
+      "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
       "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
       "IN3050/personal_notes/Notater/Exam preperation.docx",
       "IN3050/personal_notes/Forelesning/More on supervised learning.docx"
     ],
     "objectives": [
-      "Plan data splits and cross-validation without information leakage.",
-      "Calculate and interpret precision, recall, F1, and ROC curves under class imbalance.",
-      "Analyse computational cost, the bias–variance trade-off, and learning curves."
+      "Choose training, validation and test procedures without leakage.",
+      "Interpret confusion counts, ROC/PR ranking, thresholds and metric units.",
+      "Distinguish generalization, distribution shift, calibration and error-pattern diagnoses."
     ]
   },
   {
@@ -134,6 +160,7 @@
     "description": "L1, L2, feature selection, early stopping, bagging, and boosting.",
     "order": 10,
     "sourcePaths": [
+      "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
       "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/01_theory_regularization_and_ensembles.ipynb",
       "IN3050/personal_notes/Notater/Exam preperation.docx"
     ],
@@ -149,12 +176,15 @@
     "description": "Deep networks, ReLU, convolutions, residual connections, RNNs, and embeddings.",
     "order": 11,
     "sourcePaths": [
+      "IN3050/Slides/deepneuralnetworks_slides.pdf",
+      "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
       "IN3050/personal_notes/Forelesning/Deep learning.docx"
     ],
     "objectives": [
       "Explain saturation, ReLU, and residual connections.",
       "Calculate convolution, pooling, and recurrent state updates.",
-      "Describe weight sharing, embeddings, and autoregressive language-model training."
+      "Describe weight sharing, embeddings, and autoregressive language-model training.",
+      "Distinguish a frozen feature extractor from fine-tuning a pretrained network."
     ]
   },
   {
@@ -162,6 +192,7 @@
     "title": "Unsupervised Learning",
     "description": "Hierarchical clustering, k-means, autoencoders, and dimensionality reduction.",
     "sourcePaths": [
+      "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
       "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_theory_unsupervised_learning.ipynb",
       "IN3050/personal_notes/Forelesning/Unsupervised learning.docx",
       "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
@@ -177,7 +208,7 @@
   {
     "id": "ai-reinforcement-learning",
     "title": "Reinforcement Learning",
-    "description": "Trial-exam questions on reward, Q-learning, and action selection.",
+    "description": "Historical paper practice. Introductory reward-based learning is covered in the slides; detailed Q-learning algorithms are not part of the supplied current lecture coverage.",
     "sourcePaths": [
       "IN3050/old_exams/trial-exam-2025.pdf"
     ],

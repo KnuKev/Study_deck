@@ -22,7 +22,7 @@ import type { TermFilters } from './glossary'
 import TopicSummaryDialog from './TopicSummaryDialog'
 import type { Period } from './resultsPeriod'
 import { examSelectionLabel, getPastExamPool, PAST_EXAMS } from './pastExams'
-import { getPracticePriority, IN3050_EXAM_GUIDANCE } from './examGuidance'
+import { getPracticePriority, selectExamPractice, IN3050_EXAM_GUIDANCE } from './examGuidance'
 import ExamPreparationGuidance from './ExamPreparationGuidance'
 import type { ExamSelection } from './pastExams'
 
@@ -58,7 +58,9 @@ function QuestionMaterial({ question }: { question: Question }) {
     {question.promptAfterCode && <p className="question-after-code"><MathText>{question.promptAfterCode}</MathText></p>}
     <QuestionIllustrations images={question.illustrations?.filter(image => image.placement === 'question') ?? []} />
     {question.figure && <QuestionFigure kind={question.figure} />}
-    {question.table && <QuestionTable table={question.table} />}
+    {question.table && (question.courseId === 'IN3050' && question.illustrations?.some(image => image.placement === 'question')
+      ? <details className="question-sources"><summary>Matrix as text</summary><QuestionTable table={question.table} /></details>
+      : <QuestionTable table={question.table} />)}
   </>
 }
 
@@ -88,7 +90,7 @@ export default function App() {
   const [topicIds, setTopicIds] = useState<string[]>([])
   const [summaryTopicId, setSummaryTopicId] = useState<string | null>(null)
   const [difficulty, setDifficulty] = useState<Difficulty | 'all'>('all')
-  const [focus, setFocus] = useState<QuestionFocus>('mixed')
+  const [focus, setFocus] = useState<QuestionFocus>(() => active?.courseId === 'IN3230' ? 'mixed' : 'prep')
   const [questionSource, setQuestionSource] = useState<'bank' | 'exams' | 'group'>('bank')
   const [groupSelection, setGroupSelection] = useState<GroupSelection>('all')
   const [examSelection, setExamSelection] = useState<ExamSelection>('fall')
@@ -190,7 +192,7 @@ export default function App() {
     if (view === 'decks') setView('practice')
     if (view === 'terms') setTermFilters(previous => ({ ...previous, courseId: id, topicId: 'all' }))
     setTopicIds([])
-    setFocus('mixed')
+    setFocus(id === 'IN3050' ? 'prep' : 'mixed')
     setQuestionSource('bank')
     setDifficulty('all')
     setCount(id === 'IN3050' && mode === 'exam' ? IN3050_EXAM_GUIDANCE.format.approximateQuestions : 10)
@@ -246,7 +248,10 @@ export default function App() {
         ? new Map(pool.map(question => [question.id, getPracticePriority(question)]))
         : undefined,
     })
-    const session = retry ? shuffled : { ...shuffled, questionIds: shuffled.questionIds.slice(0, selectedCount) }
+    const chosenIds = !retry && !deck && !sourceLocked && courseId === 'IN3050'
+      ? selectExamPractice(pool, shuffled.questionIds, selectedCount)
+      : shuffled.questionIds.slice(0, selectedCount)
+    const session = retry ? shuffled : { ...shuffled, questionIds: chosenIds }
     if (sourceDeck) {
       const used = new Set(session.questionIds)
       session.deck = { ...sourceDeck, questions: sourceDeck.questions.filter(question => used.has(question.id)) }
@@ -281,7 +286,7 @@ export default function App() {
 
   function practiseTopic(id: string) {
     setTopicIds([id])
-    setFocus('mixed')
+    setFocus(courseId === 'IN3050' ? 'prep' : 'mixed')
     setQuestionSource('bank')
     setDifficulty('all')
     setSummaryTopicId(null)
@@ -358,7 +363,7 @@ export default function App() {
                 <div ref={sourceOptions} className="segmented source-options sliding-indicator">
                   <button aria-pressed={questionSource === 'bank'} onClick={() => chooseQuestionSource('bank')}>Question bank</button>
                   <button aria-pressed={questionSource === 'exams'} onClick={() => chooseQuestionSource('exams')}>Past exams</button>
-                  <button aria-pressed={questionSource === 'group'} onClick={() => chooseQuestionSource('group')}>Group session</button>
+                  <button aria-pressed={questionSource === 'group'} onClick={() => chooseQuestionSource('group')}>Course questions</button>
                 </div>
               </fieldset>}
               {examOnly ? <>
@@ -373,29 +378,35 @@ export default function App() {
                   </span>
                 </label>
                 <label className="exam-scope-filter"><input type="checkbox" checked={currentExamTopicsOnly} onChange={event => setCurrentExamTopicsOnly(event.target.checked)} />Current exam topics only</label>
-                {!currentExamTopicsOnly && <p className="field-hint">Full papers include AI Philosophy and other historical topics.</p>}
+                {!currentExamTopicsOnly && <p className="field-hint">Full papers include the excluded Part 2 material and historical topics.</p>}
               </> : groupOnly ? <>
                 <label className="form-field">Practice set
                   <span className="question-focus-control">
                     <select value={groupSelection} onChange={event => setGroupSelection(event.target.value as GroupSelection)}>
-                      <option value="all">Quiz and walkthrough</option>
+                      <option value="all">All course questions</option>
                       {GROUP_SETS.map(set => <option key={set.id} value={set.id}>{set.label} ({set.count})</option>)}
                     </select>
                     <Icon name="chevron" />
                   </span>
                 </label>
                 <label className="exam-scope-filter"><input type="checkbox" checked={currentExamTopicsOnly} onChange={event => setCurrentExamTopicsOnly(event.target.checked)} />Current exam topics only</label>
-                {!currentExamTopicsOnly && groupSelection !== 'quiz' && <p className="field-hint">Walkthrough Q4 is supplementary practice.</p>}
+                {!currentExamTopicsOnly && (groupSelection === 'all' || groupSelection === 'walkthrough') && <p className="field-hint">Walkthrough Q4 is supplementary practice.</p>}
               </> : <label className="form-field">Question focus
                 <span className="question-focus-control">
-                  <select value={focus} onChange={event => setFocus(event.target.value === 'prep' ? 'prep' : event.target.value === 'illustrations' ? 'illustrations' : 'mixed')}>
-                    <option value="mixed">Mixed practice</option>
+                  <select value={focus} onChange={event => setFocus(event.target.value as QuestionFocus)}>
+                    <option value="mixed">{courseId === 'IN3050' ? 'All current questions' : 'Mixed practice'}</option>
                     <option value="prep">{courseId === 'IN3050' ? 'Exam prep' : 'Application-layer exam prep'}</option>
                     <option value="illustrations">Slide illustrations</option>
+                    {courseId === 'IN3050' && <>
+                      <option value="distributed">Course questions only</option>
+                      <option value="past">Fall exam questions only</option>
+                      <option value="supplementary">Supplementary questions only</option>
+                    </>}
                   </select>
                   <Icon name="chevron" />
                 </span>
               </label>}
+              {courseId === 'IN3050' && !sourceLocked && focus === 'prep' && <p className="field-hint">Prioritizes course questions and Fall exams.</p>}
             </div>}
             <fieldset><legend><Icon name="clock" />Duration</legend><div ref={durationOptions} className="segmented duration-options sliding-indicator">{[15, 30, 45, 60, null].map(minutes => <button key={minutes ?? 'none'} aria-pressed={duration === minutes} onClick={() => setDuration(minutes)}>{minutes === null ? 'Untimed' : `${minutes} min`}</button>)}</div>{duration !== null && <p className="field-hint">The timer keeps running if you leave.</p>}</fieldset>
             {!deck && !sourceLocked && <fieldset><legend>Difficulty</legend><div ref={difficultyOptions} className="segmented difficulty-options sliding-indicator">{(['all', 'easy', 'medium', 'hard'] as const).map(level => <button key={level} aria-pressed={difficulty === level} onClick={() => setDifficulty(level)}>{level === 'all' ? 'Mixed' : DIFFICULTY_LABELS[level]}</button>)}</div></fieldset>}
@@ -436,7 +447,8 @@ export default function App() {
         <div className="session-progress"><span>Question <strong>{active.currentIndex + 1}</strong> of {active.questionIds.length}</span><span>{Object.keys(active.answers).length} answered</span><progress value={Object.keys(active.answers).length} max={active.questionIds.length} aria-label="Answered questions" /></div>
         <article className="panel question-panel">{!active.deck && <div className="question-meta"><span className={'sample-pill difficulty-' + current.difficulty}>{current.isDemo ? 'Legacy sample question' : DIFFICULTY_LABELS[current.difficulty]}</span>{current.trial2025 && current.examYear === 2024 ? <span>2024 exam · 2025 trial</span> :
             current.trial2025 ? <span>2025 trial exam</span> : current.examYear && <span>{current.examYear} exam</span>}
-          {current.scopeNote && <span>Supplementary practice</span>}{current.practiceSet && <span>{groupSelectionLabel(current.practiceSet)}</span>}{current.unscored && <span>Not scored · source issue</span>}{current.writtenAdaptation && <span>Adapted written prompt</span>}{current.examPrep && !current.practiceSet && <span>Exam prep</span>}
+          {current.courseId === 'IN3050' && <span>{current.originalExam ? 'Original exam question' : current.instructorOriginal ? 'Original course question' : 'Supplementary question'}</span>}
+          {current.adaptationNote && <span>Source note</span>}{current.scopeNote && <span>Outside standard scope</span>}{current.handoutSet && <span>{groupSelectionLabel(current.handoutSet)}</span>}{current.practiceSet && <span>{groupSelectionLabel(current.practiceSet)}</span>}{current.unscored && <span>Not scored · source issue</span>}{current.writtenAdaptation && <span>Adapted written prompt</span>}{current.examPrep && !current.practiceSet && !current.handoutSet && <span>Exam prep</span>}
           {current.type === 'multi' && <span>Choose {answerCount} answers</span>}</div>}<h2 ref={questionHeading} tabIndex={-1}><MathText>{current.prompt}</MathText></h2><QuestionMaterial question={current} />
           <fieldset className="answer-options"><legend className="sr-only">{current.type === 'multi' ? `Choose ${answerCount} answers` : 'Choose an answer'}</legend>{getOrderedOptions(current, active.id).map((option, index) => {
             const chosen = (recorded ? answerIds(recorded) : selected).includes(option.id)

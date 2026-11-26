@@ -1,20 +1,33 @@
 import type { StudySetId, Difficulty, EndReason, ExamYear, Question, Session, SessionMode, SessionSummary } from './model.ts'
-import { isIN3050ExamPreparation } from './examGuidance.ts'
+import { getPracticePriority, hasRecommendedPaper, isIN3050ExamPreparation } from './examGuidance.ts'
 
-export type QuestionFocus = 'mixed' | 'prep' | 'illustrations' | 'trial-2025' | ExamYear
+export type QuestionFocus = 'mixed' | 'prep' | 'distributed' | 'past' | 'supplementary' | 'illustrations' | 'trial-2025' | ExamYear
 
 export function getPracticePool(questions: readonly Question[], courseId: StudySetId, topicIds: readonly string[], difficulty: Difficulty | 'all' = 'all', focus: QuestionFocus = 'mixed', mode: SessionMode = 'practice') {
   const topics = new Set(topicIds)
-  return questions.filter(question => {
+  const pool = questions.filter(question => {
     if (question.isDemo || question.retired || question.courseId !== courseId) return false
     if (focus === 'trial-2025') return Boolean(question.trial2025)
     if (typeof focus === 'number') return question.examYear === focus
     if (question.historicalOnly || (topics.size && !topics.has(question.topicId))) return false
     if (difficulty !== 'all' && question.difficulty !== difficulty) return false
-    if (courseId === 'IN3050' && mode === 'exam' && (question.type === 'boolean' || question.unscored)) return false
+    if (courseId === 'IN3050' && (question.unscored || mode === 'exam' && question.type === 'boolean')) return false
+    if (courseId === 'IN3050' && focus === 'distributed') return Boolean(question.instructorOriginal)
+    if (courseId === 'IN3050' && focus === 'past') return Boolean(question.originalExam && hasRecommendedPaper(question))
+    if (courseId === 'IN3050' && focus === 'supplementary') return !question.originalExam && !question.instructorOriginal
     if (focus === 'illustrations') return Boolean(question.illustrations?.some(image => image.placement === 'question'))
     return focus === 'mixed' || (courseId === 'IN3050' ? isIN3050ExamPreparation(question) : Boolean(question.examPrep || question.examYear || question.trial2025))
   })
+  if (courseId !== 'IN3050' || typeof focus === 'number' || focus === 'trial-2025') return pool
+  // Full source sets retain every paper-specific original. Ordinary practice uses
+  // one copy when the same question/options/context occurs in several sources.
+  const representatives = new Map<string, Question>()
+  for (const question of pool) {
+    const key = question.practiceKey ?? question.id
+    const previous = representatives.get(key)
+    if (!previous || getPracticePriority(question) > getPracticePriority(previous)) representatives.set(key, question)
+  }
+  return [...representatives.values()]
 }
 
 /** Stable per session, including after reload; prevents learning an answer's letter. */

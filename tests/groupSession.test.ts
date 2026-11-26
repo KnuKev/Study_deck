@@ -12,10 +12,10 @@ import { getPracticePriority, IN3050_EXAM_GUIDANCE } from '../src/examGuidance.t
 
 test('group sets contain every supplied item once, with exact source options and keys', () => {
   const pool = getGroupSessionPool(QUESTIONS, 'all')
-  assert.equal(pool.length, 24)
+  assert.equal(pool.length, 85)
   assert.equal(getGroupSessionPool(QUESTIONS, 'quiz').length, 18)
   assert.equal(getGroupSessionPool(QUESTIONS, 'walkthrough').length, 6)
-  assert.equal(getGroupSessionPool(QUESTIONS, 'all', true).length, 23)
+  assert.equal(getGroupSessionPool(QUESTIONS, 'all', true).length, 84)
   assert(!getPracticePool(QUESTIONS, 'IN3050', []).some(q => q.id === 'in3050-group-walkthrough-04'))
   for (const fixture of fixtures) {
     const question = pool.find(q => q.id === fixture.id)!
@@ -67,7 +67,7 @@ test('slide figures are local, registered and pinned to the exported source crop
   const illustrated=QUESTIONS.filter(q=>q.illustrations?.length)
   assert(illustrated.filter(q=>q.courseId==='IN3230').length>=13)
   assert(illustrated.filter(q=>q.courseId==='IN3050').length>=4)
-  assert.equal(getPracticePool(QUESTIONS,'IN3050',[],'all','illustrations').length,2)
+  assert.equal(getPracticePool(QUESTIONS,'IN3050',[],'all','illustrations').length,3)
   assert.equal(getPracticePool(QUESTIONS,'IN3230',[],'all','illustrations').length,13)
   for(const q of illustrated)for(const image of q.illustrations!) {
     assert.match(image.src,/^illustrations\/[a-z0-9-]+\.webp$/)

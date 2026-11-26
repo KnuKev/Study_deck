@@ -40,7 +40,7 @@ test('original options match the reviewed source transcription, including duplic
   const pool = getPastExamPool(QUESTIONS, 'all')
   assert.equal(optionFixtures.length, pool.length)
   for (const fixture of optionFixtures) {
-    const question = pool.find(item => item.id === fixture.id)!
+    const question = pool.find(item => (item.supersedes ?? item.id) === fixture.id)!
     assert(question, fixture.id)
     assert.equal(question.originalExam, fixture.paper)
     const texts = question.options.map(option => option.text)

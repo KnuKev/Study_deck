@@ -1,0 +1,3714 @@
+[
+  {
+    "id": "in3050-la-005-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "prompt": "What is the dot product of \\(u=(2,-1,3)\\) and \\(v=(1,4,-2)\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-6\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(0\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(-8\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(8\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "\\(u\\cdot v=2\\cdot1+(-1)\\cdot4+3\\cdot(-2)=2-4-6=-8\\).",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 11 · dot product"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-la-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "prompt": "For the boundary \\(2x_1-x_2+3=0\\), which vector is normal to the boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\((3; 3)\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\((-1; -2)\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\((1; 2)\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\((2; -1)\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The coefficients of x1 and x2 form the normal vector (2,-1). The bias shifts the boundary without changing its normal direction.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 12–13 · normal vector and decision boundary"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-la-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "prompt": "A model uses \\(\\mathrm{score}=2x_1-3x_2+4\\). Bias is built in as \\(x_0=-1\\). What should \\(w_0\\) be?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-4\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(-1\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(4\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(0\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "We need \\(w_0x_0=4\\). With \\(x_0=-1\\) this means \\(w_0=-4\\). The feature convention determines the sign.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 13–15 · negative bias feature"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-la-012-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "prompt": "What is the element in row 1, column 2 in the product \\(AB\\)? Row and column numbers start at 1.",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(12\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(8\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(15\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(9\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Take row 1 of A, (1,2), and column 2 of B, (3,3). Their dot product is 1×3+2×3=9.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 28, 34 · row–column matrix product"
+      }
+    ],
+    "table": {
+      "caption": "Matrix \\(A\\) and \\(B\\)",
+      "columns": [
+        "Matrix",
+        "Row 1",
+        "Row 2"
+      ],
+      "rows": [
+        [
+          "\\(A\\)",
+          "\\((1,2)\\)",
+          "\\((0,-1)\\)"
+        ],
+        [
+          "\\(B\\)",
+          "\\((2,3)\\)",
+          "\\((4,3)\\)"
+        ]
+      ]
+    },
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-003-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "A classifier assigns class 1 when \\(w\\cdot x+b>0\\). All weights and the bias are multiplied by 7. What happens to its decisions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All positive observations change class."
+      },
+      {
+        "id": "b",
+        "text": "Only observations with integer features keep the class."
+      },
+      {
+        "id": "c",
+        "text": "They are unchanged for all observations."
+      },
+      {
+        "id": "d",
+        "text": "The decision boundary moves seven units."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The new score is \\(7(w\\cdot x+b)\\). A positive scaling factor does not change the sign or where the score is zero.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/linear_algebra.pdf",
+        "location": "PDF page 12 · linear score sign and equivalent boundaries"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-007-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "difficulty": "easy",
+    "prompt": "What is the length of the vector \\(-3v\\) compared to the length of a non-zero vector \\(v\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Same length, just the opposite direction."
+      },
+      {
+        "id": "b",
+        "text": "One third of the length."
+      },
+      {
+        "id": "c",
+        "text": "Three times the length."
+      },
+      {
+        "id": "d",
+        "text": "Negative three times the length."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A norm is always non-negative, and \\(\\lVert cv\\rVert=|c|\\lVert v\\rVert\\). The factor −3 reverses the direction and triples the length.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 7 · norm"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-005-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "\\(b=(4; 1)\\) is projected on \\(a=(1; 2)\\). Which residual vector is \\(r=b-\\operatorname{proj}_{a}(b)\\), and what is \\(a\\cdot r\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(r=(2.8; -1.4)\\) and \\(a\\cdot r=0\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(r=(1.2; 2.4)\\) and \\(a\\cdot r=6\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(r=(3; -1)\\) and \\(a\\cdot r=1\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(r=(2; -1)\\) and \\(a\\cdot r=0\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The projection coefficient is (a·b)/(a·a)=6/5. The projection is (1.2,2.4), so the residual is (2.8,-1.4). It is orthogonal to a: 2.8+2×(−1.4)=0.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/linear_algebra.pdf",
+        "location": "PDF pages 10–12 · dot product and orthogonal component"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-006-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "A has shape 2×3 and B has shape 3×2. Which statement about AB and BA is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both products are defined and both have shape 3×3."
+      },
+      {
+        "id": "b",
+        "text": "Both are defined: AB is 2×2 and BA is 3×3."
+      },
+      {
+        "id": "c",
+        "text": "Only AB is defined, and its result has shape 2×2."
+      },
+      {
+        "id": "d",
+        "text": "Only BA is defined, and its result has shape 3×3."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Both products have matching inner dimensions. Their outer dimensions differ: (2×3)(3×2) gives 2×2, while (3×2)(2×3) gives 3×3.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 28 · matrix multiplication dimensions"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-opt-005-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "How does greedy nearest-neighbour search for the TSP differ from hill climbing on complete tours?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Greedy search improves complete tours; hill climbing constructs partial tours."
+      },
+      {
+        "id": "b",
+        "text": "Greedy search constructs a tour; hill climbing improves a complete tour."
+      },
+      {
+        "id": "c",
+        "text": "Greedy search compares every tour; hill climbing uses only the first tour."
+      },
+      {
+        "id": "d",
+        "text": "Greedy search uses no distances; hill climbing requires a distance matrix."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Greedy nearest-neighbor search constructs a tour one city at a time. Hill climbing instead modifies a complete tour using a defined neighborhood.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 12–13 · greedy construction and hill climbing"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "A hill climber tests one random neighbor, finds it worse and declares the current solution a local optimum. What evidence is missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At least one worse starting solution."
+      },
+      {
+        "id": "b",
+        "text": "That the tested neighbour has the same representation as the target function."
+      },
+      {
+        "id": "c",
+        "text": "Evidence that no allowed neighboring solution is better."
+      },
+      {
+        "id": "d",
+        "text": "A proof that fitness is positive."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A worse sampled neighbor does not rule out improvements elsewhere in the defined neighborhood. A local optimum requires that no allowed neighbor is better.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 13, 15 · local-optimum stopping criterion"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-012-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Minimize the costs in the table. A strict hill climber starts at 00 and considers one-bit moves. What changes if it can instead flip up to two bits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "00 remains a local minimum under both neighborhoods."
+      },
+      {
+        "id": "b",
+        "text": "00 can reach 11 with one bit under either neighborhood."
+      },
+      {
+        "id": "c",
+        "text": "00 becomes a global minimum when two-bit moves are allowed."
+      },
+      {
+        "id": "d",
+        "text": "00 is a one-bit local minimum; a two-bit move reaches better state 11."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The one-bit neighbors 01 and 10 cost more than 00. The lower-cost state 11 is two flips away, so allowing two-bit moves changes whether 00 is locally optimal.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 13, 21–24 · neighborhood and local optima"
+      }
+    ],
+    "table": {
+      "caption": "A binary application",
+      "columns": [
+        "Solution",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "00",
+          "2"
+        ],
+        [
+          "01",
+          "4"
+        ],
+        [
+          "10",
+          "3"
+        ],
+        [
+          "11",
+          "0"
+        ]
+      ]
+    },
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-018-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "A simulated annealer minimizing cost accepts states with costs 12, 9, 11 and 10 in that order. It stores only the current state. How can it return the best state visited during this run?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Set temperature to zero afterward to restore the state with cost 9."
+      },
+      {
+        "id": "b",
+        "text": "Store the best visited state separately; its cost is 9."
+      },
+      {
+        "id": "c",
+        "text": "Return the current state because its cost 10 must be the best visited."
+      },
+      {
+        "id": "d",
+        "text": "Return the previous state with cost 11."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Keep a separate best-so-far state. Annealing can accept worse moves, so its final current state has cost 10 while its best visited state has cost 9.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 25–29 · accepting worse states"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-021-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Minimize f(x)=x² from x=1 using x_new=x−ηf′(x) with η=1.2. What happens after one step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "x_new=−1.4 and the cost increases from 1 to 1.96."
+      },
+      {
+        "id": "b",
+        "text": "x_new=−0.2 and the cost decreases to 0.04."
+      },
+      {
+        "id": "c",
+        "text": "x_new=1.4 and the cost becomes 1.4."
+      },
+      {
+        "id": "d",
+        "text": "x_new=0 because descent always finds the minimum in one step."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The gradient is 2x=2. The update gives 1−1.2×2=−1.4, and the objective rises from 1 to 1.96. A descent direction does not guarantee improvement for an excessively large step.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 33–37 · learning rate and gradient step"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-opt-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "\\(L(w)=(w-3)^2\\). From \\(w=-1\\) we use \\(\\eta=0.2\\). What is \\(w\\) after one gradient descent step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-2.6\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(1.6\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(0.6\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(-0.2\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "\\(L^{\\prime}(-1)=2(-1-3)=-8\\). This update returns \\(w=-1-0.2\\cdot(-8)=0.6\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 31–34 · gradient descent"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-opt-008-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "boolean",
+    "prompt": "No Free Lunch means algorithm choices do not matter for concrete problem classes.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "Algorithms exploit different assumptions. In particular, the method selection needs to be adapted to the structure of the problem.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF page 39 · No Free Lunch"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-prep-01-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "A search algorithm tests a distant region after many improving local steps. How should the distant move and local steps be classified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The distant move is exploration; the local steps are exploitation."
+      },
+      {
+        "id": "b",
+        "text": "The distant move is exploitation; the local steps are exploration."
+      },
+      {
+        "id": "c",
+        "text": "Both are exploitation since they use the same objective."
+      },
+      {
+        "id": "d",
+        "text": "Both are exploration since they change the candidate."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Exploration samples unfamiliar parts of the search space. Improving a current solution by testing nearby candidates is exploitation.",
+    "difficulty": "easy",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 16–24 · exploration and exploitation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-scaling-visual-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "The vertical feature is rescaled while the horizontal feature is left unchanged. What can change when kNN uses Euclidean distance after this transformation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the printed tick labels change; nearest-neighbor order must remain identical."
+      },
+      {
+        "id": "b",
+        "text": "Every class label is rescaled by the same factor as the vertical feature."
+      },
+      {
+        "id": "c",
+        "text": "The relative contribution of the vertical feature and the resulting neighbor ranking can change."
+      },
+      {
+        "id": "d",
+        "text": "Every distance becomes equal because normalization removes all variation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Rescaling one coordinate changes its contribution to Euclidean distance. Points retain their labels, but nearest-neighbor rankings and predictions can change. Fit scaling parameters on training data and reuse them on validation or test data.",
+    "difficulty": "medium",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 65–76 · scaling and neighbor distances"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/week3.pdf",
+        "location": "PDF page 18"
+      }
+    ],
+    "illustrations": [
+      {
+        "src": "illustrations/in3050-scaling.webp",
+        "alt": "Two scatter plots show the same points before and after the vertical axis is rescaled.",
+        "caption": "Feature scaling · week 3, PDF page 18",
+        "placement": "question",
+        "sourceRef": {
+          "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/week3.pdf",
+          "location": "PDF page 18"
+        }
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-003-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "A dataset has two numerical features and one unordered categorical feature with four possible values. Full one-hot encoding replaces the categorical feature. How many features are there before adding a bias?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(5\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(8\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(6\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(3\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Keep the two numeric values. One categorical value becomes four indicators, so the number becomes \\(2+4=6\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 33–35 · categorical-to-numerical features"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-005-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "A min–max scaler is fitted on training values with minimum 10 and maximum 30. Apply it to a new value 5 without clipping. What is the result?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(0\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(0.25\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(5\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(-0.25\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The transformation is \\(\\frac{x-\\min}{\\max-\\min}\\). The new value is \\(\\frac{5-10}{30-10}=\\frac{-5}{20}=-0.25\\). New observations may be outside the training interval.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 71–72 · min–max formula and new observations"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-006-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "A training feature has mean 80 and standard deviation 10. Standardize the new value 95. Which value and interpretation are correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1.5: it is above the training mean."
+      },
+      {
+        "id": "b",
+        "text": "0.95: it is below the training mean."
+      },
+      {
+        "id": "c",
+        "text": "15: it is above the training mean."
+      },
+      {
+        "id": "d",
+        "text": "−1.5: it is below the training mean."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The standardized value is (95 − 80)/10 = 1.5. The observation is 1.5 training-set standard deviations above the training mean.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 73 · standard scaling"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-008-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "The five nearest neighbors have labels [A, A, B, B, C]. What happens with ordinary unweighted multiclass kNN voting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "C wins because it has the smallest class count."
+      },
+      {
+        "id": "b",
+        "text": "A wins because it occurs first in the neighbor list."
+      },
+      {
+        "id": "c",
+        "text": "A and B tie despite the odd number of neighbors."
+      },
+      {
+        "id": "d",
+        "text": "B wins because odd k removes multiclass voting ties."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A and B each receive two votes. Odd k prevents a two-class voting tie, but does not prevent a tie for the most votes when there are three or more classes.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 63 · multiclass voting ties"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-010-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "Every training feature vector is distinct. Evaluate 1-NN on the training set, allowing each point to be its own neighbor. What follows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Test accuracy is 100%; every new point matches a stored point."
+      },
+      {
+        "id": "b",
+        "text": "Training accuracy is 50%; self-neighbors cancel other votes."
+      },
+      {
+        "id": "c",
+        "text": "The result estimates generalization through leave-one-out validation."
+      },
+      {
+        "id": "d",
+        "text": "Training accuracy is 100%; this does not estimate generalization."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Each point is its own nearest neighbor and therefore receives its own label. Leave-one-out evaluation would exclude that point before prediction and would not guarantee 100% accuracy.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 55, 60, 62 · 1-NN and instance-based prediction"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-knn-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "Three neighbors have (class, distance) pairs \\((A,1),(B,2),(B,2)\\). With inverse-distance weights \\(1/d\\), what are the normalized class vote shares?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(P(A)=0.80\\) and \\(P(B)=0.20\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(P(A)=\\frac13\\) and \\(P(B)=\\frac23\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(P(A)=0.25\\) and \\(P(B)=0.75\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(P(A)=0.50\\) and \\(P(B)=0.50\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "\\(A\\) receives weight 1. \\(B\\) receives \\(\\frac12+\\frac12=1\\). The total is 2, giving both classes 0.5. A separate tie-breaking rule determines which class to predict.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 63 · inverse-distance voting"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-knn-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "For \\(q=(0,0)\\), \\(A=(3,0)\\) and \\(B=(2,2)\\) are available. Which statement is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(L_1\\) prefers \\(B\\), while \\(L_2\\) prefers \\(A\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(L_1\\) prefers \\(A\\), while \\(L_2\\) prefers \\(B\\)"
+      },
+      {
+        "id": "c",
+        "text": "Both distance measures prefer \\(B\\)"
+      },
+      {
+        "id": "d",
+        "text": "Both distance measures prefer \\(A\\)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Manhattan distances are 3 to A and 4 to B. Euclidean distances are 3 to A and √8≈2.83 to B. Changing the distance measure changes the nearest neighbor.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 41 · Manhattan and Euclidean distances"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-prep-05-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "A photo classifier must independently flag whether a photo contains a road, a car, and a cyclist. A photo can contain any subset. What is the problem type?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-label classification"
+      },
+      {
+        "id": "b",
+        "text": "Single-label multiclass classification"
+      },
+      {
+        "id": "c",
+        "text": "Unsupervised clustering of images"
+      },
+      {
+        "id": "d",
+        "text": "Supervised numerical regression"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "More than one tag can be true for the same example. Multiclass classification chooses exactly one class.",
+    "difficulty": "easy",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 24, 40–42 · binary, multiclass and multilabel targets"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-per-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "Use the perceptron rule w←w+η(t−ŷ)x and b←b+η(t−ŷ). Initially w=(0,0), b=0, x=(2,-1), t=1 and ŷ=0. With η=0.5, what are the updated w and b?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(w=(1;-0.5)\\), \\(b=0.5\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(w=(-1;0.5)\\), \\(b=-0.5\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(w=(0.5;0.5)\\), \\(b=0.5\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(w=(2,-1)\\), \\(b=0\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "\\(t-\\hat y=1\\). Thus \\(\\Delta w=0.5\\cdot(2,-1)=(1;-0.5)\\), and \\(\\Delta b=0.5\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 21–24 · perceptron update"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-per-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "For \\(\\hat y=wx+b\\) and MSE without factor \\(\\frac12\\) we have \\(x=[1,2]\\), \\(y=[2,4]\\), \\(w=1\\) and \\(b=0\\). What is the gradient \\(\\left(\\frac{\\partial\\mathrm{MSE}}{\\partial w},\\frac{\\partial\\mathrm{MSE}}{\\partial b}\\right)\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\((-5; -3)\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\((-2.5; -1.5)\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\((5; 3)\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\((-3; -5)\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The predictions are \\([1,2]\\), so the errors \\(\\hat y-y=[-1,-2]\\). \\(\\frac{\\partial\\mathrm{MSE}}{\\partial w}=\\frac22(-1\\cdot1-2\\cdot2)=-5\\); \\(\\frac{\\partial\\mathrm{MSE}}{\\partial b}=\\frac22(-1-2)=-3\\).",
+    "source": "Slide-based practice",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 54–57 · mean-squared-error gradient"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-per-007-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "boolean",
+    "prompt": "The ordinary linear-regression MSE objective is convex in its weights.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "MSE for a linear model is a convex quadratic function. A local minimum is global, but the solution doesn't have to be unique.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 49–50 · linear least-squares minimum"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-020-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "In ordinary linear regression trained with gradient descent, how do a weight and the learning rate differ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The weight is fitted; the learning rate is a training setting."
+      },
+      {
+        "id": "b",
+        "text": "The learning rate is fitted; the weight is a training setting."
+      },
+      {
+        "id": "c",
+        "text": "Both values are fitted as coefficients in ordinary regression."
+      },
+      {
+        "id": "d",
+        "text": "Both values are selected by optimizing the final test score."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Gradient descent fits the weight from training data. In ordinary regression training, the learning rate is a chosen hyperparameter controlling update size.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 57 · fitted weights versus learning rate"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-022-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "A perceptron run stops with zero training errors on a linearly separable data set. What conclusion is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It found the separator with the smallest logistic loss."
+      },
+      {
+        "id": "b",
+        "text": "It found a separator, which need not be the only one."
+      },
+      {
+        "id": "c",
+        "text": "It found the unique separator of the training examples."
+      },
+      {
+        "id": "d",
+        "text": "It found a separator guaranteed to classify future examples."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Zero training errors show that the algorithm found a separating boundary. The data can admit many separators, and training accuracy alone does not establish how they generalize.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 25, 29 · nonunique separators and convergence"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-021-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "boolean",
+    "prompt": "A model \\(\\hat{y}=b+w_{1}x+w_{2}x^{2}\\) is linear in its trainable parameters, although the graph as a function of \\(x\\) may be curved.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "The parameters \\(b\\), \\(w_{1}\\) and \\(w_{2}\\) occur linearly. However, the feature transformation from \\(x\\) to \\((x,x^{2})\\) allows the prediction to be a parabola in the original input space.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 16–18 · polynomial features and parameter-linear regression"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-ea-005-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "What is the difference between genotype and phenotype?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The genotype is the fitness; the phenotype is the encoding."
+      },
+      {
+        "id": "b",
+        "text": "The genotype is the parent; the phenotype is its offspring."
+      },
+      {
+        "id": "c",
+        "text": "The genotype is the solution; the phenotype is its objective."
+      },
+      {
+        "id": "d",
+        "text": "The genotype is the encoding; the phenotype is its interpretation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A genotype can be decoded into a solution considered by the fitness function. They can be almost identical in simple problems.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 14 · genotype and phenotype"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-ea-006-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "Why do the variation operators have to adapt to the representation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make the fitness function independent of the encoding."
+      },
+      {
+        "id": "b",
+        "text": "To preserve valid encodings while producing useful variation."
+      },
+      {
+        "id": "c",
+        "text": "To give every representation the same mutation operator."
+      },
+      {
+        "id": "d",
+        "text": "To ensure every variation step increases the candidate's fitness."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "An operator must respect the encoding's constraints. For example, swapping positions preserves a permutation, while replacing one value can introduce a duplicate.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 34, 55–62 · representation-compatible operators"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-ea-007-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "boolean",
+    "prompt": "One successful stochastic EA run is sufficient evidence that its settings generally outperform another configuration.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "EA outcomes depend on randomness. Compare repeated independent runs using relevant summaries of quality and computational budget, rather than inferring general performance from one lucky run.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 30–33 · stochastic search evidence"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-ea-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "A chromosome has 80 bits. Each bit is independently flipped with probability 0.025. What is the expected number of flipped bits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(0.025\\)"
+      },
+      {
+        "id": "b",
+        "text": "None, since the probability is below 0.5"
+      },
+      {
+        "id": "c",
+        "text": "\\(2\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(20\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The estimate is the sum of 80 Bernoulli expectations: \\(80\\cdot0.025=2\\). This is an average, not a fixed number per offspring.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 37 · independent bit-flip mutation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-ea-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "One-point crossover cuts 110011 and 001100 after bit 3. Which child takes the prefix from the first parent and the suffix from the second?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(110100\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(110011\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(111100\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(001011\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The head is 110 and the tail is 100, so the child becomes 110100.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 38 · one-point crossover"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-027-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "difficulty": "easy",
+    "prompt": "A gene selects from {red, blue, green}, with no meaningful order between categories. Which mutation respects this representation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gaussian noise on the category code without checking whether the result is an allowed category."
+      },
+      {
+        "id": "b",
+        "text": "Arithmetic average of two category codes, regardless of whether the result is in the category set."
+      },
+      {
+        "id": "c",
+        "text": "Random reset to an allowed category."
+      },
+      {
+        "id": "d",
+        "text": "Creep on arbitrary integer codes, which automatically gives the right similarity between colors."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Random reset selects among valid categories. Creep and Gaussian noise, however, assume a meaningful numerical proximity not given here.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 48 · categorical or integer random-reset mutation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-001-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "What does parent selection select?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which candidates replace members of the current population"
+      },
+      {
+        "id": "b",
+        "text": "Which individuals contribute genetic material to offspring"
+      },
+      {
+        "id": "c",
+        "text": "Which features are removed before evaluating the population"
+      },
+      {
+        "id": "d",
+        "text": "Which termination condition ends the current generation"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Parent selection determines which individuals reproduce. Survivor selection determines which individuals enter the next population.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 6 · parent and survivor selection"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-005-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "How does (μ, λ) replacement differ from (μ + λ) replacement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comma selects from offspring; plus selects from both generations."
+      },
+      {
+        "id": "b",
+        "text": "Comma selects from parents; plus selects from both generations."
+      },
+      {
+        "id": "c",
+        "text": "Comma selects from both generations; plus selects from offspring."
+      },
+      {
+        "id": "d",
+        "text": "Comma selects from both generations; plus selects from parents."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "In (μ, λ) replacement, the next μ individuals come only from offspring. In (μ + λ) replacement, parents and offspring both compete for those places.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 20–21 · comma versus plus replacement"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "What usually happens when the tournament size is increased and the best candidate in each tournament is selected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selection pressure increases."
+      },
+      {
+        "id": "b",
+        "text": "Mutation probability changes automatically."
+      },
+      {
+        "id": "c",
+        "text": "All individuals acquire exactly the same selection probability."
+      },
+      {
+        "id": "d",
+        "text": "Selection pressure necessarily becomes zero."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A larger tournament gives a higher probability of a strong candidate participating and winning. This can reduce diversity more quickly.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 15–17 · tournament pressure"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-038-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Two individuals have fitness 1 and 9. How does adding 100 to both values change the fitter individual’s probability under fitness-proportionate selection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It changes from 0.9 to 9/200, about 0.045."
+      },
+      {
+        "id": "b",
+        "text": "It changes from 0.9 to 109/210, about 0.519."
+      },
+      {
+        "id": "c",
+        "text": "It remains 0.9 because their rank order is unchanged."
+      },
+      {
+        "id": "d",
+        "text": "It changes from 0.9 to 109/110, about 0.991."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The initial probability is 9/(1 + 9) = 0.9. After adding 100 it is 109/(101 + 109), about 0.519. Additive shifts preserve rank but change fitness-proportionate selection pressure.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 10–14 · fitness-proportionate versus rank selection"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-048-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Fitness sharing uses \\(sh(d)=\\max(0,1-d/3)\\) and \\(f_{shared}=f/\\sum sh(d)\\), including self-distance. An individual has raw fitness 12 and distances [0,1,2,4] to all population members. What is its shared fitness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(12\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(4\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(9\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(6\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Include self-sharing. The denominator is 1+2/3+1/3+0=2, so the adjusted fitness is 12/2=6.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 24–25 · sharing denominator"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-051-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Deterministic crowding uniquely pairs C1 with P1 and C2 with P2 by similarity. Their fitnesses are P1=10, P2=8, C1=9 and C2=11. Higher fitness wins within each pair. Which individuals survive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(P_1\\) and \\(P_2\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(P_1\\) and \\(C_1\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(P_1\\) and \\(C_2\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(C_1\\) and \\(C_2\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Within the first pair, parent P1 wins because 10>9. Within the second, offspring C2 wins because 11>8. Competition occurs between similar solutions rather than globally selecting the two best offspring.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 26 · crowding"
+      }
+    ],
+    "table": {
+      "caption": "Distance from offspring to parents",
+      "columns": [
+        "Offspring",
+        "\\(P_1\\)",
+        "\\(P_2\\)"
+      ],
+      "rows": [
+        [
+          "\\(C_1\\)",
+          "1",
+          "7"
+        ],
+        [
+          "\\(C_2\\)",
+          "6",
+          "1"
+        ]
+      ]
+    },
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-052-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "difficulty": "easy",
+    "prompt": "What is a possible drawback of frequent, large migrations between islands in an island EA?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Migration prevents crossover from combining individuals."
+      },
+      {
+        "id": "b",
+        "text": "Migration makes local fitness values impossible to compare."
+      },
+      {
+        "id": "c",
+        "text": "Migration forces every island to adopt the same population size."
+      },
+      {
+        "id": "d",
+        "text": "Migration can homogenize islands and reduce independent exploration."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Migration spreads useful candidates between islands. Excessive migration can make their populations too similar, reducing the benefit of exploring separately.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 30–31 · island migration"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-found-053-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Which mechanism describes the speciation approach on the population-management slides?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restrict mating to individuals with compatible species or similar encodings."
+      },
+      {
+        "id": "b",
+        "text": "Require all offspring to replace the globally best individual in the population."
+      },
+      {
+        "id": "c",
+        "text": "Require every island to receive the same migrants at every generation."
+      },
+      {
+        "id": "d",
+        "text": "Select every parent from the single highest-fitness member of the population."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Speciation groups compatible or similar individuals for mating. Fitness sharing instead modifies fitness based on local crowding; the two mechanisms are related but distinct.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 28 · speciation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-004-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "What is neuroevolution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using backpropagation to select parents in a population"
+      },
+      {
+        "id": "b",
+        "text": "Using clustering to group networks by their predictions"
+      },
+      {
+        "id": "c",
+        "text": "Using evolution to search network weights or architectures"
+      },
+      {
+        "id": "d",
+        "text": "Using gradient descent to tune every mutation probability"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Neuroevolution is an application of EAs, not a requirement to use gradient-based learning.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 32 · EA, GA, DE and neuroevolution"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "Differential evolution constructs \\(v=x_{best}+F(x_{r1}-x_{r2})\\). Given \\(x_{best}=(2,3),x_{r1}=(6,1),x_{r2}=(2,5),F=0.5\\), what is v?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\((4;5)\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\((6;-1)\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\((4;1)\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\((3;2)\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The difference vector is (6,1)−(2,5)=(4,-4). Scaling by 0.5 gives (2,-2), and adding the base (2,3) gives (4,1).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 38–40 · differential evolution vector construction"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-app-012-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "A feature-subset wrapper obtains CV accuracies [0.75,0.80,0.85,0.80]. Fitness is mean accuracy minus 0.01 per selected feature. What is its fitness with six selected features?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(0.80\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(0.74\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(0.86\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(0.20\\)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The average is \\(\\frac{3.20}{4}=0.80\\). The feature penalty is \\(6\\cdot0.01=0.06\\). Fitness becomes \\(0.80-0.06=0.74\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 41–46 · feature-subset wrapper fitness with CV and a size penalty"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-log-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "One-vs-Rest is used for a problem with 5 classes. How many binary classifiers are trained?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(5\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(4\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(10\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(2\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "One model per class is trained: this class against all the others.",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cell 29 (1-based) · One-vs-Rest"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-log-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "A binary logistic model uses \\(p=\\sigma(wx+b)\\) and cross-entropy. With x=2, y=1, w=0, b=0 and learning rate 0.1, what are w and b after one gradient step without regularization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(w=-0.1\\) and \\(b=-0.05\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(w=0.2\\) and \\(b=0.1\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(w=0.1\\) and \\(b=0.05\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(w=0\\) and \\(b=0\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "\\(p=0.5\\). \\(\\frac{dL}{dw}=(p-y)x=-1\\) and \\(\\frac{dL}{db}=-0.5\\). Subtract 0.1 times every gradient: \\(w=0.1\\) and \\(b=0.05\\).",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 17–20 (1-based) · logistic gradient and manual update"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-log-012-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "A softmax classifier has logits \\([\\ln2,\\ln3,\\ln5]\\). What is the cross-entropy for one example whose true class is the third?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(\\ln(10)\\), approximately 2.303"
+      },
+      {
+        "id": "b",
+        "text": "\\(0.5\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(\\ln(2)\\), approximately 0.693"
+      },
+      {
+        "id": "d",
+        "text": "\\(\\ln(5)\\), approximately 1.609"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Exponentiating the logits gives (2,3,5), summing to 10. The true-class probability is 5/10=0.5, so cross-entropy is −ln(0.5)=ln2≈0.693.",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 31–33 (1-based) · softmax and cross-entropy"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-032-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "A logistic classifier uses p = σ(2x − 1) and threshold 0.5. Multiply both weight and bias by 3. What changes for points away from the decision boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The boundary shifts; predicted probabilities stay fixed."
+      },
+      {
+        "id": "b",
+        "text": "The boundary stays fixed; probabilities become more extreme."
+      },
+      {
+        "id": "c",
+        "text": "The boundary stays fixed; predicted classes are reversed."
+      },
+      {
+        "id": "d",
+        "text": "The boundary stays fixed; probabilities remain unchanged."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The new logit is 3(2x − 1). Its sign and zero remain unchanged, preserving classifications at threshold 0.5, while larger absolute logits produce probabilities closer to 0 or 1.",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 6–9 (1-based) · sigmoid score and threshold geometry"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-027-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "Six unordered fruit classes are encoded as numbers 1 through 6 and fitted using squared regression loss. What is the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes every pair of fruit types equally far apart."
+      },
+      {
+        "id": "b",
+        "text": "It imposes an arbitrary ordering and distance on fruit types."
+      },
+      {
+        "id": "c",
+        "text": "It prevents integer labels from entering the loss function."
+      },
+      {
+        "id": "d",
+        "text": "It produces a separate normalized probability for each fruit."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Squared loss penalizes confusing class 1 with class 6 more than confusing class 1 with class 2. That distance is arbitrary for unordered classes; a suitable classification model avoids imposing it.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 24, 33–40 · unordered class labels and feature types"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-bp-005-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "A fully connected network has two inputs, three hidden units and one output. Each hidden unit and the output has its own bias. How many trainable parameters are there?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(9\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(10\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(16\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(13\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Input to hidden: 2×3 weights and 3 biases. Hidden to output: 3 weights and 1 bias. Total: 6+3+3+1=13.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 12–21 · full connectivity and bias"
+      }
+    ],
+    "figure": "dense-network",
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-bp-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "A parameter affects the loss through several paths in a computation graph. How are the gradient contributions combined?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add the contributions from all paths."
+      },
+      {
+        "id": "b",
+        "text": "Always multiply the different path contributions together."
+      },
+      {
+        "id": "c",
+        "text": "Use only the branch with the largest absolute contribution."
+      },
+      {
+        "id": "d",
+        "text": "Ignore every path except the first branch."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Use the chain rule: multiply local derivatives along each path and add contributions from all paths that connect the parameter to the loss.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 45–55 · sum over downstream paths"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-bp-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "Along the only path from w to L, \\(dL/du=2,du/dv=-3,dv/dw=0.5\\). What is \\(dL/dw\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-0.5\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(3\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(-3\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(-6\\)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Multiply derivatives along the single path: 2×(−3)×0.5=−3. If other paths existed, their contributions would have to be added.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF page 47 · chain rule"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-bp-007-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "boolean",
+    "prompt": "The universal approximation theorem guarantees that gradient descent finds the desired function from any initialization.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "Approximation capacity is an existence statement under assumptions about the function, domain, network and activation. It does not guarantee that training finds those parameters, that limited data identify the function or that predictions generalize.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 28–30 · approximation capacity does not guarantee training success"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-bp-009-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "Why are finite differences useful for checking backpropagation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They approximate the loss without evaluating any model outputs."
+      },
+      {
+        "id": "b",
+        "text": "They replace derivatives with exact updates for any step size."
+      },
+      {
+        "id": "c",
+        "text": "They independently approximate derivatives by perturbing parameters."
+      },
+      {
+        "id": "d",
+        "text": "They compute gradients faster regardless of parameter count."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Finite differences estimate derivatives from small parameter perturbations and loss evaluations. Comparing them with backpropagation can reveal gradient errors; step size and floating-point precision limit accuracy.",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
+        "location": "Notebook cells 23–24 (1-based) · Numerical Gradient Check"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-039-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "What is one epoch in ordinary mini-batch training that visits the whole training dataset?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exactly one parameter update regardless of batch size."
+      },
+      {
+        "id": "b",
+        "text": "One evaluation of the final test set."
+      },
+      {
+        "id": "c",
+        "text": "One activation function in the last layer."
+      },
+      {
+        "id": "d",
+        "text": "One pass through the training examples."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "An epoch is one pass through the training examples. Mini-batch training normally performs several parameter updates during that pass.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 57 · epoch loop in full-batch gradient descent"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-042-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "Two hidden sigmoid neurons have identical input weights, biases and output weights. They receive the same inputs and deterministic gradient updates. Why is this symmetry undesirable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They must produce different outputs despite their identical inputs."
+      },
+      {
+        "id": "b",
+        "text": "They receive identical gradients and can keep learning the same feature."
+      },
+      {
+        "id": "c",
+        "text": "They cancel each other's gradients and force every layer to stop learning."
+      },
+      {
+        "id": "d",
+        "text": "They must reverse the signs of their weights after the first update."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "With identical connections and the same inputs, both the forward activations and the backpropagated contributions are identical. The update preserves this symmetry. Different initialisations can let the neurons learn different roles.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF page 39 · initialization; chain-rule symmetry through identical units"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-045-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "A regression network must predict positive and negative temperatures without a predetermined range. Which output activation fits this requirement directly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The identity function."
+      },
+      {
+        "id": "b",
+        "text": "A sigmoid without rescaling."
+      },
+      {
+        "id": "c",
+        "text": "A softmax over one output."
+      },
+      {
+        "id": "d",
+        "text": "A binary threshold function."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Identity output allows the weighted sum to be an arbitrary real number. The other options limit output or express categories instead of the desired temperature.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 31–33 · regression output and task-appropriate loss"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-036-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "A hidden sigmoid neuron has activation \\(a=0.5\\) and feeds two output nodes. The output deltas are \\(\\delta _{1}=2\\) and \\(\\delta _{2}=-1\\), with connection weights \\(v_{1}=3\\) and \\(v_{2}=4\\). What is the hidden neuron’s delta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-0.5\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(0.5\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(2\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(2.5\\)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Sum downstream contributions: 3×2+4×(−1)=2. The local sigmoid derivative is a(1−a)=0.25, giving hidden delta 2×0.25=0.5.",
+    "source": "Slide-based practice",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 45–55 · hidden-layer chain rule"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-models-visual-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "The join-the-dots model fits the displayed training points exactly. What is the soundest way to decide whether it generalizes better than the quadratic model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare performance on validation data using the same evaluation procedure."
+      },
+      {
+        "id": "b",
+        "text": "Select join-the-dots solely because its training error is smallest."
+      },
+      {
+        "id": "c",
+        "text": "Select the model with the greatest number of adjustable parameters."
+      },
+      {
+        "id": "d",
+        "text": "Tune both models repeatedly against the final test labels until one wins."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Training fit alone cannot establish generalization. Use held-out validation or cross-validation for model selection, then reserve the test set for evaluating the selected procedure.",
+    "difficulty": "medium",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 5–9 · training fits versus generalization"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/week10.pdf",
+        "location": "PDF page 16"
+      }
+    ],
+    "illustrations": [
+      {
+        "src": "illustrations/in3050-models.webp",
+        "alt": "The same data are fitted by a straight line, a quadratic curve, and a join-the-dots curve.",
+        "caption": "Model selection · week 10, PDF page 16",
+        "placement": "question",
+        "sourceRef": {
+          "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/week10.pdf",
+          "location": "PDF page 16"
+        }
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-eval-006-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "What is the main purpose of nested cross-validation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inner folds evaluate the procedure; outer folds select settings."
+      },
+      {
+        "id": "b",
+        "text": "Inner and outer folds both select settings on the same test split."
+      },
+      {
+        "id": "c",
+        "text": "Inner and outer folds both estimate only the training error."
+      },
+      {
+        "id": "d",
+        "text": "Inner folds select settings; outer folds evaluate the procedure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Each outer training split contains an inner model-selection procedure. The outer held-out fold evaluates that entire procedure without taking part in its choices.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 27–30 · preprocessing leakage and nested cross-validation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-eval-009-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "What happens to TPR and FPR when the threshold for predicting positive is increased, while the scores are kept fixed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are not altered because AUC is constant."
+      },
+      {
+        "id": "b",
+        "text": "Both can only decrease or remain unchanged"
+      },
+      {
+        "id": "c",
+        "text": "TPR must increase while FPR decreases"
+      },
+      {
+        "id": "d",
+        "text": "Both have to increase"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The same number of examples or fewer are predicted positive. Neither the true-positive count nor the false-positive count can increase.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 41–46 · threshold, TPR, FPR and ROC"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-eval-010-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "Training and validation errors are both high and become similar as training data increase. What should you investigate first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the model, features or optimization prevent an adequate fit."
+      },
+      {
+        "id": "b",
+        "text": "Whether more of the same data are guaranteed to eliminate the error."
+      },
+      {
+        "id": "c",
+        "text": "Whether all training examples should be replaced with test examples."
+      },
+      {
+        "id": "d",
+        "text": "Whether lower training error always implies worse predictions."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "High training and validation errors suggest underfitting, inadequate features or incomplete optimization. Check convergence and investigate a more suitable representation or flexibility using validation data. The pattern alone is not proof of a bias–variance diagnosis.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 43 · high training and validation error"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-eval-013-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "Of 10,000 examples, 100 are positive. At a fixed threshold TPR=0.80 and FPR=0.02. Approximately what is positive-class precision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(28.8 \\%\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(80.0 \\%\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(2.0 \\%\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(98.0 \\%\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "\\(\\mathrm{TP}=0.80\\cdot100=80\\). \\(\\mathrm{FP}=0.02\\cdot9900=198\\). \\(\\mathrm{Precision}=\\frac{80}{80+198}\\approx0.288\\). A low FPR can give many false positives to rare positives.",
+    "source": "Slide-based practice",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 39–44, 56 · rates under class imbalance"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-047-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "A dataset contains 950 negative and 50 positive examples. A model always predicts the negative class. What are its accuracy and its recall for the positive class?",
+    "options": [
+      {
+        "id": "a",
+        "text": "5% accuracy and 100% recall."
+      },
+      {
+        "id": "b",
+        "text": "0% accuracy and 0% recall."
+      },
+      {
+        "id": "c",
+        "text": "95% accuracy and 0% recall."
+      },
+      {
+        "id": "d",
+        "text": "95% accuracy and 95% recall."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "950 of 1,000 becomes correct, so the accuracy is 95%. None of the 50 positives are found, so positive recall is 0. The example shows why accuracy alone can hide a problem by imbalance.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 40 · majority-class baseline and misleading accuracy"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-054-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "Two random subsets of a validation set favor different values of k for kNN. What is the most reasonable interpretation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Validation rankings can vary with the sample; use more robust validation."
+      },
+      {
+        "id": "b",
+        "text": "kNN is implemented incorrectly whenever two subsets choose different k."
+      },
+      {
+        "id": "c",
+        "text": "The largest k is preferable whenever two validation rankings disagree."
+      },
+      {
+        "id": "d",
+        "text": "Repeatedly selecting k on the test set removes model-selection bias."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Validation performance depends on the examples being evaluated. Cross-validation can make selection less dependent on one split, without guaranteeing identical rankings across samples.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 31–32 · variability between partitions and repeated validation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-058-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "At a threshold, TP=6, FN=4, FP=3 and TN=27. Which \\((FPR,TPR)\\) point is plotted on the ROC curve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\((0.30; 0.60)\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\((0.60; 0.10)\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\((0.10; 0.67)\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\((0.10; 0.60)\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "\\(\\mathrm{FPR}=\\frac{\\mathrm{FP}}{\\mathrm{FP}+\\mathrm{TN}}=\\frac3{30}=0.10\\). \\(\\mathrm{TPR}=\\frac{\\mathrm{TP}}{\\mathrm{TP}+\\mathrm{FN}}=\\frac6{10}=0.60\\). Precision \\(\\frac{6}{9}\\) does not belong to the \\(y\\) axis of a ROC curve.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 41, 43, 46 · FPR and TPR"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-059-v2-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "What is a statistical inductive bias?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assumptions that restrict or favor particular learned relationships"
+      },
+      {
+        "id": "b",
+        "text": "An additive constant that shifts the output of every model"
+      },
+      {
+        "id": "c",
+        "text": "A numerical error caused only by a flawed optimizer implementation"
+      },
+      {
+        "id": "d",
+        "text": "A sampling error removed by increasing the size of the final test set"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "An inductive bias consists of assumptions or preferences that guide generalization from finite data. It is distinct from an additive bias parameter in a neuron.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 37 · inductive bias"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-060-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "boolean",
+    "prompt": "A model can perform well on a random holdout similar to training data and still perform poorly on a new population with different patterns.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "Held-out evaluation estimates performance for the distribution represented by those data. A new population can change relationships or measurement conditions, so strong internal results need not imply strong external performance.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 10–14, 35 · external validity and distribution shift"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-reg-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Which penalties does elastic net combine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absolute-error and squared-error losses only."
+      },
+      {
+        "id": "b",
+        "text": "Bagging and boosting votes only."
+      },
+      {
+        "id": "c",
+        "text": "L1 and L2 coefficient penalties."
+      },
+      {
+        "id": "d",
+        "text": "Two gradient-descent learning rates."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Elastic net combines the L1 preference for sparsity with L2 shrinkage. The two strengths are tuned with validation or CV; correlated features can make both preferences useful.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 35 · elastic net"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-reg-011-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "For \\(J=L_{data}+\\lambda w^2\\), let \\(dL_{data}/dw=-2,w=3,\\lambda=0.5\\). What is w after a gradient step with learning rate 0.1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(2.9\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(3.2\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(2.5\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(2.8\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The gradient of the penalty is \\(2\\lambda w=3\\). The total gradient is \\(-2+3=1\\), so \\(w_{\\mathrm{new}}=3-0.1\\cdot1=2.9\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 28–29 · differentiating a squared-weight penalty"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-reg-012-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Models A=(2,0) and B=(1,1) have equal data loss and no bias penalty. How do L1 and squared-L2 penalties compare?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1 ties; squared L2 favors B."
+      },
+      {
+        "id": "b",
+        "text": "\\(L_1\\) favours \\(B\\); \\(L_2\\) equals"
+      },
+      {
+        "id": "c",
+        "text": "Both penalties favour \\(A\\)"
+      },
+      {
+        "id": "d",
+        "text": "Both penalties are equal"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "\\(L_1\\): \\(\\lvert2\\rvert+0=\\lvert1\\rvert+\\lvert1\\rvert=2\\). \\(L_2\\): \\(2^2+0^2=4\\) against \\(1^2+1^2=2\\). Distributed weights get lower \\(L_2\\) in this example.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 31–32 · L1 ties and L2 preference"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-067-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "A feature is rescaled to \\(x'=100x\\). Keep predictions unchanged by using \\(w'=w/100\\). At unchanged λ, what happens to this weight’s contribution to \\(\\lambda w^2\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The contribution will be 100 times larger."
+      },
+      {
+        "id": "b",
+        "text": "The contribution will be exactly zero."
+      },
+      {
+        "id": "c",
+        "text": "The contribution becomes \\(\\frac1{10\\,000}\\) of the original."
+      },
+      {
+        "id": "d",
+        "text": "The contribution is unchanged because the prediction is unchanged."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The new weight is squared: \\(\\left(\\frac w{100}\\right)^2=\\frac{w^2}{10\\,000}\\). The regularization of coefficients therefore depends on the scale of features, although rescale of the weight may retain the predictions.",
+    "source": "Supplementary notebook practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 28–33 · squared coefficient penalty"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
+        "location": "Notebook cell 26 (1-based) · L1, Feature Scaling, and Leakage"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-003-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "What does a standard RNN pass from one time step to the next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One independent class label for the entire dataset."
+      },
+      {
+        "id": "b",
+        "text": "A hidden state summarizing previously processed inputs."
+      },
+      {
+        "id": "c",
+        "text": "Only the number of completed training epochs."
+      },
+      {
+        "id": "d",
+        "text": "The future inputs before they have been observed."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The recurrent state allows the output to depend on the previous elements of the sequence.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 72–75 · recurrent state"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-009-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "boolean",
+    "prompt": "A standard RNN reuses the same recurrent weight matrix at every time step.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "The same transition function is used for each step. This means that longer sequences do not require a separate new set of weights per time.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 75 · shared matrices across time"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-013-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "A scalar RNN uses \\(h_t=0.5h_{t-1}+2x_t\\), no bias and identity activation. Given \\(h_0=1,x_1=1,x_2=-1\\), what is \\(h_2\\)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(-0.75\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(-1.5\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(0.75\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(2.5\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "First \\(h_1=0.5\\cdot1+2\\cdot1=2.5\\). So \\(h_2=0.5\\cdot2.5+2\\cdot(-1)=1.25-2=-0.75\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 73–75 · recurrent computation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-004-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "What is an embedding for a word or token?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An answer key that makes training unnecessary"
+      },
+      {
+        "id": "b",
+        "text": "A unique text file with all previous predictions"
+      },
+      {
+        "id": "c",
+        "text": "A forced one-hot vector with exactly one digit"
+      },
+      {
+        "id": "d",
+        "text": "A learned, dense vector representation"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A token embedding is a learned dense vector, usually much smaller than a vocabulary-sized one-hot vector. Useful similarities may be reflected in vector relationships; interpretability is not guaranteed.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 79–82 · embeddings"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-006-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "Why can gradients vanish through many sigmoid hidden layers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every bias is automatically reset to zero."
+      },
+      {
+        "id": "b",
+        "text": "The sigmoid derivative exceeds one everywhere."
+      },
+      {
+        "id": "c",
+        "text": "Backpropagation counts neurons without using weights."
+      },
+      {
+        "id": "d",
+        "text": "Many small activation derivatives are multiplied along a path."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A sigmoid derivative is at most 0.25 and is especially small in saturation. Chain-rule products across many layers can shrink strongly; weight matrices also affect gradient magnitudes.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 31 · vanishing sigmoid derivatives"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-007-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "A pooling window contains the values 1, 5, 3 and 7. What gives max pooling and average pooling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Max: 5. Average: 4."
+      },
+      {
+        "id": "b",
+        "text": "Max: 7. Average: 3."
+      },
+      {
+        "id": "c",
+        "text": "Max: 7. Average: 4."
+      },
+      {
+        "id": "d",
+        "text": "Max: 16. Average: 7."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Max pooling selects the largest value. The average is \\(\\frac{1+5+3+7}{4}=\\frac{16}{4}=4\\).",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 61–63 · pooling"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-deep-012-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "One convolution filter covers \\(3\\times3\\) pixels in an RGB image and uses all 3 channels. With one bias for the filter, how many trainable parameters does it have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(10\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(9\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(82\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(28\\)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A 3×3 filter spanning three channels has 27 weights. Add one bias for 28 trainable parameters, reused at every spatial position.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 37–39, 52–53 · channels and shared filters"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-075-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "A 1D filter [1,-1] slides over [3,5,2] with stride 1, no padding and no bias. Each output is a left-to-right dot product without reversing the filter. What is the output?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\([-2, 3]\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\([2, -3]\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\([3, 5, 2]\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\([8, 7]\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The windows are [3,5] and [5,2]. Their dot products with [1,-1] are −2 and 3. The stated convention matches the cross-correlation operation commonly called convolution in CNN implementations.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 38–50 · local inner product"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-extra-ml-078-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "boolean",
+    "prompt": "A \\(y=F(x)+x\\) residual block with \\(F(x)=0\\) preserves the input \\(x\\), instead of passing zero on.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "true",
+    "explanation": "The identity path gives y=F(x)+x=0+x=x. This represents passing the input unchanged; it does not itself guarantee successful optimization or better generalization.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 65 · identity residual path"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-06-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Three merges in an agglomerative dendrogram occur at heights 2, 5, and 9. You start with four observations. How many clusters do you get by cutting the dendrogram horizontally at height 6?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One cluster."
+      },
+      {
+        "id": "b",
+        "text": "Three clusters."
+      },
+      {
+        "id": "c",
+        "text": "Four clusters."
+      },
+      {
+        "id": "d",
+        "text": "Two clusters."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The merges at 2 and 5 are below the cut. Each reduces the number of clusters by one, taking it from four to two.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 14, 28, 45 · dendrogram cuts"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-07-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "The four pairwise distances across two clusters are 2, 4, 6, and 12. What is the distance between the clusters under average linkage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2."
+      },
+      {
+        "id": "b",
+        "text": "5."
+      },
+      {
+        "id": "c",
+        "text": "6."
+      },
+      {
+        "id": "d",
+        "text": "12."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Average linkage takes the mean of the distances across the two clusters. Their sum is 24, so the mean is 6.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 38 · group-average linkage"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-12-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Consider the clusters {0, 2} and {4, 6} on the number line, using squared Euclidean distance. By how much does WCSS increase if the clusters merge, as measured by Ward linkage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4."
+      },
+      {
+        "id": "b",
+        "text": "8."
+      },
+      {
+        "id": "c",
+        "text": "20."
+      },
+      {
+        "id": "d",
+        "text": "16."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Before the merge, the centroids are 1 and 5 and the total WCSS is 4. After the merge, the centroid is 3 and WCSS is 20. Ward linkage uses the increase of 16.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 39 · Ward WCSS criterion"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-09-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "You are training a denoising autoencoder on images with some pixels removed. What should the model compare each reconstruction with during training?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The image after the pixels were removed."
+      },
+      {
+        "id": "b",
+        "text": "The corresponding clean image."
+      },
+      {
+        "id": "c",
+        "text": "A class label for the image."
+      },
+      {
+        "id": "d",
+        "text": "The latent code before decoding."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The model receives the corrupted image as input and uses the clean image as its target. The reconstruction loss rewards recovering the missing information.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 68–69 · denoising target"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-11-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Run one full k-means iteration on the points 0, 2, 3, and 9, starting with centroids 0 and 8. After that iteration, what is the sum of squared distances from the assigned points to their updated centroids?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(13\\)."
+      },
+      {
+        "id": "b",
+        "text": "\\(\\frac{7}{3}\\)."
+      },
+      {
+        "id": "c",
+        "text": "\\(\\frac{14}{9}\\)."
+      },
+      {
+        "id": "d",
+        "text": "\\(\\frac{14}{3}\\)."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The points 0, 2 and 3 are closest to 0, while 9 is closest to 8. The new centroids are \\(\\frac{5}{3}\\) and 9. The sum will be \\(\\frac{25+1+16}{9}+0=\\frac{14}{3}\\).",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 47, 58–59 · k-means updates"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-14-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "difficulty": "medium",
+    "prompt": "Three principal components explain 8, 3, and 1 units of variance, respectively. How many components do you need to retain at least 95% of the total variance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One component."
+      },
+      {
+        "id": "b",
+        "text": "Three components."
+      },
+      {
+        "id": "c",
+        "text": "Two components."
+      },
+      {
+        "id": "d",
+        "text": "It cannot be determined from the explained variance alone."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Total variance is 12. The first two components explain \\(\\frac{11}{12}\\approx91.7\\,\\%\\), below 95%. Adding the third component captures all the variance.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 74–77, 82–83 · explained variance"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-unsupervised-15-slides-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "boolean",
+    "difficulty": "medium",
+    "prompt": "For a dataset with curved structure, small distances between groups in a 2D t-SNE plot are enough to rank the global distances between those groups in the original data.",
+    "options": [
+      {
+        "id": "true",
+        "text": "True"
+      },
+      {
+        "id": "false",
+        "text": "False"
+      }
+    ],
+    "correctOptionId": "false",
+    "explanation": "t-SNE is designed primarily to preserve local neighbourhoods. The global geometry and distances between separate groups in the plot can differ from those in the original data.",
+    "source": "Slide-based practice",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 74, 85, 87 · local-neighborhood visualization"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-svm-margin",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "For a separable dataset, what does a linear hard-margin SVM change when maximizing the margin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It moves the training samples away from their nearest neighbors."
+      },
+      {
+        "id": "b",
+        "text": "It chooses a separating hyperplane far from the nearest samples."
+      },
+      {
+        "id": "c",
+        "text": "It replaces the linear kernel with a nonlinear decision rule."
+      },
+      {
+        "id": "d",
+        "text": "It minimizes every sample’s distance from the decision boundary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The data points remain fixed. The weights and intercept define the hyperplane; maximizing its perpendicular distance to the closest training points gives the hard margin. This is a geometric preference that can help generalization, not a guarantee of lower test error.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF page 20 · hyperplane, margin and support vectors"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-transfer",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "You have few labeled images for a new task related to a pretrained CNN’s task. What does using the CNN as a fixed feature extractor mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Train the complete CNN from random weights on the new images."
+      },
+      {
+        "id": "b",
+        "text": "Change the class names while keeping the original output layer."
+      },
+      {
+        "id": "c",
+        "text": "Freeze the pretrained feature layers and train a new output head."
+      },
+      {
+        "id": "d",
+        "text": "Use the new test labels to choose each pretrained filter."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A fixed extractor reuses learned features while fitting a task-specific head. Fine-tuning additionally updates some or all pretrained layers. Related tasks can share useful lower-level features, but transfer quality still needs validation.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 31–32 · transfer learning and fixed feature extraction"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-attention",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "In “The dog lay down because it was tired,” what does attention help a Transformer represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The input words sorted independently of their surrounding context."
+      },
+      {
+        "id": "b",
+        "text": "A fixed grammatical rule that proves what “it” means in every sentence."
+      },
+      {
+        "id": "c",
+        "text": "A recurrent state that must process only the immediately preceding token."
+      },
+      {
+        "id": "d",
+        "text": "Relationships between relevant input elements, such as “it” and “the dog”."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Attention combines information from relevant elements in context. This can support reference resolution, but an attention pattern is not proof of human-like understanding or guaranteed correct interpretation.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 33–36 · attention and Transformer variants"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-fine-tuning",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "How does fine-tuning a pretrained foundation model differ from giving a frozen model an ordinary prompt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fine-tuning updates parameters using additional training data."
+      },
+      {
+        "id": "b",
+        "text": "Fine-tuning only places instructions in the input context."
+      },
+      {
+        "id": "c",
+        "text": "Prompting necessarily retrains all of the model’s parameters."
+      },
+      {
+        "id": "d",
+        "text": "Both procedures always update exactly the same parameters."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Fine-tuning trains on additional task or domain data and updates parameters. Ordinary inference with a prompt changes the context supplied to fixed parameters. A foundation model can support many downstream tasks; this does not guarantee the best result on every one.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 39–43 · foundation models and adaptation"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-agentic",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "Which example best illustrates the multi-step agentic behavior described in the introduction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A model returns one image in response to a supplied text prompt."
+      },
+      {
+        "id": "b",
+        "text": "A classifier assigns one fixed label to each independent input."
+      },
+      {
+        "id": "c",
+        "text": "A system selects tools, acts toward a goal and uses results to choose its next step."
+      },
+      {
+        "id": "d",
+        "text": "A lookup table returns the stored definition of each requested term."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The defining contrast here is a system acting through a feedback loop toward a goal, often with tools. Generating one output can be part of that loop, but generation alone does not establish multi-step agent behavior.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+        "location": "PDF pages 17–20 · narrow, generative, agentic and general AI"
+      },
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 45–46 · agent loop"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-gp-subtree",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "In tree-based genetic programming, which operation is subtree mutation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swap a subtree of one program with a subtree from another parent."
+      },
+      {
+        "id": "b",
+        "text": "Replace a selected subtree with a newly generated valid subtree."
+      },
+      {
+        "id": "c",
+        "text": "Sort all terminal nodes while keeping every function node fixed."
+      },
+      {
+        "id": "d",
+        "text": "Change all program outputs to the fittest parent’s output values."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Subtree mutation replaces part of one parent with a newly generated subtree. Exchanging subtrees between two parents is subtree crossover. Function arity and any type constraints must still permit a valid program.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 73–79 · tree representation and variation operators"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-order-crossover",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "choice",
+    "prompt": "For a permutation of cities, what is the central idea of order crossover?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Average the numeric city identifiers at corresponding positions."
+      },
+      {
+        "id": "b",
+        "text": "Keep all cities in their original absolute positions in both parents."
+      },
+      {
+        "id": "c",
+        "text": "Copy independent random cities without checking for duplicates."
+      },
+      {
+        "id": "d",
+        "text": "Copy a segment and fill missing cities in the other parent’s order."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Order crossover preserves a selected segment and relative order information while filling each missing city once. Ordinary independent coordinate recombination can duplicate or omit cities; numeric averaging does not respect a permutation representation.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 67–70 · conserving order and order crossover"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-ranking-calibration",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "Every predicted positive-class score is divided by 10. The ranking is unchanged. What can happen at an unchanged threshold of 0.5?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ROC-AUC must fall because all probabilities are smaller."
+      },
+      {
+        "id": "b",
+        "text": "ROC-AUC is unchanged, but threshold-based predictions can change."
+      },
+      {
+        "id": "c",
+        "text": "Both ROC-AUC and the threshold-based predictions must stay identical."
+      },
+      {
+        "id": "d",
+        "text": "The positive labels must be divided by 10 to match the new scores."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "ROC-AUC uses score ordering and is invariant to a strictly increasing transformation. An unchanged numerical decision threshold can select a different set of positives, potentially none. A high ranking score therefore does not establish good calibration or useful precision/recall at a chosen threshold.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 58–59 · ranking versus calibration and threshold behavior"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-mae-mse",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "An application measures prediction errors in minutes and wants an error metric in minutes that penalizes large misses more strongly than MAE. Which metric fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mean squared error (MSE)."
+      },
+      {
+        "id": "b",
+        "text": "Classification accuracy."
+      },
+      {
+        "id": "c",
+        "text": "Root mean squared error (RMSE)."
+      },
+      {
+        "id": "d",
+        "text": "Mean signed error."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "RMSE squares residuals, averages them and takes a square root, restoring the target units. MSE has squared units; MAE uses absolute errors. Mean signed error can hide large errors through cancellation.",
+    "source": "Slide-based practice",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 37 · MAE, MSE, RMSE and units"
+      }
+    ],
+    "reviewedForExam": true
+  },
+  {
+    "id": "in3050-slides-2026-categorical-loss",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "Rows of Y contain predicted softmax probabilities and rows of T are one-hot targets. Which code computes the standard categorical cross-entropy averaged over examples?",
+    "options": [
+      {
+        "id": "a",
+        "text": "-np.mean(np.sum(T * np.log(Y), axis=1))"
+      },
+      {
+        "id": "b",
+        "text": "np.mean(np.sum(T * np.log(Y), axis=1))"
+      },
+      {
+        "id": "c",
+        "text": "-np.sum(T * np.log(Y), axis=0)"
+      },
+      {
+        "id": "d",
+        "text": "np.mean((T - Y) ** 2)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Sum the target-class negative log probability across classes for each row, then average over rows. The minus sign converts log likelihood to a minimized loss. In real code, handle probabilities near zero safely. This is a corrected teaching adaptation of the flawed sample loss item.",
+    "source": "Slide-based practice",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 32–33 · categorical cross-entropy for one example and a dataset"
+      },
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "PDF pages 26–27 · original loss question with missing minus sign"
+      }
+    ],
+    "adaptationNote": "Adapted from the sample loss question: the missing minus sign and class/sample reduction are corrected; these are new alternatives.",
+    "codeOptions": true,
+    "reviewedForExam": true
+  }
+]

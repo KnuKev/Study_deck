@@ -1,0 +1,2519 @@
+[
+  {
+    "id": "in3050-course-sample-2026-01",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "What is common for algorithms such as greedy search, hill climbing, and gradient descent/ascent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They find local optima"
+      },
+      {
+        "id": "b",
+        "text": "They explore the entire search space"
+      },
+      {
+        "id": "c",
+        "text": "They will stop if they find a better neighboring solution"
+      },
+      {
+        "id": "d",
+        "text": "Initial solution does not matter for them"
+      },
+      {
+        "id": "e",
+        "text": "They use temperature and reduce temperature over time"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The lecture intends the limitation to local optima (A). These methods use local or greedy decisions and do not generally guarantee a global optimum; the starting point can matter. Simulated annealing, unlike the listed methods, uses a temperature. The solution slide labels E and describes a differently ordered option list, so the original is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 1 · PDF page 2; solution page 3"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The solution letter and explanation do not match the displayed option order.",
+    "practiceKey": "in3050-exact-ee8f2997c7abf22f"
+  },
+  {
+    "id": "in3050-course-sample-2026-02",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "Which one is NOT a “Discrete” optimization problem?\n\n• *Hint: A Hamiltonian cycle is a closed loop in a graph that visits every vertex exactly once and returns to the starting vertex.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selecting a subset of items from a finite collection to maximize value while satisfying a capacity constraint."
+      },
+      {
+        "id": "b",
+        "text": "Determining an optimal Hamiltonian cycle in a weighted graph representing cities and intercity distances"
+      },
+      {
+        "id": "c",
+        "text": "Optimizing the geometric shape and structural parameters of an aircraft component, where decision variables vary continuously over a design space."
+      },
+      {
+        "id": "d",
+        "text": "Assigning courses, rooms, and time slots to minimize scheduling conflicts under a finite set of combinatorial constraints"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "C is the continuous problem: geometric design parameters vary over real values. Subset selection, Hamiltonian tours and finite scheduling assignments are discrete. The solution labels D but describes the aircraft-design option C; the key here is corrected to C.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 2 · PDF page 4; solution page 5"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "sourceIssue": "The solution says D but describes C. The answer key is corrected to C.",
+    "practiceKey": "in3050-exact-f4ceafc519d4a860"
+  },
+  {
+    "id": "in3050-course-sample-2026-03",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "In logistic regression, we first apply a linear mapping and then pass it through a sigmoid function. For binary classification, what is the meaning/interpretation of the output of the sigmoid function for an input x?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Predicted probability that the target label y=1 conditioned on the input features"
+      },
+      {
+        "id": "b",
+        "text": "Cross-entropy Loss value"
+      },
+      {
+        "id": "c",
+        "text": "Gradient w.r.t. initial weights"
+      },
+      {
+        "id": "d",
+        "text": "Gradient w.r.t. initial input variables"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The sigmoid output is the model estimate of P(y=1 | x). Applying a threshold converts this probability into a hard class prediction; it is neither a loss nor a derivative.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 3 · PDF page 6; solution page 7"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-d374d337a40911b5"
+  },
+  {
+    "id": "in3050-course-sample-2026-04",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "For binary classification and one-hot labels, what is the “Negative logarithm of the predicted probability of the ground-truth class for a single data point (x_i,y_i)”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The probability of predicting the ground truth"
+      },
+      {
+        "id": "b",
+        "text": "Predicted probability that the target label y=1 conditioned on the input features"
+      },
+      {
+        "id": "c",
+        "text": "Predicted probability that the target label y=0 conditioned on the input features"
+      },
+      {
+        "id": "d",
+        "text": "Gradient w.r.t. initial weights"
+      },
+      {
+        "id": "e",
+        "text": "Gradient w.r.t. initial input variables"
+      },
+      {
+        "id": "f",
+        "text": "The cross-entropy loss of prediction for that data point"
+      }
+    ],
+    "correctOptionId": "f",
+    "explanation": "For one example with one-hot targets, cross-entropy is minus the log probability assigned to its true class. A larger true-class probability therefore gives a smaller loss.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 4 · PDF page 8; solution page 9"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-dc0ecea49fd3c020"
+  },
+  {
+    "id": "in3050-course-sample-2026-05",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "For a neural network training algorithm, which property of the relation between weights and outputs is generally desirable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Very small changes in the weights cause very large, unpredictable changes in the output."
+      },
+      {
+        "id": "b",
+        "text": "Small changes in the weights cause small, smooth changes in the output."
+      },
+      {
+        "id": "c",
+        "text": "Small changes in the weights cause no change at all in the output."
+      },
+      {
+        "id": "d",
+        "text": "The output does not depend on the weights."
+      },
+      {
+        "id": "e",
+        "text": "The output always changes randomly, regardless of the weights."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Smooth dependence on weights makes local gradient information useful for training. Smoothness alone does not guarantee convergence or prevent exploding or vanishing gradients; the activation, weights and optimizer also matter.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 5 · PDF page 10; solution page 11"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-db96ec1769a10b0f"
+  },
+  {
+    "id": "in3050-course-sample-2026-06",
+    "courseId": "IN3050",
+    "topicId": "ai-deep-learning",
+    "type": "choice",
+    "prompt": "Which architecture has these features?\n\n• “Parameter sharing”,\n\n• “localized pattern detection over all the input using inner product as a similarity measure”,\n\n• and “Hierarchical feature/pattern recognition across layers where complex features are extracted in deeper layers”",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recurrent Neural Networks"
+      },
+      {
+        "id": "b",
+        "text": "Transformers"
+      },
+      {
+        "id": "c",
+        "text": "Fully Connected and Feedforward Neural Networks"
+      },
+      {
+        "id": "d",
+        "text": "Convolutional Neural Networks"
+      },
+      {
+        "id": "e",
+        "text": "Diffusion Models"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A CNN shares each local filter across positions. A filter computes inner products with local patches, and successive layers can combine simple patterns into more complex features.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 6 · PDF page 12; solution page 13"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-15837bb6a4bc4c22"
+  },
+  {
+    "id": "in3050-course-sample-2026-07",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "In the context of training a neural network, what does gradient descent do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It updates the weights in the direction that increases the loss (difference between predicted output and target output)."
+      },
+      {
+        "id": "b",
+        "text": "It updates the weights in the direction that minimizes the loss (difference between predicted output and target output)."
+      },
+      {
+        "id": "c",
+        "text": "It automatically chooses the optimal number of hidden units in the network."
+      },
+      {
+        "id": "d",
+        "text": "It automatically chooses the optimal number of layers in the network."
+      },
+      {
+        "id": "e",
+        "text": "It sets all weights to zero to avoid overfitting."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Gradient descent subtracts a positive learning rate times the gradient. This is a local direction for decreasing loss, not a guarantee of the global minimum or a rule for choosing the architecture.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 7 · PDF page 14; solution page 15"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-7d7d8a541ce80ad9"
+  },
+  {
+    "id": "in3050-course-sample-2026-08",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "In a multimodal fitness landscape, why is preserving population diversity important in a genetic algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It guarantees convergence to the global optimum"
+      },
+      {
+        "id": "b",
+        "text": "It allows the population to explore and maintain several peaks (niches) simultaneously"
+      },
+      {
+        "id": "c",
+        "text": "It reduces computational cost by discarding low-fitness individuals quickly"
+      },
+      {
+        "id": "d",
+        "text": "It ensures that selection pressure is always maximal"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Diversity supports exploration of several basins or niches instead of premature collapse to one. It does not guarantee a global optimum, and maximal selection pressure can destroy it.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 8 · PDF page 16; solution page 17"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-ad1b04f3d9574bf4"
+  },
+  {
+    "id": "in3050-course-sample-2026-09",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "multi",
+    "prompt": "Which of the following statements about evolutionary algorithms are correct? (Select TWO)",
+    "options": [
+      {
+        "id": "a",
+        "text": "If a genetic algorithm is stuck in a local minimum, increasing the selection pressure is the best way to help it escape."
+      },
+      {
+        "id": "b",
+        "text": "Rank-based selection in an evolutionary algorithm is more likely than fitness-proportionate selection to cause premature convergence."
+      },
+      {
+        "id": "c",
+        "text": "In a genetic algorithm solving a traveling salesman problem (TSP), replacing a city with a random city is a good mutation operator because it preserves the validity of the tour."
+      },
+      {
+        "id": "d",
+        "text": "When a GA shows high diversity in offspring but very slow improvement in fitness, adding elitism (keeping the best individuals each generation) can help preserve good solutions and speed up progress."
+      },
+      {
+        "id": "e",
+        "text": "Evolutionary algorithms are generally effective for difficult optimization problems (including discrete ones) with complex, non-convex, or non-differentiable fitness landscapes."
+      }
+    ],
+    "correctOptionId": "d,e",
+    "explanation": "D and E are correct. Elitism can retain good solutions; evolutionary search can be useful when gradients are unavailable. Stronger selection can worsen premature convergence, and replacing one city with an arbitrary city can invalidate a permutation.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 9 · PDF page 18; solution page 19"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-66fa542f95741203"
+  },
+  {
+    "id": "in3050-course-sample-2026-10",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "multi",
+    "prompt": "Which TWO statements are NOT correct? (Select two)",
+    "options": [
+      {
+        "id": "a",
+        "text": "More complex models are usually more interpretable than simpler ones; there’s no trade-off between accuracy and interpretability."
+      },
+      {
+        "id": "b",
+        "text": "With more data, deeper neural networks typically continue to improve, while mid-depth and shallow/classical models often saturate earlier (they can still improve, but gains taper sooner)."
+      },
+      {
+        "id": "c",
+        "text": "ReLU helped drive deep learning progress by mitigating vanishing gradients relative to sigmoid/tanh, enabling faster training of hidden layers."
+      },
+      {
+        "id": "d",
+        "text": "Scaling up deep learning brings accuracy gains but also raises compute/energy concerns; improving efficiency is an active research area."
+      },
+      {
+        "id": "e",
+        "text": "Moravec’s paradox says perception and locomotion are easy for AI while higher-level reasoning is hard—the opposite of human abilities."
+      }
+    ],
+    "correctOptionId": "a,e",
+    "explanation": "A and E reverse the usual conceptual claims. Complex models are generally harder to explain, and Moravec contrasts relatively easy formal reasoning for machines with difficult sensorimotor skills. ReLU, data scale and compute costs are part of the included lecture material; none implies guaranteed accuracy on every task.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 10 · PDF page 20; solution page 21"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-7b9c7426350334ae"
+  },
+  {
+    "id": "in3050-course-sample-2026-11",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "In Support Vector Machines (SVMs) with a linear kernel, what is the primary purpose of maximizing the margin between classes, and how does it impact the decision boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizing the margin reduces the generalization error by increasing the distance between support vectors."
+      },
+      {
+        "id": "b",
+        "text": "The decision boundary becomes a non-linear function, making it suitable for complex datasets."
+      },
+      {
+        "id": "c",
+        "text": "Maximizing the margin reduces the impact of outliers by minimizing the distance of each data point from the boundary."
+      },
+      {
+        "id": "d",
+        "text": "The support vectors themselves are adjusted to minimize the classification error within each class."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A is the intended answer, but its wording is imprecise. The margin is the perpendicular distance from the separating hyperplane to the nearest training points, not the arbitrary distance between support vectors. Training points are fixed; the boundary changes. A wider margin can support generalization, but cannot guarantee lower error. This original is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 11 · PDF page 22; solution page 23"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The intended option confuses the margin with distance between support vectors.",
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1"
+  },
+  {
+    "id": "in3050-course-sample-2026-12",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "In crowding, each offspring typically replaces:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A randomly chosen individual in the population"
+      },
+      {
+        "id": "b",
+        "text": "The globally worst individual in the population"
+      },
+      {
+        "id": "c",
+        "text": "Its most similar parent, according to some distance measure"
+      },
+      {
+        "id": "d",
+        "text": "The globally best individual, to avoid premature convergence"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "C describes the parent-based crowding scheme taught here. Offspring compete with similar parents, helping maintain separate niches. Crowding has other variants, so this should not be read as a universal definition of every replacement scheme.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 12 · PDF page 24; solution page 25"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-4ab78ad72b42c2cd"
+  },
+  {
+    "id": "in3050-course-sample-2026-13",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "For a multiclass classification problem using softmax as the activation function, which of the following loss functions is most appropriate? Here, Y is the predicted probability for each class, and T is the true one-hot label vector.",
+    "options": [
+      {
+        "id": "a",
+        "text": "np.mean(T*np.log(Y) + (1-T)*np.log(1-Y))"
+      },
+      {
+        "id": "b",
+        "text": "np.mean(T*np.log(Y))"
+      },
+      {
+        "id": "c",
+        "text": "np.mean((Y-T)**2)"
+      },
+      {
+        "id": "d",
+        "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "No option states the standard minimized categorical cross-entropy. B omits the minus sign and averages over classes as well as examples. For rows of samples, the usual expression is -np.mean(np.sum(T * np.log(Y), axis=1)). B is the source intention, but the item is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 13 · PDF page 26; solution page 27"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The intended loss expression is missing the minus sign.",
+    "practiceKey": "in3050-exact-031d679d93a36975"
+  },
+  {
+    "id": "in3050-course-sample-2026-14",
+    "courseId": "IN3050",
+    "topicId": "ai-backpropagation",
+    "type": "choice",
+    "prompt": "In a neural network with one hidden layer (therefore two weight matrices: weights1 for input to hidden; weights2 for hidden to output), you perform the following forward and backward computations during training epochs. Which of the following weight-update equations is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "self.weights2 -= self.lr * hidden_outs.T @ hiddenact_deltas\nself.weights1 -= self.lr * X_train_bias.T @ out_deltas"
+      },
+      {
+        "id": "b",
+        "text": "self.weights2 -= self.lr * X_train_bias.T @ out_deltas\nself.weights1 -= self.lr * hidden_outs.T @ hiddenact_deltas"
+      },
+      {
+        "id": "c",
+        "text": "self.weights2 -= self.lr * hidden_outs.T @ out_deltas\nself.weights1 -= self.lr * X_train_bias.T @ hiddenact_deltas"
+      },
+      {
+        "id": "d",
+        "text": "None of the above"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "C matches each layer input to its own output delta: hidden_outs.T @ out_deltas for weights2 and X_train_bias.T @ hiddenact_deltas for weights1. Including the bias column must be consistent with the stored weight shapes.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 14 · PDF page 28; solution page 29"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "code": "X_train_bias = add_bias(X_train, self.bias)\nfor e in range(epochs):\n    # One epoch\n    # The forward step:\n    hidden_outs, outputs = self.forward(X_train_bias)\n    # The delta term on the output node:\n    out_deltas = (outputs - T_train)\n    # The delta terms at the output of the hidden layer:\n    hiddenout_diffs = out_deltas @ self.weights2.T\n    # The deltas at the input to the hidden layer:\n    hiddenact_deltas = (hiddenout_diffs[:, 1:] *\n                       self.activ_diff(hidden_outs[:, 1:]))",
+    "codeOptions": true,
+    "practiceKey": "in3050-exact-6e6f06fc8c60cd9f"
+  },
+  {
+    "id": "in3050-course-sample-2026-15",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "What’s wrong with the following implementation of gradient descent for minimizing a loss L(w)? Assume loss_gradient(w) returns the derivative ∂L/∂w.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The initial weight is 1 instead of 0"
+      },
+      {
+        "id": "b",
+        "text": "It only runs for a fixed number of iterations"
+      },
+      {
+        "id": "c",
+        "text": "It maximizes loss instead of minimizing"
+      },
+      {
+        "id": "d",
+        "text": "The loss gradient function takes in the weight instead of x"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "C identifies the wrong sign: adding the loss gradient performs ascent rather than descent. A positive learning rate should multiply a subtracted gradient for minimization. Individual large steps need not increase or decrease loss monotonically.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 15 · PDF page 30; solution page 31"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "code": "num_iterations = 1000\nlearning_rate = 0.1\nweight=1 #initial weight\nfor i in range(num_iterations):\n    weight = weight + learning_rate * loss_gradient(weight)",
+    "practiceKey": "in3050-exact-7072046f9ddc9af4"
+  },
+  {
+    "id": "in3050-course-sample-2026-16",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Consider the following PCA implementation:",
+    "options": [
+      {
+        "id": "a",
+        "text": "X = X - X.mean(axis=0) — center columns"
+      },
+      {
+        "id": "b",
+        "text": "X = X / X.std(axis=0) — scale only (no centering)"
+      },
+      {
+        "id": "c",
+        "text": "Nothing is missing; the code is already correct."
+      },
+      {
+        "id": "d",
+        "text": "X = X - X.mean(axis=1, keepdims=True) — row centering"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Center each feature by subtracting its training-column mean (axis=0). This makes X.T @ X proportional to a covariance matrix; its largest-eigenvalue eigenvector gives the first PCA direction. Scaling is a separate choice, and centering each sample is a different operation.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 16 · PDF page 32; solution page 33"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "promptAfterCode": "Which line should replace # TODO so the code computes PCA correctly (minimal required step)?",
+    "code": "import numpy as np\n# Create a small toy data set with 100 samples and 2 features\nfrom random import normalvariate as rnorm\nx = [rnorm(2,0.8) for e in range(100)]\ny = [x[e] + rnorm(0,0.8) for e in range(100)]\nX = np.transpose(np.array([x,y]))\n# TODO: preprocessing step here (if any)\n# Calculate weight vector w\nZ = np.transpose(X) @ X\neigenvalues, eigenvectors = np.linalg.eig(Z)\nw = eigenvectors[:, np.argmax(eigenvalues)]",
+    "practiceKey": "in3050-exact-98712f9af56678f7"
+  },
+  {
+    "id": "in3050-course-sample-2026-17",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "Suppose you have a function h(x,y) = (a + bx + cy)^2 where x and y are input variables and a, b, and c are some constants. What is the gradient of h at the origin (x=0, y =0)",
+    "options": [
+      {
+        "id": "a",
+        "text": "(0, 0)"
+      },
+      {
+        "id": "b",
+        "text": "(a, b, c)"
+      },
+      {
+        "id": "c",
+        "text": "(2ab, 2ac)"
+      },
+      {
+        "id": "d",
+        "text": "(2b, 2c)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "By the chain rule, dh/dx=2b(a+bx+cy) and dh/dy=2c(a+bx+cy). At (0,0), the gradient is (2ab,2ac). The constants are not the variables with respect to which this gradient is taken.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 17 · PDF page 34; solution page 35"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "adaptationNote": "The stray answer letter at the end of the source stem is omitted; the question and alternatives are otherwise unchanged.",
+    "practiceKey": "in3050-exact-11a6028257ad6514"
+  },
+  {
+    "id": "in3050-course-sample-2026-18",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "A classifier achieves 99% training accuracy and 72% validation accuracy.\n\n• Assume the training and validation sets are sufficiently large, representative samples from the same distribution, with comparable labels and preprocessing.\n\n• Which response most directly addresses the overfitting suggested by these results?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase model complexity to improve its fit to the training data."
+      },
+      {
+        "id": "b",
+        "text": "Continue training solely until training accuracy reaches 100%."
+      },
+      {
+        "id": "c",
+        "text": "Select model settings using training accuracy alone."
+      },
+      {
+        "id": "d",
+        "text": "Evaluate stronger regularization or early stopping using validation performance."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A large training–validation gap under the stated comparable-data assumptions suggests overfitting. Validate stronger regularization or restore an early-stopping checkpoint. Training longer or choosing settings from training accuracy alone does not directly address the generalization gap.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 18 · PDF page 36; solution page 37"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-9e7538cfa645e4ef"
+  },
+  {
+    "id": "in3050-course-sample-2026-19",
+    "courseId": "IN3050",
+    "topicId": "ai-linear-algebra",
+    "type": "choice",
+    "prompt": "Consider the following code:",
+    "options": [
+      {
+        "id": "a",
+        "text": "(3, 4)"
+      },
+      {
+        "id": "b",
+        "text": "(3, 2)"
+      },
+      {
+        "id": "c",
+        "text": "(4, 2)"
+      },
+      {
+        "id": "d",
+        "text": "The code raises an error."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The inner dimensions match: (4,3) @ (3,2) produces (4,2). The result has one row per sample and one column per output.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 19 · PDF page 38; solution page 39"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "code": "import numpy as np\nX = np.zeros((4, 3))\nW = np.zeros((3, 2))\nY = X @ W\nprint(Y.shape)",
+    "promptAfterCode": "What is printed?",
+    "practiceKey": "in3050-exact-bb0c10aaaaae5d64"
+  },
+  {
+    "id": "in3050-course-sample-2026-20",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "multi",
+    "prompt": "Which statements about evolutionary algorithms are correct? Select exactly two.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any variation operator that uses randomness performs exploration rather than exploitation."
+      },
+      {
+        "id": "b",
+        "text": "Increasing the mutation rate always improves search performance."
+      },
+      {
+        "id": "c",
+        "text": "Uniform crossover can create a combination of alleles absent from the current population without introducing new allele values."
+      },
+      {
+        "id": "d",
+        "text": "If every individual has 0 at a particular position, uniform crossover alone can eventually restore 1 at that position."
+      },
+      {
+        "id": "e",
+        "text": "When a binary chromosome encodes an integer, flipping one bit can produce a large change in the represented value."
+      },
+      {
+        "id": "f",
+        "text": "Recombining two high-fitness parents guarantees offspring at least as fit as the worse parent."
+      }
+    ],
+    "correctOptionId": "c,e",
+    "explanation": "C and E are correct. Recombination can create a new combination of existing alleles, but cannot restore an allele missing at that position. A high-order bit flip can greatly change a binary-encoded integer; randomness alone does not distinguish exploration from exploitation.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 20 · PDF page 40; solution page 41"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-24ac73e994c4433b"
+  },
+  {
+    "id": "in3050-course-evaluation-slides-36",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "Suppose you are tuning hyperparameters using grid search with k-fold cross-validation, where K=6. Approximately how many models will be trained in total if three hyperparameters are each tested with four different values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "72"
+      },
+      {
+        "id": "b",
+        "text": "192"
+      },
+      {
+        "id": "c",
+        "text": "384"
+      },
+      {
+        "id": "d",
+        "text": "486"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "There are 4^3=64 parameter combinations and six training fits for each, giving 384 fits. A final refit, if requested separately, is not included.",
+    "source": "Evaluation lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 36 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "evaluation-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-8ef04c4368b14252"
+  },
+  {
+    "id": "in3050-course-evaluation-slides-54",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "For a classifier, you have a confusion matrix with the following values: True Positives (TP) = 40, False Positives (FP) = 10, True Negatives (TN) = 30, and False Negatives (FN) = 20. Calculate the precision and recall for the positive class.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Precision: 0.80, Recall: 0.67"
+      },
+      {
+        "id": "b",
+        "text": "Precision: 0.67, Recall: 0.80"
+      },
+      {
+        "id": "c",
+        "text": "Precision: 0.67, Recall: 0.6"
+      },
+      {
+        "id": "d",
+        "text": "Precision: 0.80, Recall: 0.6"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Precision is TP/(TP+FP)=40/50=0.80; recall is TP/(TP+FN)=40/60≈0.67. The positive class must be held fixed when interpreting these rates.",
+    "source": "Evaluation lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 54 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "evaluation-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-663234e23c8c79a2"
+  },
+  {
+    "id": "in3050-course-evaluation-slides-55",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "For a classifier, you have a confusion matrix with the following values: True Positives (TP) = 40, False Positives (FP) = 10, True Negatives (TN) = 30, and False Negatives (FN) = 20. Calculate the precision and recall for the positive class.",
+    "options": [
+      {
+        "id": "a",
+        "text": "0.50"
+      },
+      {
+        "id": "b",
+        "text": "0.60"
+      },
+      {
+        "id": "c",
+        "text": "0.67"
+      },
+      {
+        "id": "d",
+        "text": "0.71"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The displayed stem asks for both precision and recall but gives single-number answers. Its counts imply precision 0.80, recall 2/3 and F1=8/11≈0.727. The solution instead assumes an unstated F1 of 0.75 and obtains recall≈0.706. These are different problems, so this original is not scored.",
+    "source": "Evaluation lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 55 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "evaluation-slides",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
+    "practiceKey": "in3050-exact-04147fc37d9a2d1b"
+  },
+  {
+    "id": "in3050-course-regularization-slides-02",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "For a binary classification problem with a large class imbalance, you decide to evaluate the model using both ROC-AUC and Precision-Recall AUC. The model achieves a high ROC-AUC but a low Precision-Recall AUC. What is the most likely reason for this discrepancy",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model has high sensitivity but low specificity."
+      },
+      {
+        "id": "b",
+        "text": "The model has high precision but low recall."
+      },
+      {
+        "id": "c",
+        "text": "The model performs well on the majority class but poorly on the minority class."
+      },
+      {
+        "id": "d",
+        "text": "The model is underfitting both classes."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "C is the intended best answer under the usual assumption that the rare class is positive. A low false-positive rate can still mean many false positives when negatives are abundant, lowering precision. High ROC-AUC alone does not establish useful rare-class precision; compare PR performance with its prevalence baseline.",
+    "source": "Regularization lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 2 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-d443528325d4e800"
+  },
+  {
+    "id": "in3050-course-regularization-slides-44",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Which of the following techniques can help reduce variance in a model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adding more features"
+      },
+      {
+        "id": "b",
+        "text": "Using ensemble methods like bagging"
+      },
+      {
+        "id": "c",
+        "text": "Decreasing the size of the training data"
+      },
+      {
+        "id": "d",
+        "text": "Increasing the model complexity"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Bagging aggregates models fitted to bootstrap samples and can reduce the prediction variance of unstable learners. Increasing complexity or reducing data generally does not address high variance.",
+    "source": "Regularization lecture questions",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 44 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-a3cf071e9f9cd7d2"
+  },
+  {
+    "id": "in3050-course-regularization-slides-45",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "multi",
+    "prompt": "Which of the following methods can be used for feature selection? (Select TWO)",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1-regularized models (Lasso)"
+      },
+      {
+        "id": "b",
+        "text": "Principal Component Analysis (PCA)"
+      },
+      {
+        "id": "c",
+        "text": "Genetic Algorithm (wrapper search using a fitness like CV accuracy)"
+      },
+      {
+        "id": "d",
+        "text": "L2-regularized models (Ridge)"
+      },
+      {
+        "id": "e",
+        "text": "Early stopping during training"
+      }
+    ],
+    "correctOptionId": "a,c",
+    "explanation": "Lasso can set feature coefficients to zero. A genetic-algorithm wrapper searches subsets using training/CV fitness. PCA constructs new components rather than selecting original features; ridge and early stopping do not ordinarily remove features by exact zeros.",
+    "source": "Regularization lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 45 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-83d7bb495add14f3"
+  },
+  {
+    "id": "in3050-course-regularization-slides-46",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "In Ridge regression, the regularization term added to the loss is λ/2 times the sum of squared feature weights (the bias term is not penalized). Suppose λ=0.5 and the learned weights are w=[w0,w1,w2,w3] = [1,2,−1,3], where w0 is the bias. What is the value of the Ridge penalty term added to the loss?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "3.5"
+      },
+      {
+        "id": "c",
+        "text": "7.0"
+      },
+      {
+        "id": "d",
+        "text": "7.5"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Exclude bias w0. The squared feature weights sum to 4+1+9=14, and (λ/2)×14=0.25×14=3.5. Penalty conventions differ, so use the factor stated in the question.",
+    "source": "Regularization lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 46 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-bbb6c5929a72e0f6"
+  },
+  {
+    "id": "in3050-course-regularization-slides-47",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "You run 10-fold cross-validation to choose a regularization parameter λ for Ridge regularization. The mean validation error is essentially the same for all λ∈ [0.5,2.0] (differences are smaller than the fold-to-fold variability). What’s the most sensible choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pick the smallest λ (0.5) to keep the model as flexible as possible and avoid underfitting."
+      },
+      {
+        "id": "b",
+        "text": "Pick the largest λ (2.0) since when performance is indistinguishable, prefer the simpler/more regularized model."
+      },
+      {
+        "id": "c",
+        "text": "Pick λ by refitting on the test set to see which works best."
+      },
+      {
+        "id": "d",
+        "text": "Pick the λ that gives the smallest training error."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "When validation differences are negligible, the stronger penalty is a reasonable simplicity preference. This is a model-selection heuristic under the stated tie, not a claim that larger λ always predicts better. Do not choose it on the final test set.",
+    "source": "Regularization lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 47 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-6b80cd6cf14b1c04"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-44",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which linkage can best recover non-elliptical, chain-like clusters (but is sensitive to noise)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete"
+      },
+      {
+        "id": "b",
+        "text": "Single"
+      },
+      {
+        "id": "c",
+        "text": "Average"
+      },
+      {
+        "id": "d",
+        "text": "Ward"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Single linkage uses the minimum cross-cluster pair distance. It can connect long chain-like shapes but can also join distinct groups through noisy bridging points.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 44 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-040f0ea17d036b7c"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-45",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase the number of clusters"
+      },
+      {
+        "id": "b",
+        "text": "Decrease the number of clusters"
+      },
+      {
+        "id": "c",
+        "text": "Leave the number of clusters unchanged"
+      },
+      {
+        "id": "d",
+        "text": "Only change the leaf order"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The number of clusters cannot increase when the cut threshold rises. It decreases only when the new cut crosses a merge height; otherwise it stays unchanged. The stem does not state that a merge is crossed, so both B and C can describe a higher cut and the original is not scored.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 45 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
+    "practiceKey": "in3050-exact-2bfdb8e93b199808"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-46",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Consider five items 1,2,3,4,5 with the symmetric distance matrix shown below. You run agglomerative hierarchical clustering and obtain the dendrogram shown. Which linkage method is most consistent with this dendrogram?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Single linkage"
+      },
+      {
+        "id": "b",
+        "text": "Average linkage"
+      },
+      {
+        "id": "c",
+        "text": "Ward’s method"
+      },
+      {
+        "id": "d",
+        "text": "Complete linkage"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Complete linkage first merges {1,2} at 0.15 and {4,5} at 0.25. The maximum distance from 3 to {4,5} is 0.75, compared with 0.95 to {1,2}, so 3 joins {4,5}; the final complete-linkage merge has distance 0.95. This matches the displayed tree topology.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "hard",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 46 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "illustrations": [
+      {
+        "src": "illustrations/in3050-lecture-linkage.webp",
+        "alt": "Original five-item distance matrix and dendrogram. Items 1 and 2 merge, items 4 and 5 merge, then item 3 joins {4,5}, before the final merge.",
+        "caption": "Unsupervised learning · PDF page 46 · original matrix and tree",
+        "placement": "question",
+        "sourceRef": {
+          "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+          "location": "PDF page 46 · question and supplied solution"
+        }
+      }
+    ],
+    "table": {
+      "caption": "Distance matrix transcribed from the original figure",
+      "columns": [
+        "",
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "rows": [
+        [
+          "I1",
+          "0.00",
+          "0.15",
+          "0.95",
+          "0.40",
+          "0.85"
+        ],
+        [
+          "I2",
+          "0.15",
+          "0.00",
+          "0.35",
+          "0.45",
+          "0.55"
+        ],
+        [
+          "I3",
+          "0.95",
+          "0.35",
+          "0.00",
+          "0.65",
+          "0.75"
+        ],
+        [
+          "I4",
+          "0.40",
+          "0.45",
+          "0.65",
+          "0.00",
+          "0.25"
+        ],
+        [
+          "I5",
+          "0.85",
+          "0.55",
+          "0.75",
+          "0.25",
+          "0.00"
+        ]
+      ]
+    },
+    "practiceKey": "in3050-exact-1da351625427f16d"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-86",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which statement about a standard autoencoder is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They automatically produce human-interpretable rules for each feature."
+      },
+      {
+        "id": "b",
+        "text": "It is trained to minimize a reconstruction loss between inputs and outputs."
+      },
+      {
+        "id": "c",
+        "text": "Pretraining requires labels for the autoencoder"
+      },
+      {
+        "id": "d",
+        "text": "It replaces clustering by outputting a cluster label directly."
+      },
+      {
+        "id": "e",
+        "text": "Backpropagation cannot optimize an objective where the target equals the input; therefore standard autoencoders cannot be trained with backprop."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A standard autoencoder learns to reconstruct its input by minimizing reconstruction loss. It needs no external class targets and can use ordinary backpropagation; a latent code need not be human-interpretable.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 86 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-72fd6be838604b7d"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-87",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which of the following methods is best suited for visualizing and preserving the local neighborhood relationships in data when reducing dimensions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Principal component analysis (PCA)"
+      },
+      {
+        "id": "b",
+        "text": "Linear Discriminant Analysis (LDA)"
+      },
+      {
+        "id": "c",
+        "text": "t-Distributed Stochastic Neighbor Embedding (t-SNE)"
+      },
+      {
+        "id": "d",
+        "text": "Autoencoders"
+      },
+      {
+        "id": "e",
+        "text": "K-means"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "t-SNE is designed primarily for visualizing local neighborhood relationships. PCA is a linear variance-preserving projection. Distances between distant groups in a t-SNE plot need not preserve original global distances.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 87 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-46dc0a64748179ae"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-88",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Given a dataset with highly correlated features, you decide to apply Principal Component Analysis (PCA). What would be the expected effect of PCA on the dataset?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It creates new uncorrelated features that are linear combinations of the original features, ordered by explained variance, allowing dimensionality reduction while retaining most of the variance."
+      },
+      {
+        "id": "b",
+        "text": "It will increase the dimensionality of the dataset by adding orthogonal features."
+      },
+      {
+        "id": "c",
+        "text": "It will reduce the dataset to one-dimensional data regardless of the original dimensionality."
+      },
+      {
+        "id": "d",
+        "text": "It will remove all correlations between features without changing the dimensionality."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "PCA forms orthogonal directions and uncorrelated component scores ordered by explained variance. Keeping fewer components can reduce dimension. Merely transforming to all components does not itself reduce the number of dimensions.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 88 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-df0d3d3f67375858"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-89",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You are using K-Means clustering on a dataset with a high-dimensional feature space. Despite choosing an optimal K, the clusters are poorly defined. Which technique would help in obtaining more meaningful clusters, and why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing the number of clusters"
+      },
+      {
+        "id": "b",
+        "text": "Applying Principal Component Analysis (PCA) before clustering"
+      },
+      {
+        "id": "c",
+        "text": "Increase the maximum number of K-means iterations"
+      },
+      {
+        "id": "d",
+        "text": "Switch to hierarchical clustering (single linkage)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "B is the intended choice when noisy or redundant directions obscure cluster structure. PCA can make distances more useful in a smaller subspace, but is not guaranteed to improve clusters: low-variance directions may contain important separation. Validate the representation for the task.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 89 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-aa903f494095f382"
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-90",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which of the following best contrasts compression vs dimensionality reduction as presented?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compression is always lossless; dimensionality reduction is always lossy"
+      },
+      {
+        "id": "b",
+        "text": "Both aim at human-interpretable plots"
+      },
+      {
+        "id": "c",
+        "text": "Compression aims at compact encoding with the ability to decode, while dimensionality reduction aims to preserve structure for interpretation/analysis (decoding is not the main goal)"
+      },
+      {
+        "id": "d",
+        "text": "They’re identical in goal"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Compression emphasizes a compact code that can be decoded; the reconstruction may be approximate. Dimensionality reduction emphasizes retaining useful structure for interpretation or later analysis, and need not aim at decoding. The methods can overlap while serving different goals.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 90 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-47a1969cf5bbf28f"
+  },
+  {
+    "id": "in3050-course-regularization-checks-01",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Which statement best describes bagging?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each model corrects the preceding model."
+      },
+      {
+        "id": "b",
+        "text": "Independent models are trained on bootstrap samples."
+      },
+      {
+        "id": "c",
+        "text": "All coefficients are forced to zero."
+      },
+      {
+        "id": "d",
+        "text": "One model is trained repeatedly on exactly the same data."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Bagging fits separate learners on bootstrap resamples and combines predictions. Unlike boosting, a later learner is not defined by correcting the preceding one.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 1"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-e34eeefd6cf9017b"
+  },
+  {
+    "id": "in3050-course-regularization-checks-02",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "What can happen in a bootstrap sample?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every observation appears exactly once."
+      },
+      {
+        "id": "b",
+        "text": "An observation may appear more than once, while another may be absent."
+      },
+      {
+        "id": "c",
+        "text": "Validation observations are added to training data."
+      },
+      {
+        "id": "d",
+        "text": "Only the highest-loss observations are kept."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Sampling with replacement permits duplicates and leaves some original observations undrawn. Those undrawn cases can be used for out-of-bag evaluation.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 2"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-c27a3bdae4866a45"
+  },
+  {
+    "id": "in3050-course-regularization-checks-03",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "What is the central intuition of boosting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Train every model independently in parallel."
+      },
+      {
+        "id": "b",
+        "text": "Remove all difficult observations."
+      },
+      {
+        "id": "c",
+        "text": "Later learners pay more attention to earlier mistakes."
+      },
+      {
+        "id": "d",
+        "text": "Average model parameters directly."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Boosting builds learners sequentially so later learners focus on errors or residuals of the current ensemble.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 3"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-f69ecd50a16f18e5"
+  },
+  {
+    "id": "in3050-course-regularization-checks-04",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Which regularization penalty can produce exactly zero coefficients?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1"
+      },
+      {
+        "id": "b",
+        "text": "L2"
+      },
+      {
+        "id": "c",
+        "text": "Neither"
+      },
+      {
+        "id": "d",
+        "text": "Both always do"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The L1 penalty can induce exact zero coefficients. L2 ordinarily shrinks weights without selecting them out; neither penalty guarantees a zero in every fit.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 4"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-081c2f129b54302e"
+  },
+  {
+    "id": "in3050-course-regularization-checks-05",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "A flexible model changes greatly when its training sample changes. Which technique is a natural first choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bagging"
+      },
+      {
+        "id": "b",
+        "text": "Boosting"
+      },
+      {
+        "id": "c",
+        "text": "Increasing L1 until every coefficient is zero"
+      },
+      {
+        "id": "d",
+        "text": "Evaluating repeatedly on the test set"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Strong sensitivity to training-sample changes indicates high variance. Averaging diverse bootstrap learners is a natural way to stabilize such predictions.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 5"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-0cbd6b863c35facc"
+  },
+  {
+    "id": "in3050-course-regularization-checks-06",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Can model 2 depend on mistakes made by model 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In bagging only"
+      },
+      {
+        "id": "b",
+        "text": "In boosting only"
+      },
+      {
+        "id": "c",
+        "text": "In both methods in the same way"
+      },
+      {
+        "id": "d",
+        "text": "In neither method"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "In boosting, the next learner depends on current mistakes or residuals. Standard bagging fits learners separately, although their predictions can still be correlated through overlapping samples.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 6"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-4bdfa15f42e585b9"
+  },
+  {
+    "id": "in3050-course-regularization-checks-07",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "A model has bias \\(b=4\\), feature weights \\([3, -2]\\), and \\(\\lambda=0.1\\). Its ridge term is \\(\\frac{\\lambda}{2}\\sum_j w_j^2\\), with the bias excluded. What is the ridge penalty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\\(0.65\\)"
+      },
+      {
+        "id": "b",
+        "text": "\\(1.30\\)"
+      },
+      {
+        "id": "c",
+        "text": "\\(1.45\\)"
+      },
+      {
+        "id": "d",
+        "text": "\\(2.00\\)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The bias is excluded: (0.1/2)×(3²+(-2)²)=0.05×13=0.65.",
+    "source": "Regularization notebook checks",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 7"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-64c506d24bf75d9e"
+  },
+  {
+    "id": "in3050-course-regularization-checks-08",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Two lambda values have practically indistinguishable cross-validation performance. What is usually a reasonable choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pick the weaker penalty automatically."
+      },
+      {
+        "id": "b",
+        "text": "Prefer the more regularized, simpler option without consulting the test set."
+      },
+      {
+        "id": "c",
+        "text": "Pick the value with lower test error."
+      },
+      {
+        "id": "d",
+        "text": "Use both values on the test set repeatedly."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Under indistinguishable CV performance, preferring stronger regularization is a simplicity heuristic. The final test set must not choose between the settings.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 8"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-c2faeb0184ee7c40"
+  },
+  {
+    "id": "in3050-course-regularization-checks-09",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "Which statement about feature selection is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1/Lasso selection and a genetic-algorithm wrapper search can both be valid when performed inside training/CV."
+      },
+      {
+        "id": "b",
+        "text": "Feature selection must use the test target to find the best subset."
+      },
+      {
+        "id": "c",
+        "text": "L2/Ridge always removes features by setting their weights to zero."
+      },
+      {
+        "id": "d",
+        "text": "A random subset needs no validation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Lasso and a wrapper search can select original features. All label-dependent selection and hyperparameter tuning must occur inside the training/CV split.",
+    "source": "Regularization notebook checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
+        "location": "Notebook cell 20 (1-based) · Quick Multiple-Choice Check 9"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "regularization-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-1b0dadae4988d01e"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-01",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What does agglomerative hierarchical clustering do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Put all observations in one cluster"
+      },
+      {
+        "id": "b",
+        "text": "Put every observation in its own cluster"
+      },
+      {
+        "id": "c",
+        "text": "Choose k centroids"
+      },
+      {
+        "id": "d",
+        "text": "Remove outliers"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Initially every observation is its own cluster; each agglomerative step merges two clusters.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 2 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-aa962526389e520c"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-02",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which linkage uses the closest pair of points between two clusters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Complete"
+      },
+      {
+        "id": "b",
+        "text": "Average"
+      },
+      {
+        "id": "c",
+        "text": "Ward"
+      },
+      {
+        "id": "d",
+        "text": "Single"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Single linkage takes the minimum cross-cluster point distance; complete uses the maximum and average takes the mean.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 3 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-8bcef38d54cc8583"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-03",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What does Ward linkage try to minimize when merging clusters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximum point distance"
+      },
+      {
+        "id": "b",
+        "text": "Increase in within-cluster variance"
+      },
+      {
+        "id": "c",
+        "text": "Number of clusters"
+      },
+      {
+        "id": "d",
+        "text": "Average distance to the origin"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Ward chooses the merge with the smallest increase in the within-cluster sum of squares. Every agglomerative merge reduces the cluster count by one, which is not the distinguishing criterion.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 4 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-6fc8e48ea5d17f72"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-04",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You cut a dendrogram at a higher distance threshold. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More clusters"
+      },
+      {
+        "id": "b",
+        "text": "Fewer clusters"
+      },
+      {
+        "id": "c",
+        "text": "Same number"
+      },
+      {
+        "id": "d",
+        "text": "Only leaf ordering changes"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The intended answer is fewer clusters, but only if a merge height is crossed. Raising a cut within a gap leaves the count unchanged. Without that assumption the original admits both B and C, so it is not scored.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 5 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "Raising a cut need not cross a merge; both fewer and unchanged cluster counts are possible.",
+    "practiceKey": "in3050-exact-f68f6c2a935634c6"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-05",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What happens immediately after initializing the centroids?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Update all weights"
+      },
+      {
+        "id": "b",
+        "text": "Assign each point to its nearest centroid"
+      },
+      {
+        "id": "c",
+        "text": "Compute a dendrogram"
+      },
+      {
+        "id": "d",
+        "text": "Delete the farthest samples"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The first k-means assignment step sends each observation to its nearest current centroid. The following update step recalculates the means.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 7 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-b828288820d645a4"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-06",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "How is a centroid updated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Median of all data"
+      },
+      {
+        "id": "b",
+        "text": "Mean of points assigned to that cluster"
+      },
+      {
+        "id": "c",
+        "text": "Farthest point in cluster"
+      },
+      {
+        "id": "d",
+        "text": "Random new point"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Standard Euclidean k-means updates a nonempty cluster center to the arithmetic mean of its assigned observations. Empty clusters require a separate implementation rule.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 8 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-11c44a229a60238f"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-07",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Your final clusters have very high within-cluster variance. Which change will generally reduce it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decrease K"
+      },
+      {
+        "id": "b",
+        "text": "Increase K"
+      },
+      {
+        "id": "c",
+        "text": "Use single linkage"
+      },
+      {
+        "id": "d",
+        "text": "Increase learning rate"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "For a globally minimized k-means objective, increasing K cannot increase the best attainable WCSS; more centers allow smaller groups. Actual local runs need not be monotone, and lower WCSS alone is not sufficient for selecting K.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 9 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-e91406bc3e1259f1"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-08",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Why can two runs of k-means give different results?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The labels change during training"
+      },
+      {
+        "id": "b",
+        "text": "Random centroid initialization can lead to different local solutions"
+      },
+      {
+        "id": "c",
+        "text": "PCA is applied automatically"
+      },
+      {
+        "id": "d",
+        "text": "K-means changes K automatically"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Different initial centers can lead to different local solutions of the nonconvex k-means objective. Repeated starts help explore this dependence.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 10 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-c730691261529ad1"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-09",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What is the target when training a standard autoencoder?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A class label y"
+      },
+      {
+        "id": "b",
+        "text": "The input x itself"
+      },
+      {
+        "id": "c",
+        "text": "A cluster number"
+      },
+      {
+        "id": "d",
+        "text": "The hidden representation"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A standard autoencoder reconstructs its input, which supplies the reconstruction target without external class labels.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
+        "location": "PDF page 1 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-d31fdeb85d2f2ab9"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-10",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What does the encoder produce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A class probability"
+      },
+      {
+        "id": "b",
+        "text": "A compressed representation"
+      },
+      {
+        "id": "c",
+        "text": "A dendrogram"
+      },
+      {
+        "id": "d",
+        "text": "A centroid"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The encoder maps the input to its latent code; the decoder maps that code back toward the input. The group example uses a compact bottleneck.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
+        "location": "PDF page 2 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-05c7c8a84b12c9ca"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-11",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What is reconstruction loss measuring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Difference between predicted class and label"
+      },
+      {
+        "id": "b",
+        "text": "Difference between the original input and reconstructed output"
+      },
+      {
+        "id": "c",
+        "text": "Distance between centroids"
+      },
+      {
+        "id": "d",
+        "text": "Variance along PC1"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Reconstruction loss compares the input with the decoded output, for example through a sum or mean of squared differences.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
+        "location": "PDF page 3 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-ef39bbec4419fa3f"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-12",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which statement is false?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Autoencoders can learn compact representations"
+      },
+      {
+        "id": "b",
+        "text": "Autoencoders can be trained using backpropagation"
+      },
+      {
+        "id": "c",
+        "text": "Autoencoders require labelled training examples"
+      },
+      {
+        "id": "d",
+        "text": "The decoder attempts to reconstruct the input"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Standard autoencoders use the input itself as the reconstruction target, so external labelled examples are not required.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
+        "location": "PDF page 4 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-ac22780a882a9e5b"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-13",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What does PC1 represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direction of smallest variance"
+      },
+      {
+        "id": "b",
+        "text": "Direction of greatest variance"
+      },
+      {
+        "id": "c",
+        "text": "First original feature"
+      },
+      {
+        "id": "d",
+        "text": "Average of all features"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "PC1 is a unit direction of maximum variance in the centered data, not necessarily an original coordinate direction.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
+        "location": "PDF page 1 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-a0fb15806855718a"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-14",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Before PCA, what do we normally do to the data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convert every feature to binary"
+      },
+      {
+        "id": "b",
+        "text": "Mean-center the features"
+      },
+      {
+        "id": "c",
+        "text": "Assign clusters"
+      },
+      {
+        "id": "d",
+        "text": "Add a bias column"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Subtract the training mean from each feature. Scaling to comparable units is an additional modeling choice rather than a replacement for centering.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
+        "location": "PDF page 2 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-36c9a98d73473395"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-15",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What happens when PCA is applied to strongly correlated features?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It creates new orthogonal components that are linear combinations of the original features"
+      },
+      {
+        "id": "b",
+        "text": "It adds more correlated features"
+      },
+      {
+        "id": "c",
+        "text": "It always reduces everything to one dimension"
+      },
+      {
+        "id": "d",
+        "text": "It converts the problem into classification"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "PCA chooses orthogonal directions and produces uncorrelated component scores; selecting fewer components trades retained variance against dimension.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
+        "location": "PDF page 3 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-49d9aa180087c610"
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-16",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "Which method is particularly designed to preserve local neighbourhood relationships for visualization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PCA"
+      },
+      {
+        "id": "b",
+        "text": "K-means"
+      },
+      {
+        "id": "c",
+        "text": "t-SNE"
+      },
+      {
+        "id": "d",
+        "text": "Ward linkage"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "t-SNE is designed for low-dimensional visualization of local neighborhoods. Its visual spacing does not establish faithful global distances or prove clusters exist.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
+        "location": "PDF page 4 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "practiceKey": "in3050-exact-d5c8e7e97698debb"
+  }
+]

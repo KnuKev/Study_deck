@@ -3,8 +3,8 @@ import assert from 'node:assert/strict'
 import { QUESTIONS } from '../src/data.ts'
 import { answerQuestion, createSession, filterQuestions, finishSession, getRemainingSeconds, summarizeSession } from '../src/engine.ts'
 
-const first = QUESTIONS.find(question => question.courseId === 'IN3050')!
-const second = QUESTIONS.find(question => question.courseId === 'IN3050' && question.id !== first.id)!
+const first = QUESTIONS.find(question => question.courseId === 'IN3050' && !question.unscored)!
+const second = QUESTIONS.find(question => question.courseId === 'IN3050' && !question.unscored && question.id !== first.id)!
 const create = () => createSession({ courseId: 'IN3050', mode: 'practice', questionIds: [first.id, second.id], durationMinutes: 15 }, 1_000)
 
 test('course/topic filters exclude other courses and an empty selection selects nothing', () => {

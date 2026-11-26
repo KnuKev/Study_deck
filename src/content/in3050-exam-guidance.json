@@ -35,8 +35,18 @@
     "paths": [
       "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
       "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-      "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb"
-    ]
+      "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
+      "IN3050/Slides/in3050_4050_question_2026.pdf",
+      "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+      "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+      "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf"
+    ],
+    "sampleQuestions": 20,
+    "evaluationQuestions": 3,
+    "regularizationQuestions": 5,
+    "unsupervisedQuestions": 8,
+    "groupPollQuestions": 16,
+    "regularizationNotebookChecks": 9
   },
   "supplementaryItem": {
     "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
@@ -48,5 +58,21 @@
     "numpy": "Understand common NumPy functions and their concepts, rather than implementing NumPy internals.",
     "quizRelevance": "The plenary notes describe the practice quiz as matching the exam question types and difficulty.",
     "visualStudy": "Personal reminder to study algorithm explanations visually."
-  }
+  },
+  "reviewedOn": "2026-11-26",
+  "sourceHierarchy": [
+    "Current professor announcement and lecture slides",
+    "Distributed questions, exam preparation and recommended Fall 2024/Fall 2025 papers",
+    "GitHub notebooks, exercises and personal notes as supplements"
+  ],
+  "scopeClarification": "Lecture 14, Part 2 (AI Philosophy) is excluded. This does not exclude concepts also taught in the introduction, Lecture 13 Part 1, other included slides or the distributed sample questions. Personal notes do not override the professor’s announcement.",
+  "missingResources": [
+    {
+      "title": "Lecture 7 / Logistic Regression and Multi-class Classification",
+      "detail": "No dedicated slide PDF was found in Slides or the supplied GitHub resources. Use the Lecture 7 theory/practice/solutions notebooks plus the sample questions and the sigmoid/cross-entropy material in other slides."
+    }
+  ],
+  "duplicateSlides": [
+    "Lecture 14 Part 2 and the file named Lecture 15 Part 2 contain the same substantive material, with lecture/page label differences. Renaming the file does not reinstate the excluded material."
+  ]
 }

@@ -49,16 +49,8 @@
     "lowerPriority": "Long algebraic proofs and large hand calculations. Prioritize score interpretation, shapes, and small matrix operations.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/01_theory_linear_algebra.ipynb",
-        "location": "Sections 2–7: distances, projection, boundaries, and matrix operations"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 2(b)–2(c) · PDF pages 29–30"
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 4–19, 23–34 · vectors, geometry, matrix operations"
       }
     ]
   },
@@ -112,16 +104,8 @@
     "lowerPriority": "Extended convergence proofs, physical annealing history, and syntax trivia. Be able to trace a proposal, acceptance decision, or gradient update.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/01_theory_optimization_search.ipynb",
-        "location": "Sections 2, 5–10: search spaces, local search, annealing, and gradients"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(d)–1(i), 2(d) · PDF pages 3–5, 31"
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 3–39 · discrete/continuous search, local optima and annealing"
       }
     ]
   },
@@ -175,16 +159,8 @@
     "lowerPriority": "Dataset dimensions, package APIs, and historical AI definitions. Focus on identifying the task and tracing distance, neighbor selection, and voting.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/01_theory_supervised_learning_knn.ipynb",
-        "location": "Sections 4, 6, 9–10, 14, 18–20"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(j)–1(m) · PDF pages 6–8"
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 24–76 · target types, features, kNN, scaling"
       }
     ]
   },
@@ -238,20 +214,8 @@
     "lowerPriority": "Long least-squares derivations and proofs of perceptron convergence. Prioritize a small update, the sign convention, and linear separability.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/01_theory_perceptron_linear_regression.ipynb",
-        "location": "Sections 3–7, 9–14, 16–17"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Question 1(r) · PDF page 10"
-      },
-      {
-        "path": "IN3050/old_exams/trial-exam-2025.pdf",
-        "location": "Part 1, questions 15–16 and 22 · PDF pages 3–5"
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 14–57 · perceptron, MSE and gradient descent"
       }
     ]
   },
@@ -282,6 +246,10 @@
       {
         "title": "Compare runs fairly",
         "explanation": "A single random seed shows one trajectory. Compare configurations across repeated runs with comparable evaluation budgets, and inspect both solution quality and variability. A rising best score can coexist with a stagnant or homogeneous population."
+      },
+      {
+        "title": "Tree programs and representation-aware search",
+        "explanation": "Genetic programming uses trees. Subtree mutation generates a replacement branch; subtree crossover exchanges branches between parents. Preserve arity and any type constraints. A mutation is not necessarily a small move in phenotype space."
       }
     ],
     "example": {
@@ -309,16 +277,8 @@
     "lowerPriority": "Biological history, operator names without tracing their behavior, and long probability derivations. Practice validity checks and small selection calculations.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/01_theory_evolutionary_algorithms.ipynb",
-        "location": "Sections 2–15: EA loop, fitness, variation, and representations"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(z), 1(ab)–1(ac), 2(e) · PDF pages 14–16, 32"
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 11–27, 34–79 · representation, mutation, crossover, trees"
       }
     ]
   },
@@ -372,20 +332,8 @@
     "lowerPriority": "Flight Lab controls and implementation-specific defaults. Focus on replacement, diversity, validation, and the evaluation budget.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/01_evolutionary_applications_flight_lab.ipynb",
-        "location": "Sections 2–8, 11–12"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(aa), 1(ay) · PDF pages 15, 27"
-      },
-      {
-        "path": "IN3050/old_exams/trial-exam-2025.pdf",
-        "location": "Part 1, questions 8–9 · PDF page 2"
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 6–48 · selection, diversity and ML applications"
       }
     ]
   },
@@ -436,19 +384,19 @@
         "answer": "Those outputs compete for a total probability of one. Several independent true labels call for a different output and target model, such as one sigmoid per label."
       }
     ],
-    "lowerPriority": "Long maximum-likelihood derivations and memorized library calls. Prioritize probability meaning, target shape, update direction, and the class-versus-batch axes.",
+    "lowerPriority": "No dedicated Lecture 7 slide PDF is supplied. Use the sample questions, sigmoid/cross-entropy slides and Lecture 7 notebooks; do not infer an exclusion from the missing file.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "PDF pages 6–9, 26–29 · probabilities, loss and layer updates"
+      },
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 24–25, 32–33 · sigmoid and cross-entropy"
       },
       {
         "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
-        "location": "Sections 2–7, 9–12"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(l), 1(n)–1(q), 2(a) · PDF pages 7–10, 28"
+        "location": "Notebook cells 6–33 (1-based) · logistic regression and multiclass models; no standalone Lecture 7 slide PDF supplied"
       }
     ]
   },
@@ -506,20 +454,8 @@
     "lowerPriority": "Long recursive derivations across many layers and framework syntax. Practice a small forward pass, matrix dimensions, and locating the role of each gradient term.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
-        "location": "Sections 2–12"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(s)–1(u), 2(b) · PDF pages 11–12, 29"
-      },
-      {
-        "path": "IN3050/old_exams/trial-exam-2025.pdf",
-        "location": "Part 1, question 23 and Part 2, MLP prompt · PDF pages 5, 8"
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 8–55 · nonlinear layers, forward pass, loss and gradients"
       }
     ]
   },
@@ -546,6 +482,10 @@
       {
         "title": "Bias, variance, and curves",
         "explanation": "Poor training and validation performance can indicate underfitting. A large training–validation gap can indicate overfitting. More representative data can help high variance; it cannot make a linear model represent an inherently nonlinear pattern. Distinguish curves over training steps from curves over training-set size."
+      },
+      {
+        "title": "Ranking, calibration and external validity",
+        "explanation": "AUROC and AP summarize ranking. A strictly increasing score transformation preserves ranking but can change decisions at an unchanged threshold and change calibration. Internal held-out performance need not transfer to a different population."
       }
     ],
     "example": {
@@ -573,20 +513,8 @@
     "lowerPriority": "Large confusion matrices, lengthy statistical derivations, and exact dataset statistics. Practice choosing a metric and explaining what the reported value does and does not establish.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
-        "location": "Sections 1–9"
-      },
-      {
-        "path": "IN3050/personal_notes/Forelesning/More on supervised learning.docx",
-        "location": "Evaluation, cross-validation, leakage, confusion matrices, ROC, and precision–recall"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(ad)–1(ag) · PDF pages 17–18"
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 4–59, 63–65 · evaluation design, leakage, metrics and external validity"
       }
     ]
   },
@@ -644,16 +572,8 @@
     "lowerPriority": "Full coordinate-descent or boosting derivations and software defaults. Prioritize penalty conventions, leakage, and the reason each technique can improve generalization.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
-      },
-      {
-        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/01_theory_regularization_and_ensembles.ipynb",
-        "location": "Sections 2–11"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(ah)–1(aj), 1(al), 1(aq) · PDF pages 19–21, 23"
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 3–47 · fit, penalties, selection, bagging and boosting"
       }
     ]
   },
@@ -684,6 +604,10 @@
       {
         "title": "Language modeling",
         "explanation": "Next-token training uses the actual next token as a target, so the text supplies its own labels. A softmax can predict a vocabulary distribution. During autoregressive generation, a chosen output token becomes input to the next step, while the model continues using the accumulated context."
+      },
+      {
+        "title": "Transfer learning",
+        "explanation": "A fixed feature extractor freezes pretrained layers and trains a task head. Fine-tuning updates some or all pretrained weights on new data. Related tasks may share features; compare validation performance rather than assuming transfer always helps."
       }
     ],
     "example": {
@@ -711,20 +635,12 @@
     "lowerPriority": "Model-release history, named awards, frontier architectures only mentioned in passing, and Lecture 14, Part 2 (AI Philosophy), excluded by the professor’s latest announcement. Learn the architectural mechanism and trace a small example.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 19–85 · layers, CNNs, residuals, recurrence and embeddings"
       },
       {
-        "path": "IN3050/personal_notes/Forelesning/Deep learning.docx",
-        "location": "Deep feed-forward networks, ReLU, convolution, residual connections, RNNs, and embeddings"
-      },
-      {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(v)–1(y) · PDF pages 12–14"
-      },
-      {
-        "path": "IN3050/old_exams/trial-exam-2025.pdf",
-        "location": "Part 2, deep-learning prompt · PDF page 8"
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 31–32 · transfer learning"
       }
     ]
   },
@@ -779,19 +695,74 @@
         "answer": "Its reconstruction target is its own input. Training can still use gradient descent and backpropagation on that reconstruction objective."
       }
     ],
-    "lowerPriority": "Long eigenvalue calculations, detailed visualization-method derivations, and pixel-perfect copies of plots. Prioritize choosing the method and tracing one update, merge, or centering step.",
+    "lowerPriority": "Focus on the method’s goal, assumptions, one update/merge and interpreting figures. PCA is the main dimensionality-reduction method; t-SNE is a visualization contrast. Silhouette is mentioned on slide 11; only walkthrough Q4 is explicitly treated as supplementary in the wrap-up notes.",
     "sourceRefs": [
       {
-        "path": "IN3050/personal_notes/Forelesning/Exam preperation - wrap up.docx",
-        "location": "Wrap-up: exam scope, code understanding, and calculation depth"
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 10–46, 47–91 · clustering, reconstruction, PCA and visualization"
+      }
+    ]
+  },
+  {
+    "topicId": "ai-context-history",
+    "overview": "The explicit exclusion concerns Lecture 14 Part 2, not every history or ethics-related idea. The introduction, Lecture 13 Part 1 and the sample questions retain AI approaches, Moravec, model capabilities and limitations.",
+    "concepts": [
+      {
+        "title": "AI, machine learning and deep learning",
+        "explanation": "Machine learning learns from data; deep learning is a subset using layered neural representations. Rule-based systems encode explicit rules. These categories describe approaches, not proof of general intelligence."
       },
       {
-        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_theory_unsupervised_learning.ipynb",
-        "location": "Sections 3–16"
+        "title": "Connectionism and the deep-learning revival",
+        "explanation": "Connectionism learns through networks of interconnected units. Training data, computation, optimization and useful architectures together enabled deep learning; memorizing dates is less useful than explaining why these changes mattered."
       },
       {
-        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
-        "location": "Questions 1(ak), 1(am)–1(ao), 1(ar)–1(as), 2(c) · PDF pages 20–24, 30"
+        "title": "Margins and representation reuse",
+        "explanation": "A linear SVM chooses a separating hyperplane with a large geometric margin; it does not move the data. Transfer learning reuses learned features. A frozen extractor and fine-tuning differ in which parameters are updated."
+      },
+      {
+        "title": "Attention and foundation models",
+        "explanation": "Attention combines relevant contextual information. Broad pretraining can support many later tasks through prompts or additional training. Ordinary prompting leaves parameters fixed; fine-tuning updates them."
+      },
+      {
+        "title": "Moravec, opacity and limitations",
+        "explanation": "Formal reasoning can be easier for computers than everyday perception and movement. Complex models can be hard to explain; a post-hoc heat map is not proof that a model relies on the intended causal evidence. Capacity and scale also bring data, compute and energy constraints."
+      }
+    ],
+    "example": {
+      "situation": "A broadly pretrained model gives an accurate-looking answer with a convincing highlighted explanation. How should you interpret the result?",
+      "steps": [
+        "Identify whether the task uses fixed parameters with a prompt or further training through fine-tuning.",
+        "Separate observed output performance from assumptions about understanding or faithful explanation.",
+        "Check held-out behavior, relevant failure cases and the evidence behind the explanation; scale alone gives no guarantee."
+      ]
+    },
+    "checks": [
+      {
+        "question": "Does excluding AI Philosophy Part 2 exclude Moravec’s paradox?",
+        "answer": "No. It is taught in the introduction and appears in the supplied sample questions."
+      },
+      {
+        "question": "Does maximizing an SVM margin move support-vector observations?",
+        "answer": "No. Observations stay fixed while weights and intercept set the hyperplane."
+      },
+      {
+        "question": "Does a good-looking saliency map prove a model uses the intended reason?",
+        "answer": "No. It is an explanation method to examine, not a guarantee of reliable causal reasoning."
+      }
+    ],
+    "lowerPriority": "Detailed mind–body doctrines, Chinese Room/frame-problem debates and the excluded Part 2 deck are outside standard preparation. Keep the substantive ideas supported by included slides; do not memorize dates, product claims or news anecdotes.",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+        "location": "PDF pages 13–23, 50–52 · approaches and Moravec"
+      },
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 3, 19–47, 50–64 · models, transfer, attention and limitations"
+      },
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "PDF pages 20–23 · conceptual question and SVM"
       }
     ]
   }

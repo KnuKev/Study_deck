@@ -30,11 +30,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q01 · cell 3"
+        "location": "Question Q01 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q01 · cells 4–6"
+        "location": "Q01 · cells 5–7 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -53,7 +53,8 @@
       ],
       "exampleCode": "import numpy as np\n\nrelu_derivatives = np.ones(5)\nmax_relu_factor = np.prod(relu_derivatives)\nsigmoid_reference_factor = 0.25 ** 5  # maximum sigmoid derivative per layer\n\nassert max_relu_factor == 1\nprint(f\"Five active ReLUs: 1^5 = {max_relu_factor:g}\")\nprint(f\"For comparison, 0.25^5 = {sigmoid_reference_factor:.8f}\")",
       "takeaway": "ReLU does not automatically shrink an active gradient through depth: its largest activation-only multiplier is 1. Vanishing or exploding gradients still depend on the full chain, including weights and inactive units."
-    }
+    },
+    "practiceKey": "in3050-exact-12ceedd83b4ada5c"
   },
   {
     "id": "in3050-group-quiz-02",
@@ -94,11 +95,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q02 · cell 3"
+        "location": "Question Q02 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q02 · cells 7–9"
+        "location": "Q02 · cells 8–10 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -117,7 +118,8 @@
       ],
       "exampleCode": "import numpy as np\n\ncandidates = [\"small model\", \"medium model\", \"large model\"]\nvalidation_accuracy = np.array([0.78, 0.84, 0.81])\nchosen_index = int(np.argmax(validation_accuracy))\n\nprint(\"Choose using validation only:\")\nprint(candidates[chosen_index], \"with validation accuracy\", validation_accuracy[chosen_index])\nprint(\"The test set remains unseen until this choice is fixed.\")\nassert candidates[chosen_index] == \"medium model\"",
       "takeaway": "Train, validation, and test data have different jobs. The test set is not a dashboard for iterative decisions; it is the final audit of a completed selection process."
-    }
+    },
+    "practiceKey": "in3050-exact-462b12363427e51e"
   },
   {
     "id": "in3050-group-quiz-03",
@@ -150,11 +152,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q03 · cell 3"
+        "location": "Question Q03 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q03 · cells 11–13"
+        "location": "Q03 · cells 12–14 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -174,7 +176,8 @@
       ],
       "exampleCode": "import numpy as np\n\nX = np.array([[1.0, 0.0, 1.0], [0.0, 1.0, 0.0]])\nX_hat = np.array([[0.90, 0.10, 0.80], [0.10, 0.85, 0.15]])\nreconstruction_target = X\nmse = np.mean((X_hat - reconstruction_target) ** 2)\n\nassert np.array_equal(reconstruction_target, X)\nprint(\"Reconstruction target:\\n\", reconstruction_target)\nprint(f\"Reconstruction MSE: {mse:.4f}\")",
       "takeaway": "The normal autoencoder target is the input itself. The latent code is useful only insofar as a decoder can reconstruct relevant input structure from it."
-    }
+    },
+    "practiceKey": "in3050-exact-996ef704a0799324"
   },
   {
     "id": "in3050-group-quiz-04",
@@ -207,11 +210,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q04 · cell 3"
+        "location": "Question Q04 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q04 · cells 14–16"
+        "location": "Q04 · cells 15–17 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -231,7 +234,8 @@
       ],
       "exampleCode": "import numpy as np\n\nX = np.array([[1.0, 10.0], [3.0, 20.0], [5.0, 30.0]])\nfeature_means = X.mean(axis=0)\nX_centered = X - feature_means\nrow_means = X.mean(axis=1, keepdims=True)\n\nassert np.allclose(X_centered.mean(axis=0), [0.0, 0.0])\nprint(\"Feature means:\", feature_means)\nprint(\"Feature-centered X:\\n\", X_centered)\nprint(\"Row means have shape\", row_means.shape, \"and solve a different problem.\")",
       "takeaway": "Before standard PCA, center columns rather than rows. axis=0 refers to reducing over samples and therefore keeps one value per feature."
-    }
+    },
+    "practiceKey": "in3050-exact-42d520218f64fee6"
   },
   {
     "id": "in3050-group-quiz-05",
@@ -264,11 +268,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q05 · cell 3"
+        "location": "Question Q05 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q05 · cells 17–19"
+        "location": "Q05 · cells 18–20 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -289,7 +293,8 @@
       ],
       "exampleCode": "import numpy as np\n\nweights = np.array([2.4, 0.0, -0.1, 0.0])\nactive_indices = np.flatnonzero(weights)\nassert np.array_equal(active_indices, np.array([0, 2]))\nprint(\"weights:\", weights)\nprint(\"nonzero indices:\", active_indices)",
       "takeaway": "Use flatnonzero to inspect which positions are active. It reports indices, not magnitudes or signs."
-    }
+    },
+    "practiceKey": "in3050-exact-14321d6a5d733bb2"
   },
   {
     "id": "in3050-group-quiz-06",
@@ -322,11 +327,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q06 · cell 3"
+        "location": "Question Q06 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q06 · cells 20–22"
+        "location": "Q06 · cells 21–23 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -346,7 +351,8 @@
       ],
       "exampleCode": "import numpy as np\n\nX = np.array([[0.0, 100.0], [3.0, 130.0], [6.0, 110.0]])\nquery = np.array([2.0, 105.0])\ndistances = np.linalg.norm(X - query, axis=1)\n\nX_standardized = (X - X.mean(axis=0)) / X.std(axis=0)\nquery_standardized = (query - X.mean(axis=0)) / X.std(axis=0)\nscaled_distances = np.linalg.norm(X_standardized - query_standardized, axis=1)\n\nassert distances.shape == (3,)\nprint(\"Broadcasted difference shape:\", (X - query).shape)\nprint(\"Distances:\", np.round(distances, 3))\nprint(\"After feature scaling:\", np.round(scaled_distances, 3))",
       "takeaway": "The row axis is axis=1 in a samples-by-features matrix. Always consider scaling before distance-based learning when feature units differ."
-    }
+    },
+    "practiceKey": "in3050-exact-137b6bbdab7f5469"
   },
   {
     "id": "in3050-group-quiz-07",
@@ -379,11 +385,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q07 · cell 3"
+        "location": "Question Q07 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q07 · cells 24–26"
+        "location": "Q07 · cells 25–27 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -403,7 +409,8 @@
       ],
       "exampleCode": "import numpy as np\n\nz = np.array([1000.0, 1001.0, 1002.0])\nshifted = z - z.max()\nexp_shifted = np.exp(shifted)\nprobabilities = exp_shifted / exp_shifted.sum()\n\nassert np.isclose(probabilities.sum(), 1.0)\nassert np.argmax(probabilities) == 2\nprint(\"Shifted logits:\", shifted)\nprint(\"Stable softmax:\", np.round(probabilities, 6))",
       "takeaway": "Stable softmax is mathematically identical to ordinary softmax but numerically safer. Shift first, exponentiate second, normalize last."
-    }
+    },
+    "practiceKey": "in3050-exact-d056e0dabce0e31d"
   },
   {
     "id": "in3050-group-quiz-08",
@@ -436,11 +443,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q08 · cell 3"
+        "location": "Question Q08 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q08 · cells 27–29"
+        "location": "Q08 · cells 28–30 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -460,7 +467,8 @@
       ],
       "exampleCode": "import numpy as np\nimport matplotlib.pyplot as plt\n\nt = np.array([1.0, 0.0])\ny = np.array([0.90, 0.20])\nbce = -np.mean(t * np.log(y) + (1 - t) * np.log(1 - y))\nassert bce > 0\n\np = np.linspace(0.01, 0.99, 200)\nplt.figure(figsize=(7, 3.6))\nplt.plot(p, -np.log(p), label=\"target = 1\")\nplt.plot(p, -np.log(1 - p), label=\"target = 0\")\nplt.xlabel(\"predicted probability p\")\nplt.ylabel(\"per-example BCE\")\nplt.title(\"Binary cross-entropy penalizes confident wrong predictions\")\nplt.legend()\nplt.tight_layout()\nplt.show()\nprint(f\"BCE for the two examples: {bce:.4f}\")",
       "takeaway": "BCE rewards confident correct probabilities and heavily penalizes confident incorrect ones. Its two terms handle positive and negative targets symmetrically."
-    }
+    },
+    "practiceKey": "in3050-exact-b9aec1c707803795"
   },
   {
     "id": "in3050-group-quiz-09",
@@ -493,11 +501,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q09 · cell 3"
+        "location": "Question Q09 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q09 · cells 30–32"
+        "location": "Q09 · cells 31–33 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -516,7 +524,8 @@
       ],
       "exampleCode": "import numpy as np\nimport matplotlib.pyplot as plt\n\ndef sigmoid(z):\n    return 1 / (1 + np.exp(-z))\n\nz = np.linspace(-6, 6, 300)\nassert np.isclose(sigmoid(0.0), 0.5)\nplt.figure(figsize=(7, 3.6))\nplt.plot(z, sigmoid(z), color=\"#3274a1\")\nplt.scatter([0], [sigmoid(0)], color=\"#e1812c\", zorder=3, label=\"sigmoid(0) = 0.5\")\nplt.axhline(0.5, color=\"gray\", linestyle=\"--\", linewidth=1)\nplt.xlabel(\"logit z\")\nplt.ylabel(\"sigmoid(z)\")\nplt.title(\"The sigmoid maps logits to probabilities\")\nplt.legend()\nplt.tight_layout()\nplt.show()",
       "takeaway": "A zero logit sits at the midpoint of the sigmoid curve. Probability 0.5 is an uncertain model prediction, not an accuracy statement."
-    }
+    },
+    "practiceKey": "in3050-exact-fa6b884f9819f71c"
   },
   {
     "id": "in3050-group-quiz-10",
@@ -549,11 +558,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q10 · cell 3"
+        "location": "Question Q10 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q10 · cells 34–36"
+        "location": "Q10 · cells 35–37 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -574,7 +583,8 @@
       ],
       "exampleCode": "import numpy as np\n\nX = np.array([[1.0, 2.0], [-1.0, 0.5]])\nW1 = np.array([[1.0, -1.0, 0.5], [0.2, 0.3, -0.4]])\nb1 = np.array([0.1, -0.2, 0.3])\nW2 = np.array([[0.5], [1.2], [-0.7]])\nb2 = np.array([0.4])\n\ntwo_layers = (X @ W1 + b1) @ W2 + b2\ncombined = X @ (W1 @ W2) + (b1 @ W2 + b2)\nassert np.allclose(two_layers, combined)\nprint(\"Two affine layers:\\n\", np.round(two_layers, 4))\nprint(\"One combined affine layer:\\n\", np.round(combined, 4))",
       "takeaway": "More weight matrices do not by themselves create nonlinear expressive power. Nonlinear activations are what stop affine layers from collapsing into one affine transformation."
-    }
+    },
+    "practiceKey": "in3050-exact-0f22085bf19bd157"
   },
   {
     "id": "in3050-group-quiz-11",
@@ -607,11 +617,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q11 · cell 3"
+        "location": "Question Q11 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q11 · cells 37–39"
+        "location": "Q11 · cells 38–40 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -630,7 +640,8 @@
       ],
       "exampleCode": "import numpy as np\nimport matplotlib.pyplot as plt\n\nxor_X = np.array([[0, 0], [0, 1], [1, 0], [1, 1]])\nxor_y = np.array([0, 1, 1, 0])\ncolors = np.where(xor_y == 1, \"#e1812c\", \"#3274a1\")\n\nplt.figure(figsize=(4.8, 4.2))\nplt.scatter(xor_X[:, 0], xor_X[:, 1], s=120, c=colors)\nfor point, label in zip(xor_X, xor_y):\n    plt.text(point[0] + 0.04, point[1] + 0.04, f\"class {label}\")\nplt.xlim(-0.2, 1.35)\nplt.ylim(-0.2, 1.35)\nplt.xlabel(\"x1\")\nplt.ylabel(\"x2\")\nplt.title(\"XOR classes are diagonally opposed\")\nplt.grid(True, alpha=0.3)\nplt.tight_layout()\nplt.show()",
       "takeaway": "XOR is the standard example showing the limitation of a single linear threshold unit. A hidden layer with nonlinear activation can create a more useful representation."
-    }
+    },
+    "practiceKey": "in3050-exact-ad4b440d96c29f48"
   },
   {
     "id": "in3050-group-quiz-12",
@@ -667,11 +678,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q12 · cell 3"
+        "location": "Question Q12 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q12 · cells 40–42"
+        "location": "Q12 · cells 41–43 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -691,7 +702,8 @@
       ],
       "exampleCode": "import matplotlib.pyplot as plt\n\nfig, ax = plt.subplots(figsize=(8, 3.3))\nax.axis(\"off\")\nstages = [(0.1, \"input\\nfeatures\"), (0.5, \"hidden\\nrepresentation\"), (0.9, \"output\\nprediction\")]\nfor x, label in stages:\n    ax.text(x, 0.55, label, ha=\"center\", va=\"center\", fontsize=12,\n            bbox=dict(boxstyle=\"round,pad=0.6\", facecolor=\"#e8f1f8\", edgecolor=\"#3274a1\"))\nax.annotate(\"\", xy=(0.4, 0.55), xytext=(0.2, 0.55), arrowprops=dict(arrowstyle=\"->\", lw=2))\nax.annotate(\"\", xy=(0.8, 0.55), xytext=(0.6, 0.55), arrowprops=dict(arrowstyle=\"->\", lw=2))\nax.text(0.5, 0.18, \"forward propagation: transform representations\", ha=\"center\", fontsize=11)\nax.set_title(\"A hidden layer is an intermediate representation\")\nplt.tight_layout()\nplt.show()",
       "takeaway": "Hidden layers build representations; backpropagation computes gradients; the optimizer changes parameters. Keeping these roles separate makes neural-network training easier to reason about."
-    }
+    },
+    "practiceKey": "in3050-exact-99454db1a5a44e96"
   },
   {
     "id": "in3050-group-quiz-13",
@@ -732,11 +744,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q13 · cell 3"
+        "location": "Question Q13 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q13 · cells 43–45"
+        "location": "Q13 · cells 44–46 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -757,7 +769,8 @@
       ],
       "exampleCode": "import numpy as np\nimport matplotlib.pyplot as plt\n\nresiduals = np.array([-4.0, 4.0])\nsigned_mean = residuals.mean()\nmse = np.mean(residuals ** 2)\nassert signed_mean == 0.0 and mse == 16.0\n\nplt.figure(figsize=(6.5, 3.5))\nplt.bar([\"residual 1\", \"residual 2\"], residuals, color=[\"#3274a1\", \"#e1812c\"])\nplt.axhline(0, color=\"black\", linewidth=0.8)\nplt.ylabel(\"prediction - target\")\nplt.title(f\"Signed mean = {signed_mean:g}, but MSE = {mse:g}\")\nplt.tight_layout()\nplt.show()",
       "takeaway": "Zero mean signed error does not mean accurate predictions. MSE measures error magnitude by preventing cancellation and emphasizing larger deviations."
-    }
+    },
+    "practiceKey": "in3050-exact-4c76514ac8fcb59a"
   },
   {
     "id": "in3050-group-quiz-14",
@@ -790,11 +803,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q14 · cell 3"
+        "location": "Question Q14 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q14 · cells 46–48"
+        "location": "Q14 · cells 47–49 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -813,7 +826,8 @@
       ],
       "exampleCode": "import numpy as np\n\nx = np.array([2.0, -1.0])\nw = np.array([0.1, 0.2])\nbias = -0.1\ntarget = 1\nlearning_rate = 0.5\n\nprediction = int(x @ w + bias >= 0)\nerror = target - prediction\nupdated_w = w + learning_rate * error * x\nupdated_bias = bias + learning_rate * error\n\nprint(\"prediction:\", prediction, \"target:\", target)\nprint(\"updated weights:\", updated_w, \"updated bias:\", updated_bias)\nassert prediction == 0 and np.allclose(updated_w, [1.1, -0.3])",
       "takeaway": "The perceptron rule is a simple online update for a linear threshold model. It should not be confused with backpropagation, which differentiates through multilayer differentiable computations."
-    }
+    },
+    "practiceKey": "in3050-exact-b7a72ff6b027d9eb"
   },
   {
     "id": "in3050-group-quiz-15",
@@ -846,11 +860,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q15 · cell 3"
+        "location": "Question Q15 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q15 · cells 50–52"
+        "location": "Q15 · cells 51–53 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -869,7 +883,8 @@
       ],
       "exampleCode": "import numpy as np\nimport matplotlib.pyplot as plt\n\ntokens = [\"The\", \"cat\", \"is\", \"on\", \"the\"]\nnext_targets = [\"cat\", \"is\", \"on\", \"the\", \"mat\"]\nU, W, V = 0.7, 0.5, 1.1  # shared scalar parameters for a tiny demonstration\nh = 0.0\nstates = []\nfor token in tokens:\n    x_t = len(token) / 3.0\n    h = np.tanh(U * x_t + W * h)\n    states.append(h)\n\nassert len(states) == len(tokens)\nfig, ax = plt.subplots(figsize=(9, 2.8))\nax.axis(\"off\")\nfor step, (token, target, state) in enumerate(zip(tokens, next_targets, states)):\n    x_position = 0.08 + step * 0.21\n    ax.text(x_position, 0.68, f\"x{step + 1}\\n{token}\", ha=\"center\", va=\"center\",\n            bbox=dict(boxstyle=\"round,pad=0.4\", facecolor=\"#e8f1f8\", edgecolor=\"#3274a1\"))\n    ax.text(x_position, 0.25, f\"h{step + 1}\\n{state:.2f}\", ha=\"center\", va=\"center\",\n            bbox=dict(boxstyle=\"round,pad=0.4\", facecolor=\"#fff0dd\", edgecolor=\"#e1812c\"))\n    if step < len(tokens) - 1:\n        ax.annotate(\"\", xy=(x_position + 0.15, 0.25), xytext=(x_position + 0.06, 0.25),\n                    arrowprops=dict(arrowstyle=\"->\", lw=1.6))\nax.text(0.5, 0.98, \"Unrolled RNN: the same U, W, and V are reused at every step\", ha=\"center\", va=\"top\", fontsize=11)\nax.text(0.5, 0.02, \"Each input has the following token as its target\", ha=\"center\", va=\"bottom\", fontsize=10)\nplt.tight_layout()\nplt.show()\nprint(\"Shared U, W, V are used at every step.\")\nfor token, target, state in zip(tokens, next_targets, states):\n    print(f\"input={token:>3s} -> next-token target={target:>3s}; hidden state={state:.3f}\")",
       "takeaway": "RNN parameter sharing allows one model to handle different sequence lengths. The hidden state is the channel through which earlier context influences later predictions."
-    }
+    },
+    "practiceKey": "in3050-exact-540468a167045a6f"
   },
   {
     "id": "in3050-group-quiz-16",
@@ -902,11 +917,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q16 · cell 3"
+        "location": "Question Q16 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q16 · cells 53–55"
+        "location": "Q16 · cells 54–56 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -925,7 +940,8 @@
       ],
       "exampleCode": "import numpy as np\n\ntargets = np.array([1, 0])\nprobabilities = np.array([0.8, 0.3])\nlikelihood = np.prod(probabilities ** targets * (1 - probabilities) ** (1 - targets))\nnegative_log_likelihood = -np.log(likelihood)\nbce = -np.mean(targets * np.log(probabilities) + (1 - targets) * np.log(1 - probabilities))\n\nassert np.isclose(negative_log_likelihood, 2 * bce)\nprint(f\"Likelihood of observed labels: {likelihood:.4f}\")\nprint(f\"Negative log-likelihood: {negative_log_likelihood:.4f}\")\nprint(f\"Mean BCE: {bce:.4f}\")",
       "takeaway": "BCE is not an arbitrary formula: it is the negative log-likelihood for Bernoulli labels. Logging improves numerical optimization by changing a product into a sum without moving the likelihood maximum."
-    }
+    },
+    "practiceKey": "in3050-exact-f35e7d8408418116"
   },
   {
     "id": "in3050-group-quiz-17",
@@ -966,11 +982,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q17 · cell 3"
+        "location": "Question Q17 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q17 · cells 56–58"
+        "location": "Q17 · cells 57–59 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -990,7 +1006,8 @@
       ],
       "exampleCode": "import numpy as np\n\ndef quality(position):\n    return max(2.0 - (position + 2.0) ** 2, 3.5 - (position - 2.0) ** 2)\n\ndef anneal(seed, steps=160):\n    rng = np.random.default_rng(seed)\n    position = -3.0  # rising slope to the left of the lower peak A\n    for step in range(steps):\n        temperature = 1.5 * (0.97 ** step) + 0.02\n        proposal = np.clip(position + rng.normal(0, 0.65), -5, 5)\n        delta = quality(proposal) - quality(position)\n        if delta >= 0 or rng.random() < np.exp(delta / temperature):\n            position = proposal\n    return position\n\nfinal_positions = np.array([anneal(seed) for seed in range(12)])\nnear_A = np.sum(final_positions < 0)\nnear_B = np.sum(final_positions >= 0)\nassert near_A + near_B == len(final_positions)\nprint(f\"Finished near A: {near_A}; finished near B: {near_B}\")\nprint(\"The split can change when the seeds or cooling schedule change.\")",
       "takeaway": "Simulated annealing can escape a local optimum by accepting some worse moves early on, but its stochastic path and cooling schedule do not guarantee the global optimum."
-    }
+    },
+    "practiceKey": "in3050-exact-981fff16ef1cd85e"
   },
   {
     "id": "in3050-group-quiz-18",
@@ -1031,11 +1048,11 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
-        "location": "Question Q18 · cell 3"
+        "location": "Question Q18 · cell 4 (1-based)"
       },
       {
         "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
-        "location": "Q18 · cells 59–61"
+        "location": "Q18 · cells 60–62 (1-based)"
       },
       {
         "path": "IN3050/personal_notes/Gruppetimer/Las plenary and exam prep.docx",
@@ -1058,7 +1075,8 @@
       ],
       "exampleCode": "import numpy as np\n\ndef correlated_mutate(parent, mutation_rate, rng):\n    child = parent.copy()\n    if rng.random() < mutation_rate:\n        child = 1 - child\n    return child\n\ndef independent_mutate(parent, mutation_rate, rng):\n    child = parent.copy()\n    for i in range(len(child)):\n        if rng.random() < mutation_rate:\n            child[i] = 1 - child[i]\n    return child\n\nparent = np.array([1, 0, 1, 0])\nrng = np.random.default_rng(7)\ncorrelated_counts = [np.sum(correlated_mutate(parent, 0.3, rng) != parent) for _ in range(2000)]\nindependent_counts = [np.sum(independent_mutate(parent, 0.3, rng) != parent) for _ in range(2000)]\n\nassert set(correlated_counts) <= {0, len(parent)}\nassert any(count in {1, 2, 3} for count in independent_counts)\nprint(\"Correlated flip counts:\", sorted(set(correlated_counts)))\nprint(\"Independent flip counts:\", sorted(set(independent_counts)))",
       "takeaway": "One probability check outside a bit loop creates all-or-none mutation. Put the random check inside the loop when the intent is independent per-bit mutation."
-    }
+    },
+    "practiceKey": "in3050-exact-316b347e08ac41f9"
   },
   {
     "id": "in3050-group-walkthrough-01",
@@ -1091,7 +1109,7 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 1 · cell 1"
+        "location": "Question 1 · cell 2 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
@@ -1105,10 +1123,11 @@
         "placement": "explanation",
         "sourceRef": {
           "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-          "location": "Question 1 · cell 1"
+          "location": "Question 1 · cell 2 (1-based)"
         }
       }
-    ]
+    ],
+    "practiceKey": "in3050-exact-97f6f5f85fabf5a2"
   },
   {
     "id": "in3050-group-walkthrough-02",
@@ -1141,12 +1160,13 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 2 · cell 2"
+        "location": "Question 2 · cell 3 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
     "instructorOriginal": true,
-    "examPrep": true
+    "examPrep": true,
+    "practiceKey": "in3050-exact-d4880360ccae21d3"
   },
   {
     "id": "in3050-group-walkthrough-03",
@@ -1179,12 +1199,13 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 3 · cell 3"
+        "location": "Question 3 · cell 4 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
     "instructorOriginal": true,
-    "examPrep": true
+    "examPrep": true,
+    "practiceKey": "in3050-exact-a4f488587a7e248b"
   },
   {
     "id": "in3050-group-walkthrough-04",
@@ -1217,7 +1238,7 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 4 · cell 4"
+        "location": "Question 4 · cell 5 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
@@ -1231,12 +1252,13 @@
         "placement": "explanation",
         "sourceRef": {
           "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-          "location": "Question 4 · cell 4"
+          "location": "Question 4 · cell 5 (1-based)"
         }
       }
     ],
     "historicalOnly": true,
-    "scopeNote": "Supplementary: the wrap-up notes exclude walkthrough question 4 from the exam."
+    "scopeNote": "Supplementary: the wrap-up notes exclude walkthrough question 4 from the exam.",
+    "practiceKey": "in3050-exact-a5c158315f2dd5c8"
   },
   {
     "id": "in3050-group-walkthrough-05",
@@ -1269,14 +1291,15 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 5 · cell 5"
+        "location": "Question 5 · cell 6 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
     "instructorOriginal": true,
     "examPrep": true,
     "code": "z = w * x + b\np = 1 / (1 + np.exp(-z))\nloss = (p - y)**2\n\ndL_dw = 2 * (p - y) * x",
-    "promptAfterCode": "What important factor is missing from dL_dw?"
+    "promptAfterCode": "What important factor is missing from dL_dw?",
+    "practiceKey": "in3050-exact-442638b0fffa1a20"
   },
   {
     "id": "in3050-group-walkthrough-06",
@@ -1309,13 +1332,14 @@
     "sourceRefs": [
       {
         "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
-        "location": "Question 6 · cell 6"
+        "location": "Question 6 · cell 7 (1-based)"
       }
     ],
     "practiceSet": "walkthrough",
     "instructorOriginal": true,
     "examPrep": true,
     "code": "(n_samples, n_classes)",
-    "promptAfterCode": "The programmer writes:\n\n``python\npredicted_classes = np.argmax(probs)\n``\n\nWhat is the conceptual problem?"
+    "promptAfterCode": "The programmer writes:\n\n``python\npredicted_classes = np.argmax(probs)\n``\n\nWhat is the conceptual problem?",
+    "practiceKey": "in3050-exact-c7ebadb353ba3a73"
   }
 ]

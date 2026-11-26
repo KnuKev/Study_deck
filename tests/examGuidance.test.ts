@@ -9,7 +9,7 @@ test('recommended papers are the Fall finals, with complete originals available 
   assert.deepEqual(new Set(PAST_EXAMS.filter(paper => paper.recommended).map(paper => paper.id)), new Set(IN3050_EXAM_GUIDANCE.recommendedPapers.map(paper => paper.id)))
   const current = getPastExamPool(QUESTIONS, 'fall', true)
   const full = getPastExamPool(QUESTIONS, 'fall')
-  assert.equal(current.length, 95)
+  assert.equal(current.length, 97)
   assert.equal(full.length, 106)
   assert(current.every(question => !question.historicalOnly && hasRecommendedPaper(question)))
   assert(!current.some(question => question.originalExam === 'trial-2025'))

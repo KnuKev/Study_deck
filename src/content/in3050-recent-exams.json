@@ -34,7 +34,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-fcb7021d94fa8f92"
   },
   {
     "id": "in3050-original-final-2024-2",
@@ -72,7 +73,8 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-1e88eef4daa3ee75"
   },
   {
     "id": "in3050-original-final-2024-3",
@@ -109,7 +111,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-8c2a9b8dc53cc11f"
   },
   {
     "id": "in3050-original-final-2024-4",
@@ -147,7 +150,9 @@
     ],
     "examYear": 2024,
     "historicalOnly": true,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-c9d655d073cef69d"
   },
   {
     "id": "in3050-original-final-2024-5",
@@ -184,7 +189,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-2021a18b333f99e1"
   },
   {
     "id": "in3050-original-final-2024-6",
@@ -221,7 +227,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-63a64922f1da2dc3"
   },
   {
     "id": "in3050-original-final-2024-7",
@@ -258,7 +265,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-250b36992b2a73d4"
   },
   {
     "id": "in3050-original-final-2024-8",
@@ -295,7 +303,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-921c886501f16030"
   },
   {
     "id": "in3050-original-final-2024-9",
@@ -332,7 +341,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-621498dc531ae22e"
   },
   {
     "id": "in3050-original-final-2024-10",
@@ -369,7 +379,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-c6baff7af2d59136"
   },
   {
     "id": "in3050-original-final-2024-11",
@@ -466,7 +477,8 @@
         ]
       ]
     },
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-9411233d7adf92ec"
   },
   {
     "id": "in3050-original-final-2024-12",
@@ -503,7 +515,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-7a68dde587a73788"
   },
   {
     "id": "in3050-original-final-2024-13",
@@ -540,7 +553,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-5bdc87c8ceb1d770"
   },
   {
     "id": "in3050-original-final-2024-14",
@@ -577,7 +591,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-bcac7c687a82cf27"
   },
   {
     "id": "in3050-original-final-2024-15",
@@ -615,7 +630,8 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-d2ca0d509e77f2c8"
   },
   {
     "id": "in3050-original-final-2024-16",
@@ -652,7 +668,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-11a6028257ad6514"
   },
   {
     "id": "in3050-original-final-2024-17",
@@ -689,7 +706,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-5848c1cad8135042"
   },
   {
     "id": "in3050-original-final-2024-18",
@@ -726,7 +744,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-ec22bd21d65bea0b"
   },
   {
     "id": "in3050-original-final-2024-19",
@@ -763,7 +782,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-3ec59d1c3677d8c4"
   },
   {
     "id": "in3050-original-final-2024-20",
@@ -800,7 +820,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-dcb74164f8eeb7e7"
   },
   {
     "id": "in3050-original-final-2024-21",
@@ -837,7 +858,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-7a6ffbdf8e8db515"
   },
   {
     "id": "in3050-original-final-2024-22",
@@ -874,7 +896,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-d7488b8aa283be31"
   },
   {
     "id": "in3050-original-final-2024-23",
@@ -911,7 +934,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-6b0facafbc66e8f0"
   },
   {
     "id": "in3050-original-final-2024-24",
@@ -948,7 +972,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-243b9e97c193e4e2"
   },
   {
     "id": "in3050-original-final-2024-25",
@@ -985,7 +1010,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-b56ed4f66b885ef1"
   },
   {
     "id": "in3050-original-final-2024-26",
@@ -1038,7 +1064,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-063246f5a024df33"
   },
   {
     "id": "in3050-original-final-2024-27",
@@ -1079,7 +1106,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-86944d3b2c7b43cb"
   },
   {
     "id": "in3050-original-final-2024-28",
@@ -1116,7 +1144,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-5551afe714ad44d8"
   },
   {
     "id": "in3050-original-final-2024-29",
@@ -1153,7 +1182,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-4788af296fef4a03"
   },
   {
     "id": "in3050-original-final-2024-30",
@@ -1198,7 +1228,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-ea9c663c40ab3483"
   },
   {
     "id": "in3050-original-final-2024-31",
@@ -1235,7 +1266,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-6c2b8036693ca191"
   },
   {
     "id": "in3050-original-final-2024-32",
@@ -1273,7 +1305,8 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-977c4bf438a2766d"
   },
   {
     "id": "in3050-original-final-2024-33",
@@ -1310,7 +1343,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-f86ec9e0f1cd59e3"
   },
   {
     "id": "in3050-original-final-2024-34",
@@ -1347,7 +1381,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-d443528325d4e800"
   },
   {
     "id": "in3050-original-final-2024-35",
@@ -1384,7 +1419,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-fd67b65744108e52"
   },
   {
     "id": "in3050-original-final-2024-36",
@@ -1421,7 +1457,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-e4ba07b0dd6227b6"
   },
   {
     "id": "in3050-original-final-2024-37",
@@ -1458,7 +1495,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-a3cf071e9f9cd7d2"
   },
   {
     "id": "in3050-original-final-2024-38",
@@ -1499,7 +1537,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-971f6eaed44156aa"
   },
   {
     "id": "in3050-original-final-2024-39",
@@ -1540,7 +1579,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-c2ec8694c338a9ed"
   },
   {
     "id": "in3050-original-final-2024-40",
@@ -1577,7 +1617,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-748e2cfe2abea369"
   },
   {
     "id": "in3050-original-final-2024-41",
@@ -1618,7 +1659,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-46dc0a64748179ae"
   },
   {
     "id": "in3050-original-final-2024-42",
@@ -1655,7 +1697,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-d18922327088c0a3"
   },
   {
     "id": "in3050-original-final-2024-43",
@@ -1692,7 +1735,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-a3349f4e779dd201"
   },
   {
     "id": "in3050-original-final-2024-44",
@@ -1729,7 +1773,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-bd6dfdc081408ed7"
   },
   {
     "id": "in3050-original-final-2024-45",
@@ -1766,10 +1811,11 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-df4caa9f8a15fde6"
   },
   {
-    "id": "in3050-original-final-2024-46",
+    "id": "in3050-original-final-2024-46-reviewed-2026",
     "courseId": "IN3050",
     "topicId": "ai-evaluation-generalization",
     "type": "choice",
@@ -1793,7 +1839,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "A linear SVM seeks a separating hyperplane with a wide margin; wider margins can favor generalization under suitable conditions. The linear kernel still gives a linear boundary.",
+    "explanation": "A is the intended answer, but the margin is distance from the hyperplane to the nearest points, not arbitrary distance between support vectors. Points stay fixed and maximizing the margin does not guarantee lower generalization error. No option states the geometry precisely; this original is not scored.",
     "difficulty": "hard",
     "source": "Question 46 · page 12",
     "sourceRefs": [
@@ -1803,7 +1849,11 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "supersedes": "in3050-original-final-2024-46",
+    "unscored": true,
+    "sourceIssue": "The intended option describes the margin imprecisely.",
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1"
   },
   {
     "id": "in3050-original-final-2024-47",
@@ -1849,7 +1899,9 @@
     ],
     "examYear": 2024,
     "historicalOnly": true,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-8548f6b92fa1079d"
   },
   {
     "id": "in3050-original-final-2024-48",
@@ -1887,7 +1939,9 @@
     ],
     "examYear": 2024,
     "historicalOnly": true,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-15518d1d1aa01cb8"
   },
   {
     "id": "in3050-original-final-2024-49",
@@ -1925,11 +1979,15 @@
       {
         "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
         "location": "Question 49 · page 13"
+      },
+      {
+        "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+        "location": "PDF pages 58–64 · cost, opacity and explainability"
       }
     ],
     "examYear": 2024,
-    "historicalOnly": true,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-12bf6c7fa8bdce8c"
   },
   {
     "id": "in3050-original-final-2024-50",
@@ -1966,7 +2024,8 @@
       }
     ],
     "examYear": 2024,
-    "originalExam": "final-2024"
+    "originalExam": "final-2024",
+    "practiceKey": "in3050-exact-6264ef6d4edec72b"
   },
   {
     "id": "in3050-original-final-2025-1-a",
@@ -2003,7 +2062,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-f73db7598dbfdbc7"
   },
   {
     "id": "in3050-original-final-2025-1-b",
@@ -2040,7 +2100,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-e6b22603fa15db25"
   },
   {
     "id": "in3050-original-final-2025-1-c",
@@ -2078,7 +2139,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-427c9a338a1d0ea9"
   },
   {
     "id": "in3050-original-final-2025-1-d",
@@ -2115,7 +2178,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-c676745664ffc50f"
   },
   {
     "id": "in3050-original-final-2025-1-e",
@@ -2152,7 +2216,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-f3c1295d003e2ff1"
   },
   {
     "id": "in3050-original-final-2025-1-f",
@@ -2193,7 +2258,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-ee8f2997c7abf22f"
   },
   {
     "id": "in3050-original-final-2025-1-g",
@@ -2234,7 +2300,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-b4f812e9c1ba4f42"
   },
   {
     "id": "in3050-original-final-2025-1-h",
@@ -2271,7 +2338,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-f4ceafc519d4a860"
   },
   {
     "id": "in3050-original-final-2025-1-i",
@@ -2312,7 +2380,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-ed8d13b7fc5ab010"
   },
   {
     "id": "in3050-original-final-2025-1-j",
@@ -2349,7 +2418,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-884ed039a60db683"
   },
   {
     "id": "in3050-original-final-2025-1-k",
@@ -2394,7 +2464,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-19951bb99e7b0280"
   },
   {
     "id": "in3050-original-final-2025-1-l",
@@ -2431,7 +2502,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-13dc90a4f3cef288"
   },
   {
     "id": "in3050-original-final-2025-1-m",
@@ -2476,7 +2548,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-e1f73bce33e04419"
   },
   {
     "id": "in3050-original-final-2025-1-n",
@@ -2513,7 +2586,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-d374d337a40911b5"
   },
   {
     "id": "in3050-original-final-2025-1-o",
@@ -2558,7 +2632,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-dc0ecea49fd3c020"
   },
   {
     "id": "in3050-original-final-2025-1-p",
@@ -2595,7 +2670,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-80f0d7568648c6fd"
   },
   {
     "id": "in3050-original-final-2025-1-q",
@@ -2636,7 +2712,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-70abd76ccba0f649"
   },
   {
     "id": "in3050-original-final-2025-1-r",
@@ -2677,7 +2754,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-4fc135729ad11741"
   },
   {
     "id": "in3050-original-final-2025-1-s",
@@ -2718,7 +2796,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-db96ec1769a10b0f"
   },
   {
     "id": "in3050-original-final-2025-1-t",
@@ -2759,7 +2838,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-6e8e1cb8e0ba11d4"
   },
   {
     "id": "in3050-original-final-2025-1-u",
@@ -2800,7 +2880,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-7d7d8a541ce80ad9"
   },
   {
     "id": "in3050-original-final-2025-1-v",
@@ -2837,7 +2918,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-358a5700fca96f13"
   },
   {
     "id": "in3050-original-final-2025-1-w",
@@ -2878,7 +2960,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-15837bb6a4bc4c22"
   },
   {
     "id": "in3050-original-final-2025-1-x",
@@ -2915,7 +2998,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-94fc40e3c1a9ae2c"
   },
   {
     "id": "in3050-original-final-2025-1-y",
@@ -2952,7 +3036,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-01238f198c67efa5"
   },
   {
     "id": "in3050-original-final-2025-1-z",
@@ -2989,7 +3074,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-67a6381c6c7025dd"
   },
   {
     "id": "in3050-original-final-2025-1-aa",
@@ -3026,7 +3112,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-ad1b04f3d9574bf4"
   },
   {
     "id": "in3050-original-final-2025-1-ab",
@@ -3068,7 +3155,8 @@
     ],
     "examYear": 2025,
     "originalExam": "final-2025",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-79e27693179202ba"
   },
   {
     "id": "in3050-original-final-2025-1-ac",
@@ -3121,7 +3209,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-db86105632878873"
   },
   {
     "id": "in3050-original-final-2025-1-ad",
@@ -3158,7 +3247,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-663234e23c8c79a2"
   },
   {
     "id": "in3050-original-final-2025-1-ae",
@@ -3195,7 +3285,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-b8fdd0b7d1e39c46"
   },
   {
     "id": "in3050-original-final-2025-1-af",
@@ -3232,7 +3323,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-8ef04c4368b14252"
   },
   {
     "id": "in3050-original-final-2025-1-ag",
@@ -3269,7 +3361,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-585d1df71e3a5f72"
   },
   {
     "id": "in3050-original-final-2025-1-ah",
@@ -3306,7 +3399,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-81a80174b1bc44e8"
   },
   {
     "id": "in3050-original-final-2025-1-ai",
@@ -3347,7 +3441,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-5cca120d100b84d3"
   },
   {
     "id": "in3050-original-final-2025-1-aj",
@@ -3384,7 +3479,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-2af9730915ecf228"
   },
   {
     "id": "in3050-original-final-2025-1-ak",
@@ -3421,10 +3517,11 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-eacbd5e6b21682b3"
   },
   {
-    "id": "in3050-original-final-2025-1-al",
+    "id": "in3050-original-final-2025-1-al-reviewed-2026",
     "courseId": "IN3050",
     "topicId": "ai-regularization-ensembles",
     "type": "choice",
@@ -3448,7 +3545,7 @@
       }
     ],
     "correctOptionId": "c",
-    "explanation": "Exclude the intercept and multiply the squared coefficient sum by λ: \\(0.5(2^2+(-1)^2+3^2)=7\\) under the convention used here.",
+    "explanation": "The original says “2 times” the squared weights, but supplies λ=0.5 and no matching answer for 2×14=28. The options 7 and 3.5 correspond to λ and λ/2 conventions. The printed problem does not identify one consistently, so it is not scored.",
     "difficulty": "hard",
     "source": "Question 1(al) · page 21",
     "sourceRefs": [
@@ -3458,7 +3555,11 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "supersedes": "in3050-original-final-2025-1-al",
+    "unscored": true,
+    "sourceIssue": "The stated penalty factor is inconsistent with the supplied alternatives.",
+    "practiceKey": "in3050-exact-1d93fd3b6f41f7d0"
   },
   {
     "id": "in3050-original-final-2025-1-am",
@@ -3495,10 +3596,11 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-040f0ea17d036b7c"
   },
   {
-    "id": "in3050-original-final-2025-1-an",
+    "id": "in3050-original-final-2025-1-an-reviewed-2026",
     "courseId": "IN3050",
     "topicId": "ai-unsupervised-learning",
     "type": "choice",
@@ -3522,7 +3624,7 @@
       }
     ],
     "correctOptionId": "c",
-    "explanation": "As the cut rises across one or more merges, clusters combine into larger groups. With no merge between two cut heights the count stays unchanged.",
+    "explanation": "A higher cut can reduce the cluster count only if it crosses a merge height. It can leave the count unchanged within a gap. Because both are possible and the source requests a single answer, this original is not scored.",
     "difficulty": "medium",
     "source": "Question 1(an) · page 22",
     "sourceRefs": [
@@ -3532,7 +3634,11 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "supersedes": "in3050-original-final-2025-1-an",
+    "unscored": true,
+    "sourceIssue": "The cut is not specified to cross a merge height.",
+    "practiceKey": "in3050-exact-2bfdb8e93b199808"
   },
   {
     "id": "in3050-original-final-2025-1-ao",
@@ -3622,8 +3728,20 @@
         ]
       ]
     },
-    "figure": "exam-dendrogram",
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "illustrations": [
+      {
+        "src": "illustrations/in3050-fall-2025-linkage.webp",
+        "alt": "Original exam matrix and tree: merge {1,2}, merge {4,5}, join 3 with {4,5}, then merge all five items.",
+        "caption": "Fall 2025 · question 1(ao) · PDF page 22 · original figure",
+        "placement": "question",
+        "sourceRef": {
+          "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+          "location": "Question 1(ao) · page 22"
+        }
+      }
+    ],
+    "practiceKey": "in3050-exact-1da351625427f16d"
   },
   {
     "id": "in3050-original-final-2025-1-ap",
@@ -3661,11 +3779,15 @@
       {
         "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
         "location": "Question 1(ap) · page 23"
+      },
+      {
+        "path": "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+        "location": "PDF pages 50–52 · Moravec’s paradox"
       }
     ],
     "examYear": 2025,
-    "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-7b9c7426350334ae"
   },
   {
     "id": "in3050-original-final-2025-1-aq",
@@ -3702,7 +3824,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-c85107863cabb7c2"
   },
   {
     "id": "in3050-original-final-2025-1-ar",
@@ -3743,7 +3866,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-da4b467d09cd4dee"
   },
   {
     "id": "in3050-original-final-2025-1-as",
@@ -3780,7 +3904,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-bcbfbc835cde4910"
   },
   {
     "id": "in3050-original-final-2025-1-at",
@@ -3818,7 +3943,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-597871f0da3c604d"
   },
   {
     "id": "in3050-original-final-2025-1-au",
@@ -3856,7 +3983,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-c7164971dc4de181"
   },
   {
     "id": "in3050-original-final-2025-1-av",
@@ -3894,7 +4023,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-a899f48d8352a976"
   },
   {
     "id": "in3050-original-final-2025-1-aw",
@@ -3936,7 +4067,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-7dc1220cf85826c4"
   },
   {
     "id": "in3050-original-final-2025-1-ax",
@@ -3974,7 +4107,9 @@
     ],
     "examYear": 2025,
     "historicalOnly": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "scopeNote": "Historical paper item: detailed AI philosophy or Q-learning is outside the current preparation scope. Available in the complete paper.",
+    "practiceKey": "in3050-exact-67a277c903a80012"
   },
   {
     "id": "in3050-original-final-2025-1-ay",
@@ -4011,7 +4146,8 @@
       }
     ],
     "examYear": 2025,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-47b3dcc5aef13dd0"
   },
   {
     "id": "in3050-original-final-2025-2-a",
@@ -4050,7 +4186,8 @@
     "examYear": 2025,
     "codeOptions": true,
     "originalExam": "final-2025",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-031d679d93a36975"
   },
   {
     "id": "in3050-original-final-2025-2-b",
@@ -4089,7 +4226,8 @@
     "examYear": 2025,
     "code": "X_train_bias = add_bias(X_train, self.bias)\nfor e in range(epochs):\n    # One epoch\n    # The forward step:\n    hidden_outs, outputs = self.forward(X_train_bias)\n    # The delta term on the output node:\n    out_deltas = (outputs - T_train)\n    # The delta terms at the output of the hidden layer:\n    hiddenout_diffs = out_deltas @ self.weights2.T\n    # The deltas at the input to the hidden layer:\n    hiddenact_deltas = (hiddenout_diffs[:, 1:] *\n                       self.activ_diff(hidden_outs[:, 1:]))",
     "codeOptions": true,
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-6e6f06fc8c60cd9f"
   },
   {
     "id": "in3050-original-final-2025-2-c",
@@ -4129,7 +4267,8 @@
     "code": "import numpy as np\n\n# Create a small toy data set with 100 samples and 2 features\nfrom random import normalvariate as rnorm\nx = [rnorm(2,0.8) for e in range(100)]\ny = [x[e] + rnorm(0,0.8) for e in range(100)]\nX = np.transpose(np.array([x,y]))\n\n# TODO: missing step here\n\n# Calculate weight vector w\nZ = np.transpose(Y) @ Y\neigenvalues, eigenvectors = np.linalg.eig(Z)\nw = eigenvectors[:, np.argmax(eigenvalues)]",
     "codeOptions": false,
     "originalExam": "final-2025",
-    "unscored": true
+    "unscored": true,
+    "practiceKey": "in3050-exact-04636c8159acc128"
   },
   {
     "id": "in3050-original-final-2025-2-d",
@@ -4167,7 +4306,8 @@
     ],
     "examYear": 2025,
     "code": "num_iterations = 1000\nlearning_rate = 0.1\nweight=1 #initial weight\nfor i in range(num_iterations):\n    weight = weight + learning_rate * loss_gradient(weight)",
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-7072046f9ddc9af4"
   },
   {
     "id": "in3050-original-final-2025-2-e",
@@ -4205,6 +4345,7 @@
     ],
     "examYear": 2025,
     "code": "def crossover(p1, p2, a, b):\n    child = np.zeros_like(p1)\n    child[a:b] = p1[a:b]\n    from_p1 = p1[a:b][~np.isin(p1[a:b], p2[a:b])]\n    from_p2 = p2[a:b][~np.isin(p2[a:b], p1[a:b])]\n    positions = np.isin(p2, from_p1)\n    child[positions] = from_p2\n    remaining = ~positions\n    remaining[a:b] = False\n    child[remaining] = p2[remaining]\n    return child\n\n# Example pair of outputs:\n# [5, 4, 1, 3, 2, 6, 8, 9, 7]\n# [2, 6, 7, 8, 9, 4, 1, 3, 5]",
-    "originalExam": "final-2025"
+    "originalExam": "final-2025",
+    "practiceKey": "in3050-exact-ed346c67fc74afcc"
   }
 ]

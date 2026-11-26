@@ -5,6 +5,8 @@ import QuestionIllustrations from './QuestionIllustrations'
 export default function QuestionExplanation({ question }: { question: Question }) {
   const review = question.guidedReview
   return <>
+    {question.adaptationNote && <p className="small-copy">{question.adaptationNote}</p>}
+    {question.sourceIssue && <p><strong>Source issue:</strong> {question.sourceIssue}</p>}
     {question.scopeNote && <p className="small-copy">{question.scopeNote}</p>}
     {question.explanation && <p><MathText>{question.explanation}</MathText></p>}
     <QuestionIllustrations images={question.illustrations?.filter(image => image.placement === 'explanation') ?? []} />

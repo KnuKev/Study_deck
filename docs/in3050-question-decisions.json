@@ -1,0 +1,2356 @@
+[
+  {
+    "id": "in3050-extra-found-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-003",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-003-slides-2026",
+    "successor": "in3050-extra-found-003-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/linear_algebra.pdf",
+        "location": "PDF page 12 · linear score sign and equivalent boundaries"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-005",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-005-slides-2026",
+    "successor": "in3050-extra-found-005-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/linear_algebra.pdf",
+        "location": "PDF pages 10–12 · dot product and orthogonal component"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-006-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-006-v2-slides-2026",
+    "successor": "in3050-extra-found-006-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 28 · matrix multiplication dimensions"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-007",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-007-slides-2026",
+    "successor": "in3050-extra-found-007-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 7 · norm"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-009",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-010",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-011-slides-2026",
+    "successor": "in3050-extra-found-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 13, 15 · local-optimum stopping criterion"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-012-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-012-v2-slides-2026",
+    "successor": "in3050-extra-found-012-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 13, 21–24 · neighborhood and local optima"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-013-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-014",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-015",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-016",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-017",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-018",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-018-slides-2026",
+    "successor": "in3050-extra-found-018-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 25–29 · accepting worse states"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-019-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-020",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-021",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-021-slides-2026",
+    "successor": "in3050-extra-found-021-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 33–37 · learning rate and gradient step"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-022",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-023",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-024",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-025",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-026",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-027",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-027-slides-2026",
+    "successor": "in3050-extra-found-027-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 48 · categorical or integer random-reset mutation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-028",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-029",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-030",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-031",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-032",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-033",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-034",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-035",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-036",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-037",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-038-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-038-v2-slides-2026",
+    "successor": "in3050-extra-found-038-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 10–14 · fitness-proportionate versus rank selection"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-039",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-040",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-041",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-042-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-043-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-044",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-045",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-046",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-047",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-048",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-048-slides-2026",
+    "successor": "in3050-extra-found-048-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 24–25 · sharing denominator"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-049",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-050",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-051",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-051-slides-2026",
+    "successor": "in3050-extra-found-051-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 26 · crowding"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-052-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-052-v2-slides-2026",
+    "successor": "in3050-extra-found-052-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 30–31 · island migration"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-053-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-found-053-v2-slides-2026",
+    "successor": "in3050-extra-found-053-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 28 · speciation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-found-054",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-055",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-056",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-057",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-058",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-059",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-found-060",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-scaling-visual",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-scaling-visual-slides-2026",
+    "successor": "in3050-scaling-visual-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 65–76 · scaling and neighbor distances"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/week3.pdf",
+        "location": "PDF page 18"
+      }
+    ]
+  },
+  {
+    "id": "in3050-models-visual",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-models-visual-slides-2026",
+    "successor": "in3050-models-visual-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 5–9 · training fits versus generalization"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/week10.pdf",
+        "location": "PDF page 16"
+      }
+    ]
+  },
+  {
+    "id": "in3050-trial-2025-36",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-37-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-38-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-39-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-40-v2",
+    "decision": "archived",
+    "reason": "Archived authored reinforcement-learning exercise outside current lecture depth; full historical paper originals remain available."
+  },
+  {
+    "id": "in3050-trial-2025-06-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-14-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-17-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-23-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-24-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-25-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-36-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-37-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-trial-2025-38-variant-1",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-01",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-02",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-03",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-04",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-05",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-06",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-06-slides-2026",
+    "successor": "in3050-unsupervised-06-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 14, 28, 45 · dendrogram cuts"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-07",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-07-slides-2026",
+    "successor": "in3050-unsupervised-07-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 38 · group-average linkage"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-08",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-09",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-09-slides-2026",
+    "successor": "in3050-unsupervised-09-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 68–69 · denoising target"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-10",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-11",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-11-slides-2026",
+    "successor": "in3050-unsupervised-11-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 47, 58–59 · k-means updates"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-12",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-12-slides-2026",
+    "successor": "in3050-unsupervised-12-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 39 · Ward WCSS criterion"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-13",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-unsupervised-14",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-14-slides-2026",
+    "successor": "in3050-unsupervised-14-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 74–77, 82–83 · explained variance"
+      }
+    ]
+  },
+  {
+    "id": "in3050-unsupervised-15",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-unsupervised-15-slides-2026",
+    "successor": "in3050-unsupervised-15-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF pages 74, 85, 87 · local-neighborhood visualization"
+      }
+    ]
+  },
+  {
+    "id": "in3050-prep-01",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-prep-01-slides-2026",
+    "successor": "in3050-prep-01-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 16–24 · exploration and exploitation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-prep-02",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-03",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-04",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-05-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-prep-05-v2-slides-2026",
+    "successor": "in3050-prep-05-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 24, 40–42 · binary, multiclass and multilabel targets"
+      }
+    ]
+  },
+  {
+    "id": "in3050-prep-06-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-07",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-08",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-09",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-10",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-11",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-12",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-13",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-14",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-15",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-16",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-17-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-18",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-19",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-20",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-21",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-22",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-23",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-24",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-prep-25",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-005",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-la-005-slides-2026",
+    "successor": "in3050-la-005-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF page 11 · dot product"
+      }
+    ]
+  },
+  {
+    "id": "in3050-la-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-la-006-slides-2026",
+    "successor": "in3050-la-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 12–13 · normal vector and decision boundary"
+      }
+    ]
+  },
+  {
+    "id": "in3050-la-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-009",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-010",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-la-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-la-011-slides-2026",
+    "successor": "in3050-la-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 13–15 · negative bias feature"
+      }
+    ]
+  },
+  {
+    "id": "in3050-la-012",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-la-012-slides-2026",
+    "successor": "in3050-la-012-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/vectors_matrices.pdf",
+        "location": "PDF pages 28, 34 · row–column matrix product"
+      }
+    ]
+  },
+  {
+    "id": "in3050-opt-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-002-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-005-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-opt-005-v2-slides-2026",
+    "successor": "in3050-opt-005-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 12–13 · greedy construction and hill climbing"
+      }
+    ]
+  },
+  {
+    "id": "in3050-opt-006",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-008",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-opt-008-slides-2026",
+    "successor": "in3050-opt-008-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF page 39 · No Free Lunch"
+      }
+    ]
+  },
+  {
+    "id": "in3050-opt-009-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-opt-010-slides-2026",
+    "successor": "in3050-opt-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+        "location": "PDF pages 31–34 · gradient descent"
+      }
+    ]
+  },
+  {
+    "id": "in3050-opt-011",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-opt-012",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-001-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-005",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-006-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-009-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-knn-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-knn-010-slides-2026",
+    "successor": "in3050-knn-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 63 · inverse-distance voting"
+      }
+    ]
+  },
+  {
+    "id": "in3050-knn-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-knn-011-slides-2026",
+    "successor": "in3050-knn-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 41 · Manhattan and Euclidean distances"
+      }
+    ]
+  },
+  {
+    "id": "in3050-knn-012-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-001-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-002-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-005",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-006",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-007",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-per-007-slides-2026",
+    "successor": "in3050-per-007-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 49–50 · linear least-squares minimum"
+      }
+    ]
+  },
+  {
+    "id": "in3050-per-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-009",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-per-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-per-010-slides-2026",
+    "successor": "in3050-per-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 21–24 · perceptron update"
+      }
+    ]
+  },
+  {
+    "id": "in3050-per-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-per-011-slides-2026",
+    "successor": "in3050-per-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 54–57 · mean-squared-error gradient"
+      }
+    ]
+  },
+  {
+    "id": "in3050-per-012-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-005-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-ea-005-v2-slides-2026",
+    "successor": "in3050-ea-005-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 14 · genotype and phenotype"
+      }
+    ]
+  },
+  {
+    "id": "in3050-ea-006-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-ea-006-v2-slides-2026",
+    "successor": "in3050-ea-006-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 34, 55–62 · representation-compatible operators"
+      }
+    ]
+  },
+  {
+    "id": "in3050-ea-007",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-ea-007-slides-2026",
+    "successor": "in3050-ea-007-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF pages 30–33 · stochastic search evidence"
+      }
+    ]
+  },
+  {
+    "id": "in3050-ea-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-009",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-ea-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-ea-010-slides-2026",
+    "successor": "in3050-ea-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 37 · independent bit-flip mutation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-ea-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-ea-011-slides-2026",
+    "successor": "in3050-ea-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+        "location": "PDF page 38 · one-point crossover"
+      }
+    ]
+  },
+  {
+    "id": "in3050-ea-012",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-001-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-001-v2-slides-2026",
+    "successor": "in3050-app-001-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 6 · parent and survivor selection"
+      }
+    ]
+  },
+  {
+    "id": "in3050-app-002-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-004-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-004-v2-slides-2026",
+    "successor": "in3050-app-004-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF page 32 · EA, GA, DE and neuroevolution"
+      }
+    ]
+  },
+  {
+    "id": "in3050-app-005-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-005-v2-slides-2026",
+    "successor": "in3050-app-005-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 20–21 · comma versus plus replacement"
+      }
+    ]
+  },
+  {
+    "id": "in3050-app-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-006-slides-2026",
+    "successor": "in3050-app-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 15–17 · tournament pressure"
+      }
+    ]
+  },
+  {
+    "id": "in3050-app-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-009-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-010-slides-2026",
+    "successor": "in3050-app-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 38–40 · differential evolution vector construction"
+      }
+    ]
+  },
+  {
+    "id": "in3050-app-011",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-app-012",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-app-012-slides-2026",
+    "successor": "in3050-app-012-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+        "location": "PDF pages 41–46 · feature-subset wrapper fitness with CV and a size penalty"
+      }
+    ]
+  },
+  {
+    "id": "in3050-log-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-005",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-log-006-slides-2026",
+    "successor": "in3050-log-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cell 29 (1-based) · One-vs-Rest"
+      }
+    ]
+  },
+  {
+    "id": "in3050-log-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-009-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-010",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-log-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-log-011-slides-2026",
+    "successor": "in3050-log-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 17–20 (1-based) · logistic gradient and manual update"
+      }
+    ]
+  },
+  {
+    "id": "in3050-log-012",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-log-012-slides-2026",
+    "successor": "in3050-log-012-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 31–33 (1-based) · softmax and cross-entropy"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-001-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-002-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-003-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-005",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-bp-005-slides-2026",
+    "successor": "in3050-bp-005-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 12–21 · full connectivity and bias"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-bp-006-slides-2026",
+    "successor": "in3050-bp-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 45–55 · sum over downstream paths"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-007",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-bp-007-slides-2026",
+    "successor": "in3050-bp-007-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 28–30 · approximation capacity does not guarantee training success"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-009-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-bp-009-v2-slides-2026",
+    "successor": "in3050-bp-009-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
+        "location": "Notebook cells 23–24 (1-based) · Numerical Gradient Check"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-010",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-bp-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-bp-011-slides-2026",
+    "successor": "in3050-bp-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF page 47 · chain rule"
+      }
+    ]
+  },
+  {
+    "id": "in3050-bp-012",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-001-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-005",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-006-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-eval-006-v2-slides-2026",
+    "successor": "in3050-eval-006-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 27–30 · preprocessing leakage and nested cross-validation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-eval-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-009",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-eval-009-slides-2026",
+    "successor": "in3050-eval-009-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 41–46 · threshold, TPR, FPR and ROC"
+      }
+    ]
+  },
+  {
+    "id": "in3050-eval-010",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-eval-010-slides-2026",
+    "successor": "in3050-eval-010-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 43 · high training and validation error"
+      }
+    ]
+  },
+  {
+    "id": "in3050-eval-011",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-012",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-013",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-eval-013-slides-2026",
+    "successor": "in3050-eval-013-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 39–44, 56 · rates under class imbalance"
+      }
+    ]
+  },
+  {
+    "id": "in3050-eval-014",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-015",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-eval-016",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-003",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-005",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-reg-006-slides-2026",
+    "successor": "in3050-reg-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF page 35 · elastic net"
+      }
+    ]
+  },
+  {
+    "id": "in3050-reg-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-009-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-010",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-reg-011",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-reg-011-slides-2026",
+    "successor": "in3050-reg-011-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 28–29 · differentiating a squared-weight penalty"
+      }
+    ]
+  },
+  {
+    "id": "in3050-reg-012",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-reg-012-slides-2026",
+    "successor": "in3050-reg-012-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 31–32 · L1 ties and L2 preference"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-003",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-003-slides-2026",
+    "successor": "in3050-deep-003-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 72–75 · recurrent state"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-004",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-004-slides-2026",
+    "successor": "in3050-deep-004-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 79–82 · embeddings"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-005",
+    "decision": "archived",
+    "reason": "Archived incorrect statement that a feed-forward computation goes backward in time with a True key."
+  },
+  {
+    "id": "in3050-deep-006",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-006-slides-2026",
+    "successor": "in3050-deep-006-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 31 · vanishing sigmoid derivatives"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-007",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-007-slides-2026",
+    "successor": "in3050-deep-007-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 61–63 · pooling"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-008",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-009",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-009-slides-2026",
+    "successor": "in3050-deep-009-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 75 · shared matrices across time"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-010-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-011-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-012",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-012-slides-2026",
+    "successor": "in3050-deep-012-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 37–39, 52–53 · channels and shared filters"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-013",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-deep-013-slides-2026",
+    "successor": "in3050-deep-013-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 73–75 · recurrent computation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-deep-014",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-015",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-deep-016",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-001",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-002",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-003",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-003-slides-2026",
+    "successor": "in3050-extra-ml-003-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 33–35 · categorical-to-numerical features"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-004",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-005",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-005-slides-2026",
+    "successor": "in3050-extra-ml-005-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 71–72 · min–max formula and new observations"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-006-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-006-v2-slides-2026",
+    "successor": "in3050-extra-ml-006-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 73 · standard scaling"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-007",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-008-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-008-v2-slides-2026",
+    "successor": "in3050-extra-ml-008-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF page 63 · multiclass voting ties"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-009",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-010-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-010-v2-slides-2026",
+    "successor": "in3050-extra-ml-010-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 55, 60, 62 · 1-NN and instance-based prediction"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-011",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-012",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-013",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-014",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-015",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-016",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-017",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-018",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-019",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-020-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-020-v2-slides-2026",
+    "successor": "in3050-extra-ml-020-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 57 · fitted weights versus learning rate"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-021",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-021-slides-2026",
+    "successor": "in3050-extra-ml-021-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 16–18 · polynomial features and parameter-linear regression"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-022-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-022-v2-slides-2026",
+    "successor": "in3050-extra-ml-022-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF pages 25, 29 · nonunique separators and convergence"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-023",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-024",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-025",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-026-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-027-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-027-v2-slides-2026",
+    "successor": "in3050-extra-ml-027-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+        "location": "PDF pages 24, 33–40 · unordered class labels and feature types"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-028",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-029",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-030",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-031",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-032-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-032-v2-slides-2026",
+    "successor": "in3050-extra-ml-032-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
+        "location": "Notebook cells 6–9 (1-based) · sigmoid score and threshold geometry"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-033-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-034",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-035",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-036",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-036-slides-2026",
+    "successor": "in3050-extra-ml-036-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 45–55 · hidden-layer chain rule"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-037",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-038",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-039",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-039-slides-2026",
+    "successor": "in3050-extra-ml-039-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 57 · epoch loop in full-batch gradient descent"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-040",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-041",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-042-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-042-v2-slides-2026",
+    "successor": "in3050-extra-ml-042-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF page 39 · initialization; chain-rule symmetry through identical units"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-043",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-044",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-045",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-045-slides-2026",
+    "successor": "in3050-extra-ml-045-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/back_propagation.pdf",
+        "location": "PDF pages 31–33 · regression output and task-appropriate loss"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-046",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-047",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-047-slides-2026",
+    "successor": "in3050-extra-ml-047-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 40 · majority-class baseline and misleading accuracy"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-048",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-049",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-050",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-051",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-052",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-053",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-054-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-054-v2-slides-2026",
+    "successor": "in3050-extra-ml-054-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 31–32 · variability between partitions and repeated validation"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-055",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-056",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-057",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-058",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-058-slides-2026",
+    "successor": "in3050-extra-ml-058-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 41, 43, 46 · FPR and TPR"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-059-v2",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-059-v2-slides-2026",
+    "successor": "in3050-extra-ml-059-v2-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+        "location": "PDF page 37 · inductive bias"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-060",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-060-slides-2026",
+    "successor": "in3050-extra-ml-060-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF pages 10–14, 35 · external validity and distribution shift"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-061-v2",
+    "decision": "archived",
+    "reason": "Random-feature split selection in random forests is not developed in the available primary slides; general bagging is fully covered."
+  },
+  {
+    "id": "in3050-extra-ml-062-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-063",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-064",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-065",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-066",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-067",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-067-slides-2026",
+    "successor": "in3050-extra-ml-067-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+        "location": "PDF pages 28–33 · squared coefficient penalty"
+      },
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
+        "location": "Notebook cell 26 (1-based) · L1, Feature Scaling, and Leakage"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-068",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-069",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-070-v2",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-071",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-072",
+    "decision": "archived",
+    "reason": "Archived misleading CNN/RNN terminology; recurrent state is covered by the RNN questions."
+  },
+  {
+    "id": "in3050-extra-ml-073",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-074",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-075",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-075-slides-2026",
+    "successor": "in3050-extra-ml-075-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF pages 38–50 · local inner product"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-076",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-077",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-078",
+    "decision": "revised",
+    "reason": "Revised against the current slides; successor in3050-extra-ml-078-slides-2026",
+    "successor": "in3050-extra-ml-078-slides-2026",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+        "location": "PDF page 65 · identity residual path"
+      }
+    ]
+  },
+  {
+    "id": "in3050-extra-ml-079",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-extra-ml-080",
+    "decision": "archived",
+    "reason": "Archived redundant variant, isolated arithmetic/detail, weak wording, or material without a clear current slide learning objective."
+  },
+  {
+    "id": "in3050-original-final-2024-46",
+    "decision": "corrected scoring",
+    "successor": "in3050-original-final-2024-46-reviewed-2026",
+    "reason": "The intended option describes the margin imprecisely. Old record preserved for saved sessions."
+  },
+  {
+    "id": "in3050-original-final-2025-1-al",
+    "decision": "corrected scoring",
+    "successor": "in3050-original-final-2025-1-al-reviewed-2026",
+    "reason": "The stated penalty factor is inconsistent with the supplied alternatives. Old record preserved for saved sessions."
+  },
+  {
+    "id": "in3050-original-final-2025-1-an",
+    "decision": "corrected scoring",
+    "successor": "in3050-original-final-2025-1-an-reviewed-2026",
+    "reason": "The cut is not specified to cross a merge height. Old record preserved for saved sessions."
+  }
+]

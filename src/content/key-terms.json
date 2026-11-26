@@ -1,5 +1,72 @@
 [
   {
+    "topicId": "ai-context-history",
+    "terms": [
+      {
+        "term": "Rule-based AI",
+        "aliases": [
+          "symbolic AI"
+        ],
+        "definition": "An approach that represents knowledge as explicit formulas or rules and applies logical deduction. Learned systems instead fit relationships from examples."
+      },
+      {
+        "term": "Connectionism",
+        "aliases": [],
+        "definition": "An approach based on networks of interconnected units that learn distributed representations; neural networks are its central example."
+      },
+      {
+        "term": "Moravec’s paradox",
+        "aliases": [],
+        "definition": "The contrast between machines’ strength on formal reasoning tasks and their difficulty with everyday perception and movement that humans perform easily."
+      },
+      {
+        "term": "Support vector machine",
+        "aliases": [
+          "SVM"
+        ],
+        "definition": "A supervised method that chooses a separating hyperplane using a margin criterion. Kernel methods allow nonlinear boundaries in the original input space."
+      },
+      {
+        "term": "Margin",
+        "aliases": [],
+        "definition": "The perpendicular distance from a separating hyperplane to the nearest relevant training points. Maximizing it changes the boundary, not the observations."
+      },
+      {
+        "term": "Attention",
+        "aliases": [],
+        "definition": "A mechanism that combines information from relevant contextual elements. It can relate words across a sequence without proving human-like understanding."
+      },
+      {
+        "term": "Foundation model",
+        "aliases": [],
+        "definition": "A broadly pretrained model that can be reused for multiple downstream tasks through prompting or further training."
+      },
+      {
+        "term": "Fine-tuning",
+        "aliases": [],
+        "definition": "Additional training that updates some or all pretrained parameters for a task or domain. Ordinary prompting supplies context without updating those parameters."
+      },
+      {
+        "term": "Generative AI",
+        "aliases": [],
+        "definition": "Models that produce content such as text or images using learned patterns. Producing an output alone does not imply multi-step goal-directed action."
+      },
+      {
+        "term": "Agentic AI",
+        "aliases": [],
+        "definition": "A system that pursues a goal through several steps, often selecting tools and using action results to choose subsequent steps."
+      },
+      {
+        "term": "Model opacity",
+        "aliases": [
+          "black box",
+          "explainability"
+        ],
+        "definition": "Difficulty explaining how a model reaches its outputs. A plausible post-hoc explanation does not by itself establish that the model uses the intended evidence."
+      }
+    ]
+  },
+  {
     "topicId": "ai-linear-algebra",
     "terms": [
       {
@@ -743,6 +810,16 @@
           "Language model"
         ],
         "definition": "Generating a sequence one item at a time by feeding chosen outputs into later predictions."
+      },
+      {
+        "term": "Transfer learning",
+        "aliases": [],
+        "definition": "Reusing knowledge learned on one task for a related task. The reused layers can be frozen or updated through fine-tuning."
+      },
+      {
+        "term": "Fixed feature extractor",
+        "aliases": [],
+        "definition": "Pretrained layers kept unchanged while a new task-specific output head is trained on their representations."
       }
     ]
   },

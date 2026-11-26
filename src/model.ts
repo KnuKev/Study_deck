@@ -21,6 +21,7 @@ export type SessionMode = 'practice' | 'exam'
 export type EndReason = 'completed' | 'manual' | 'timeout'
 
 export type Difficulty = 'easy' | 'medium' | 'hard'
+export type HandoutSet = 'sample-2026' | 'evaluation-slides' | 'regularization-slides' | 'unsupervised-slides' | 'unsupervised-checks' | 'regularization-checks'
 export interface TopicSummary {
   topicId: string
   overview: string
@@ -67,6 +68,13 @@ export interface Question {
   examPrep?: boolean
   practiceSet?: 'quiz' | 'walkthrough'
   instructorOriginal?: boolean
+  handoutSet?: HandoutSet
+  // Revised items get a new ID; the old record remains available to saved sessions.
+  supersedes?: string
+  practiceKey?: string
+  adaptationNote?: string
+  sourceIssue?: string
+  reviewedForExam?: boolean
   scopeNote?: string
   promptAfterCode?: string
   illustrations?: QuestionIllustration[]

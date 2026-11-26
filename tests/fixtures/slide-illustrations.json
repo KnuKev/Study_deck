@@ -178,5 +178,29 @@
       0.84
     ],
     "sha256": "4b7c6688153ca167c464884451d54b28e336b6bd7aff5ff278955f5468d3ab53"
+  },
+  {
+    "src": "illustrations/in3050-lecture-linkage.webp",
+    "sourcePath": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+    "page": 46,
+    "crop": [
+      0.455,
+      0.445,
+      0.95,
+      0.753
+    ],
+    "sha256": "e6bb3c8196425bd09569f31c99b9dfe2502a6070504db5881f9ded9b8759337d"
+  },
+  {
+    "src": "illustrations/in3050-fall-2025-linkage.webp",
+    "sourcePath": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+    "page": 22,
+    "crop": [
+      0.17,
+      0.44,
+      0.53,
+      0.56
+    ],
+    "sha256": "dfd4238b12a54bbd6a2bc16b1cc438224ebec4421e274f226555ae44a588d424"
   }
 ]

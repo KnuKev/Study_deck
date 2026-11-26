@@ -3,210 +3,210 @@
     "path": "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/01_theory_linear_algebra.ipynb",
     "title": "theory linear algebra",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "410fa12ce0e5e8de9c3e131c5967e8468e806afc49403880043e87043270e301"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_01_Linear_Algebra/02_practice_linear_algebra.ipynb",
     "title": "practice linear algebra",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "6fa042b7b54b559063d97915b7a266279c5c8e568331e6ac90a9be35ed9d55b5"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/01_theory_optimization_search.ipynb",
     "title": "theory optimization search",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "107b56cefdbb111a163d34eda575281004dccc2af8b9728a3b5ba97a1a21343a"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_02_Optimization_Search/02_practice_optimization_search.ipynb",
     "title": "practice optimization search",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "681885bf2e9d97679d45805cca048b70c6918e4ba3c04384fa9ea9cb383e8291"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/01_theory_supervised_learning_knn.ipynb",
     "title": "theory supervised learning knn",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "accbd8d621c51fb8bae4ad9a08c335f31919fd0185458ffe9a5f0a6b58fb39c9"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/02_practice_build_knn_classifier.ipynb",
     "title": "practice build knn classifier",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "8c6f41f7f57d8379188e6d1025a5142d866fe3cebd9f10658ab4afe03fe816a1"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_03_Supervised_Learning_KNN/week3.pdf",
     "title": "Supervised Learning and kNN – week 3",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "fb59e07b9ef6809335be6e4811a8fe2aa57b7d211eb3a9b9b51266a26bb5d4fe"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/01_theory_perceptron_linear_regression.ipynb",
     "title": "theory perceptron linear regression",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "1ac116c77c289ea5f41884f68a68dcd9630fc6672b5f4cbb81ea460fdb3ba008"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/02_practice_perceptron_linear_regression.ipynb",
     "title": "practice perceptron linear regression",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "50fbf9f740278c9d129a85dbc2d532db02aab1a1471729031e613686d1c90b5b"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_04_Perceptron_Linear_Regression/week4.pdf",
     "title": "Perceptron and Linear Regression – week 4",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "b6130c35ed0ed208be91eba32656372f21ddef7d71a214a5e9c4af893467edee"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/01_theory_evolutionary_algorithms.ipynb",
     "title": "theory evolutionary algorithms",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "903707ef79ea6184bb5a28f332b955d09fc08e9e3f20cf1770970e5803db8fdc"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/02_practice_binary_evolutionary_algorithm.ipynb",
     "title": "practice binary evolutionary algorithm",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "7427d497923fc8c338470e8ddb356ecbd94b0024e85c313774ff2fc0b157d303"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/03_survivor_selection_example.ipynb",
     "title": "survivor selection example",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "84fbf3cd0723a36eddc530b27a47eddeae25f6d9ae3ac82e7283c5eb3a0d2a18"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_05_Evolutionary_Algorithms/week5.pdf",
     "title": "Evolutionary Algorithms – week 5",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "3d7fadacdae169131be850164a49f285891c781851b6962e633718d8d473cb4e"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/01_evolutionary_applications_flight_lab.ipynb",
     "title": "evolutionary applications flight lab",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "f400ac16a552cc83db424b4fd6ff69370bf1a03ffe90cfb82ea60e2503a2ad03"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_06_Evolutionary_Applications/week6.pdf",
     "title": "Evolutionary Applications – week 6",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "6f68c3589cf031a5a7e5994f7c1681a53c483ba22a6697542da2072ff105c4af"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/01_theory_logistic_regression.ipynb",
     "title": "theory logistic regression",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "8c33eecf3c4b9c76bdd87e4b4b59aa9c0994ec43b97af103f241f16dfe7d9582"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/02_practice_logistic_regression.ipynb",
     "title": "practice logistic regression",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "322502462e79d7d657e4fbcaedd9f1aac6052a0923f0ad853f616a1316001b35"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_07_Logistic_Regression/03_solutions_logistic_regression.ipynb",
     "title": "solutions logistic regression",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "42b877fbf23645eb285bb17a4bf812854bc89dcbdc0d7567400fa8d1a25ec44b"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/01_theory_backpropagation.ipynb",
     "title": "theory backpropagation",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "2edd5b4cc7d5aac03f75bec3b714eded5949bac3203a5c0ae5ddbb4845953bcd"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/02_practice_backpropagation.ipynb",
     "title": "practice backpropagation",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "aaa1fd56f40866133e60bd17e58bcc8785482dd3efcb10abe14b77680b3d176f"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/03_solutions_backpropagation.ipynb",
     "title": "solutions backpropagation",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "457ec2f448c2b7c049187713e5e67a19acf0c56916a90c66bb6c06c347c3a4e7"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_08_Backpropagation/week8.pdf",
     "title": "Backpropagation – week 8",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "898c24eb77755dd437192cd657273498c18bc5fb227012123497109a42515a08"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/01_theory_evaluation_and_generalization.ipynb",
     "title": "theory evaluation and generalization",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "57830e34594392be97ccf9a69c8bf6d6a1c9b2bf0a4f11aa34cb9ec0c880dc44"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/02_practice_generalization_and_regularization.ipynb",
     "title": "practice generalization and regularization",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "0b72d373ab34e269a5efdf5f460c4fa01b665930cbe4753d1b4df9c8ec2cdb73"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_09_Evaluation_and_Generalization/03_solutions_generalization_and_regularization.ipynb",
     "title": "solutions generalization and regularization",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "7b22ae9b21e07ae82cd0f929038401ece7102b5a1178ea93a2c9d0d16916b140"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/01_theory_regularization_and_ensembles.ipynb",
     "title": "theory regularization and ensembles",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "2b96c2621d5d5188812db2ccd974fbfd7892d4e71aa28140cad9d8f2d65f54e7"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/02_practice_regularization_and_ensembles.ipynb",
     "title": "practice regularization and ensembles",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "1a39e8e404fac029bf3191118058031ed4b80ab4378852dbfa5bb7f083cd3ecd"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/03_solutions_regularization_and_ensembles.ipynb",
     "title": "solutions regularization and ensembles",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "9ab3809b5b26127de7ffd2c1ced403134c15d3a9b588f1bc2a89d70d45fc5121"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_10_Regularization_and_Ensembles/week10.pdf",
     "title": "Regularization and Ensembles – week 10",
     "courseId": "IN3050",
-    "kind": "Lecture slides",
+    "kind": "Course exercises",
     "sha256": "21057d2b3ca5bc9f9a54fd73c34ce2e95f89a8f4c67625a4a93cc5c03362cf3a"
   },
   {
@@ -570,56 +570,56 @@
     "path": "IN3050/old_exams/in3050_4050_trial_exam_2020_solutions.pdf",
     "title": "2020 Mock Exam with Suggested Solutions",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "678ee31bba67b6f038c7f7d62ac43333c2721f5c0dd185cb637b23205bc72567"
   },
   {
     "path": "IN3050/old_exams/in3050_4050_exam_2020_solutions.pdf",
     "title": "2020 Exam with Suggested Solutions",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "802e95bd0550ade28fbaa1a199831fd3cf4bfa854797d989da2529107fe6e25d"
   },
   {
     "path": "IN3050/old_exams/in3050_2021_exam_with_solutions.pdf",
     "title": "2021 Exam with Suggested Solutions",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "218bab3494deb8eb3caae3cb390d2cd9d9a3985cb975f173730039d5bb370118"
   },
   {
     "path": "IN3050/old_exams/trial-exam-2021-combined-without-solutions.pdf",
     "title": "2021 Mock Exam",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "69d06fdd55958b64bb569469b712ed4cbec2015a76f36e649205b8bffa85aea3"
   },
   {
     "path": "IN3050/old_exams/in3050_2022_exam.pdf",
     "title": "2022 Exam",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "1636f5ee995ff53c1acb07b35272820a594312d0f11c78c01ff59b83e3046d6f"
   },
   {
     "path": "IN3050/old_exams/in3050-2022-solutions_take2.pdf",
     "title": "Suggested Solutions for the 2022 Exam",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "dac4c23999c7300d4b3e6d56e048d147211a9f7d493a4c504afe6d33831296fd"
   },
   {
     "path": "IN3050/old_exams/in3050_in4050_exam_2023_solutions_guide.pdf",
     "title": "2023 Exam Solutions Guide",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "b077feb2ffe824d35c449ac6d75cdb9ba3c904cc6e5eb9d165323734baa952d9"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_theory_unsupervised_learning.ipynb",
     "title": "Lecture 12 – Unsupervised Learning",
     "courseId": "IN3050",
-    "kind": "Notebook",
+    "kind": "Course notebook",
     "sha256": "e78ff07cbe991a3b7cb444b9bdc8ac0991e3d9f64f774cb7463ee34b1cc7493f"
   },
   {
@@ -633,21 +633,21 @@
     "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
     "title": "Mentimeter – Hierarchical Clustering and k-Means",
     "courseId": "IN3050",
-    "kind": "Group exercise",
+    "kind": "Course exercises",
     "sha256": "9c04bb39a60871ff84fc3fb73fb04db79a59f6fa670735e0facc1034a4023855"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/02_mentimeter_autoencoders.pdf",
     "title": "Mentimeter – Autoencoders",
     "courseId": "IN3050",
-    "kind": "Group exercise",
+    "kind": "Course exercises",
     "sha256": "97524c22fc261fb1e99ef4a8c48be1858dd4b910722fe528874c535e0d46d570"
   },
   {
     "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/03_mentimeter_pca_and_tsne.pdf",
     "title": "Mentimeter – PCA and t-SNE",
     "courseId": "IN3050",
-    "kind": "Group exercise",
+    "kind": "Course exercises",
     "sha256": "7ff71b0bf5123e6b0dab96db251fc95f6668b2a048c3398ee7394bfd738727a1"
   },
   {
@@ -661,14 +661,14 @@
     "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
     "title": "IN3050/IN4050 final exam, 2024",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "e9ec165cbf02b91641cb592df7ab1561c8124645297bef56c6f51d0f75990f7e"
   },
   {
     "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
     "title": "IN3050/IN4050 final exam, 2025",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "fd66bffc59581d4ddca167694770372fedb0fe388a37124f44c384aac0dd23ca"
   },
   {
@@ -696,7 +696,7 @@
     "path": "IN3050/old_exams/trial-exam-2025.pdf",
     "title": "IN3050 trial exam, 2025",
     "courseId": "IN3050",
-    "kind": "Exam",
+    "kind": "Past exam",
     "sha256": "25de9f6a57db2f854705da3f569a41c5292d77da762b48a83e55cbc5499572c6"
   },
   {
@@ -710,21 +710,21 @@
     "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Practice_Quiz.ipynb",
     "title": "IN3050 / IN4050 practice quiz",
     "courseId": "IN3050",
-    "kind": "Exam preparation",
-    "sha256": "6dc364a74458967925f65963641081fe856b81db2ddbb90d67ae338c047bf87e"
+    "kind": "Course notebook",
+    "sha256": "e783c660b06b51ef0d48089b4e7dfbf5bebdd665dc31ccbcc646ffd7e0d4b3c6"
   },
   {
     "path": "IN3050/Github/IN3050-main/Exam_Preparation/IN3050_Guided_Review.ipynb",
     "title": "IN3050 / IN4050 guided review",
     "courseId": "IN3050",
-    "kind": "Exam preparation",
+    "kind": "Course notebook",
     "sha256": "15efec2ccef95385e8ec9425ea41ea29fdd143ebf804dfb6898b2edce2ccf32e"
   },
   {
     "path": "IN3050/Github/IN3050-main/Exam_Walkthrough_30min.ipynb",
     "title": "Exam question walkthrough",
     "courseId": "IN3050",
-    "kind": "Exam preparation",
+    "kind": "Course notebook",
     "sha256": "f6ebeb3384da5ea86a98d7f00b19373928e0358d88c9ef3fbef13840e6e35899"
   },
   {
@@ -733,5 +733,152 @@
     "courseId": "IN3050",
     "kind": "Personal notes",
     "sha256": "f05847c3bbb987b097fb23473fae738c1562fd9f6c362155ba626da17c9583da"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/kevinmkn_in3050_assignment1.ipynb",
+    "title": "kevinmkn in3050 assignment1",
+    "courseId": "IN3050",
+    "kind": "Course notebook",
+    "sha256": "2558520b5cf6b1e7753dc3e606cb4fb67fd7167fa6fc67d5e83ab97f6bedfc4f"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment1_2026/kevinmkn_in3050_assignment1.pdf",
+    "title": "kevinmkn in3050 assignment1",
+    "courseId": "IN3050",
+    "kind": "Course exercises",
+    "sha256": "f68e2329025f6503bc42a04226f170c111c1bc05af47c8ea14695d1fe690d59c"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment2_2026/kevinmkn_in3050_assignment2_2026.ipynb",
+    "title": "kevinmkn in3050 assignment2 2026",
+    "courseId": "IN3050",
+    "kind": "Course notebook",
+    "sha256": "af628e00b6fd4a8714651e7c896b8593611840a3a84249090257111de1bf715c"
+  },
+  {
+    "path": "IN3050/IN3050_obligatory_tasks/IN3050/IN3050_kevinmkn_Assignment2_2026/kevinmkn_in3050_assignment2_2026.pdf",
+    "title": "kevinmkn in3050 assignment2 2026",
+    "courseId": "IN3050",
+    "kind": "Course exercises",
+    "sha256": "29a21e039755b13824f5f010aa1548c7531cdda38e4f8e162daff6feb638292a"
+  },
+  {
+    "path": "IN3050/Slides/back_propagation.pdf",
+    "title": "back propagation",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "9f948c8c03e4bdf04d743706023195453d4930833c70cf0f4c953816068c0cd6"
+  },
+  {
+    "path": "IN3050/Slides/deepneuralnetworks_slides.pdf",
+    "title": "deepneuralnetworks slides",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "c056ed9583e0a83465173130ac2bdbfa08a1fc900e5c41e84d2bc53aaabae8c7"
+  },
+  {
+    "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+    "title": "Lecture sample questions (2026)",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "7966f559502ed540d820ad023652e8d71d85dcfd6b0d0d75cf157a80e39bb4c0"
+  },
+  {
+    "path": "IN3050/Slides/lecture-10-more-on-supervised-learning_2-regularization.pdf",
+    "title": "Lecture 10: Regularization and ensembles",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "e79c20cf347442158c0429ecdba83034c9e915ba534cbcb6461961424d254964"
+  },
+  {
+    "path": "IN3050/Slides/lecture-13--philosophy-ethics-and-the-history-of-ai-and-machine-learning-(part-1).pdf",
+    "title": "Lecture 13, Part 1: AI history, models and limitations",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "922b2556602c1d737422097a005b714699cb8be5bd3d147facff4de04d336da8"
+  },
+  {
+    "path": "IN3050/Slides/lecture-14-philosophy-ethics-and-the-history-of-ai-and-machine-learning_part2_2026.pdf",
+    "title": "Lecture 14, Part 2: AI Philosophy (excluded)",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "eea754f64d4dcd86bef87b1f2679c88bd611542982b35e16ca71790e28123ea2"
+  },
+  {
+    "path": "IN3050/Slides/lecture-15-philosophy-ethics-and-the-history-of-ai-and-machine-learning_part2_2026.pdf",
+    "title": "AI Philosophy Part 2 (renamed duplicate; excluded)",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "0c48e0fd0399a15b6dc0a17a40b7553b971a236543f5ef967954c1b8be31c50e"
+  },
+  {
+    "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+    "title": "Lecture 9: Evaluation",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "9278f098dae04613b738e98fb55ed37d7325bb67722c99df10a9d4e9516c85a6"
+  },
+  {
+    "path": "IN3050/Slides/lecture2_searchopt_2026.pdf",
+    "title": "lecture2 searchopt 2026",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "21a54678917a209d7d430776f89f59280bb855bae9082108bf4357cfdf2d9770"
+  },
+  {
+    "path": "IN3050/Slides/lecture3_supervisedlearning_2026.pdf",
+    "title": "lecture3 supervisedlearning 2026",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "452d647c2a508d5efb268fd31c203bf639f5535478b9ee7dcceb131f709cdca5"
+  },
+  {
+    "path": "IN3050/Slides/lecture4_linearmodel.pdf",
+    "title": "lecture4 linearmodel",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "adee615d0031e7cd1d72f74279082656e229aeef124ae58995d85255f5491949"
+  },
+  {
+    "path": "IN3050/Slides/lecture5_evolutionaryalgorithms1_2026.pdf",
+    "title": "lecture5 evolutionaryalgorithms1 2026",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "c245e560a9c3dbeea7e4b67a7571c74a3cdd8f7c979f4a53ad257bdaa7232e4b"
+  },
+  {
+    "path": "IN3050/Slides/lecture6_eas_2_fall26.pdf",
+    "title": "lecture6 eas 2 fall26",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "5f821309a504b32540ec10a9c1659016388f058d0a54afb996be44a9e4846fa1"
+  },
+  {
+    "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+    "title": "Lecture 12: Unsupervised learning",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "2c5a7230910c34eb4f718463b8853a6e4605b07dcd19d4578cbc9f2cdc0bf520"
+  },
+  {
+    "path": "IN3050/Slides/linear_algebra.pdf",
+    "title": "linear algebra",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "fd5ccc783379b29bf6d75f3ca2d57ab06c0eae768bf4907cd0836cc3e078ee92"
+  },
+  {
+    "path": "IN3050/Slides/slide_intro-2026-in4050_in3050.pdf",
+    "title": "slide intro 2026 in4050 in3050",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "836e86773cb7ec11dfa2e0d39a58eacb4e0e8701ecbeaa92e14085aafa02a15a"
+  },
+  {
+    "path": "IN3050/Slides/vectors_matrices.pdf",
+    "title": "vectors matrices",
+    "courseId": "IN3050",
+    "kind": "Lecture slides",
+    "sha256": "622432d19fadf70297d813243ebfe5a30f114c2a9d8567091284f874d2134f71"
   }
 ]
