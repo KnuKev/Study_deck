@@ -22047,5 +22047,674 @@
     "originalExam": "final-2025",
     "retired": true,
     "sourceIssue": "This historical record retains its earlier scoring key for saved results. The reviewed version is now unscored: The cut is not specified to cross a merge height."
+  },
+  {
+    "id": "in3050-original-final-2024-2",
+    "courseId": "IN3050",
+    "topicId": "ai-supervised-knn",
+    "type": "choice",
+    "prompt": "Which statement is true? (you may interpret “kind of” as “subset of”)",
+    "options": [
+      {
+        "id": "a",
+        "text": "AI is a kind of Machine Learning"
+      },
+      {
+        "id": "b",
+        "text": "Machine Learning is a kind of AI"
+      },
+      {
+        "id": "c",
+        "text": "Machine Learning is a kind of Deep Learning"
+      },
+      {
+        "id": "d",
+        "text": "Deep Learning is a kind of Machine Learning"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Source issue: the paper asks for one true statement and marks D, but B and D are both true. Deep learning is a subset of machine learning, which is a subset of AI. This item is excluded from the score.",
+    "difficulty": "easy",
+    "source": "Question 2 · page 1",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
+        "location": "Question 2 · page 1"
+      }
+    ],
+    "examYear": 2024,
+    "originalExam": "final-2024",
+    "unscored": true,
+    "practiceKey": "in3050-exact-1e88eef4daa3ee75",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2024-15",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "A single-layer perceptron with a step activation function can only classify linearly separable data. Which of the following statements explains why a single-layer perceptron fails to classify data that is not linearly separable, such as data points forming an XOR pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is computationally infeasible to adjust the weights and bias of a single-layer perceptron to learn non-linear decision boundaries."
+      },
+      {
+        "id": "b",
+        "text": "The perceptron activation function can only produce outputs of 0 or 1, which limits its ability to handle continuous outputs."
+      },
+      {
+        "id": "c",
+        "text": "A single-layer perceptron lacks multiple layers and non-linear activation functions that would allow it to model complex relationships in data."
+      },
+      {
+        "id": "d",
+        "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Source issue: C is the intended answer, but the wording is misleading: a step activation is already nonlinear. The limitation is that thresholding a single affine score produces a linear decision boundary. XOR needs a nonlinear boundary, obtainable using a suitable hidden layer. This item is excluded from the score.",
+    "difficulty": "medium",
+    "source": "Question 15 · page 4",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
+        "location": "Question 15 · page 4"
+      }
+    ],
+    "examYear": 2024,
+    "originalExam": "final-2024",
+    "unscored": true,
+    "practiceKey": "in3050-exact-d2ca0d509e77f2c8",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2024-32",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-applications",
+    "type": "choice",
+    "prompt": "If an evolutionary algorithm applies fitness sharing with a niche size 𝜎_share=2, and three individuals with fitness values [9, 8, 7] are located within a distance less than 𝜎_share, calculate the shared fitness for the individual with fitness 8. Assume sharing function sh(d)=1−d/𝜎_share.",
+    "options": [
+      {
+        "id": "a",
+        "text": "2.6"
+      },
+      {
+        "id": "b",
+        "text": "4"
+      },
+      {
+        "id": "c",
+        "text": "6"
+      },
+      {
+        "id": "d",
+        "text": "8.1"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Source issue: the distances are not specified, so the shared fitness cannot be uniquely determined. The paper marks B (4), which follows if both neighbor distances are 1 and self-sharing is included: \\(8/(1+0.5+0.5)=4\\). Merely stating that the neighbors are within distance 2 is insufficient. This item is excluded from the score.",
+    "difficulty": "hard",
+    "source": "Question 32 · page 9",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
+        "location": "Question 32 · page 9"
+      }
+    ],
+    "examYear": 2024,
+    "originalExam": "final-2024",
+    "unscored": true,
+    "practiceKey": "in3050-exact-977c4bf438a2766d",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2024-46-reviewed-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "In Support Vector Machines (SVMs) with a linear kernel, what is the primary purpose of maximizing the margin between classes, and how does it impact the decision boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizing the margin reduces the generalization error by increasing the distance between support vectors."
+      },
+      {
+        "id": "b",
+        "text": "The decision boundary becomes a non-linear function, making it suitable for complex datasets."
+      },
+      {
+        "id": "c",
+        "text": "Maximizing the margin reduces the impact of outliers by minimizing the distance of each data point from the boundary."
+      },
+      {
+        "id": "d",
+        "text": "The support vectors themselves are adjusted to minimize the classification error within each class."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A is the intended answer, but the margin is distance from the hyperplane to the nearest points, not arbitrary distance between support vectors. Points stay fixed and maximizing the margin does not guarantee lower generalization error. No option states the geometry precisely; this original is not scored.",
+    "difficulty": "hard",
+    "source": "Question 46 · page 12",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in40503050-final-exam_2024.pdf",
+        "location": "Question 46 · page 12"
+      }
+    ],
+    "examYear": 2024,
+    "originalExam": "final-2024",
+    "supersedes": "in3050-original-final-2024-46",
+    "unscored": true,
+    "sourceIssue": "The intended option describes the margin imprecisely.",
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2025-1-ab",
+    "courseId": "IN3050",
+    "topicId": "ai-evolutionary-algorithms",
+    "type": "multi",
+    "prompt": "Which of the following statements about evolutionary algorithms are correct? (Select TWO)",
+    "options": [
+      {
+        "id": "a",
+        "text": "When a GA shows high diversity in offspring but very slow improvement in fitness, adding elitism (keeping the best individuals each generation) can help preserve good solutions and speed up progress."
+      },
+      {
+        "id": "b",
+        "text": "In a genetic algorithm solving a traveling salesman problem (TSP), replacing a city with a random city is a good mutation operator because it preserves the validity of the tour."
+      },
+      {
+        "id": "c",
+        "text": "Genetic Algorithms (GA) are generally effective in discrete optimization problems with a continuous fitness landscap."
+      },
+      {
+        "id": "d",
+        "text": "Rank-based selection in an evolutionary algorithm is more likely than fitness- proportionate selection to cause premature convergence."
+      },
+      {
+        "id": "e",
+        "text": "If a genetic algorithm is stuck in a local minimum, increasing the selection pressure is most likely to help it escape."
+      }
+    ],
+    "correctOptionId": "a,c",
+    "explanation": "Source issue: A is defensible, but the requested second statement is ambiguous. C describes a continuous fitness landscape for a discrete problem without defining what continuity means. Elitism can preserve good solutions, while representation-valid mutation and selection pressure depend on the problem. This item is excluded from the score.",
+    "difficulty": "hard",
+    "source": "Question 1(ab) · page 15",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+        "location": "Question 1(ab) · page 15"
+      }
+    ],
+    "examYear": 2025,
+    "originalExam": "final-2025",
+    "unscored": true,
+    "practiceKey": "in3050-exact-79e27693179202ba",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2025-1-al-reviewed-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-regularization-ensembles",
+    "type": "choice",
+    "prompt": "In Ridge regression, the regularization term added to the loss is 2 times the sum of squared feature weights (the bias term is not penalized). Suppose λ = 0.5 and the learned weights are w = [ w 0 , w 1 , w 2 , w 3, ] = [1, 2, −1, 3], where w 0 is the bias. What is the value of the Ridge penalty term added to the loss?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2.5"
+      },
+      {
+        "id": "b",
+        "text": "8.8"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "3.5"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The original says “2 times” the squared weights, but supplies λ=0.5 and no matching answer for 2×14=28. The options 7 and 3.5 correspond to λ and λ/2 conventions. The printed problem does not identify one consistently, so it is not scored.",
+    "difficulty": "hard",
+    "source": "Question 1(al) · page 21",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+        "location": "Question 1(al) · page 21"
+      }
+    ],
+    "examYear": 2025,
+    "originalExam": "final-2025",
+    "supersedes": "in3050-original-final-2025-1-al",
+    "unscored": true,
+    "sourceIssue": "The stated penalty factor is inconsistent with the supplied alternatives.",
+    "practiceKey": "in3050-exact-1d93fd3b6f41f7d0",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2025-1-an-reviewed-2026",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase the number of clusters"
+      },
+      {
+        "id": "b",
+        "text": "Leave the number of clusters unchanged"
+      },
+      {
+        "id": "c",
+        "text": "Decrease the number of clusters"
+      },
+      {
+        "id": "d",
+        "text": "Only change the leaf order"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A higher cut can reduce the cluster count only if it crosses a merge height. It can leave the count unchanged within a gap. Because both are possible and the source requests a single answer, this original is not scored.",
+    "difficulty": "medium",
+    "source": "Question 1(an) · page 22",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+        "location": "Question 1(an) · page 22"
+      }
+    ],
+    "examYear": 2025,
+    "originalExam": "final-2025",
+    "supersedes": "in3050-original-final-2025-1-an",
+    "unscored": true,
+    "sourceIssue": "The cut is not specified to cross a merge height.",
+    "practiceKey": "in3050-exact-2bfdb8e93b199808",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2025-2-a",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "For a multiclass classification problem using softmax as the activation function, which of the following loss functions is most appropriate? Here, Y is the predicted probability for each class, and T is the true one-hot label vector.",
+    "options": [
+      {
+        "id": "a",
+        "text": "np.mean(T*np.log(Y) + (1-T)*np.log(1-Y))"
+      },
+      {
+        "id": "b",
+        "text": "np.mean((Y-T)**2)"
+      },
+      {
+        "id": "c",
+        "text": "np.mean(T*np.log(Y))"
+      },
+      {
+        "id": "d",
+        "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Source issue: no option gives the standard categorical cross-entropy loss. C has the intended log-likelihood term but omits the minus sign; its mean also averages over classes. With one-hot targets and examples in rows, use \\(-\\operatorname{mean}_i\\sum_c T_{ic}\\log Y_{ic}\\), or -np.mean(np.sum(T * np.log(Y), axis=1)). This item is excluded from the score.",
+    "difficulty": "hard",
+    "source": "Question 2(a) · page 28",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+        "location": "Question 2(a) · page 28"
+      }
+    ],
+    "examYear": 2025,
+    "codeOptions": true,
+    "originalExam": "final-2025",
+    "unscored": true,
+    "practiceKey": "in3050-exact-031d679d93a36975",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-final-2025-2-c",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "What’s Missing?\n\nWhich line should replace # TODO so the code computes PCA correctly (minimal required step)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "X = X - X.mean(axis=0) — center columns"
+      },
+      {
+        "id": "b",
+        "text": "X = X / X.std(axis=0) — scale only (no centering)"
+      },
+      {
+        "id": "c",
+        "text": "X = X - X.mean(axis=1, keepdims=True) — row centering"
+      },
+      {
+        "id": "d",
+        "text": "Nothing is missing; the code is already correct."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Source issue: the snippet uses Y without defining it. A centers X, which is the intended PCA preprocessing, but still leaves Y undefined. The missing line should be Y = X - X.mean(axis=0), or the later calculation should consistently use centered X. None of the original options fully repairs the snippet, so this item is excluded from the score.",
+    "difficulty": "hard",
+    "source": "Question 2(c) · page 30",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/in4050in3050_-december-8th-2025.pdf",
+        "location": "Question 2(c) · page 30"
+      }
+    ],
+    "examYear": 2025,
+    "code": "import numpy as np\n\n# Create a small toy data set with 100 samples and 2 features\nfrom random import normalvariate as rnorm\nx = [rnorm(2,0.8) for e in range(100)]\ny = [x[e] + rnorm(0,0.8) for e in range(100)]\nX = np.transpose(np.array([x,y]))\n\n# TODO: missing step here\n\n# Calculate weight vector w\nZ = np.transpose(Y) @ Y\neigenvalues, eigenvectors = np.linalg.eig(Z)\nw = eigenvectors[:, np.argmax(eigenvalues)]",
+    "codeOptions": false,
+    "originalExam": "final-2025",
+    "unscored": true,
+    "practiceKey": "in3050-exact-04636c8159acc128",
+    "retired": true
+  },
+  {
+    "id": "in3050-original-trial-2025-22",
+    "courseId": "IN3050",
+    "topicId": "ai-perceptron-regression",
+    "type": "choice",
+    "prompt": "A perceptron with a step activation function can only classify linearly separable data. Which of the following statements explains why such a perceptron fails to classify data that is not linearly separable, such as data points forming an XOR pattern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is computationally infeasible to adjust the weights and bias of a perceptron to learn non-linear decision boundaries."
+      },
+      {
+        "id": "b",
+        "text": "The perceptron activation function can only produce outputs of 0 or 1, which limits its ability to handle continuous outputs."
+      },
+      {
+        "id": "c",
+        "text": "A classical perceptron lacks non-linear activation functions that would allow it to model complex relationships in data."
+      },
+      {
+        "id": "d",
+        "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Source issue: C is the intended answer, but a step activation is nonlinear. The actual limitation is that a single perceptron thresholds one affine score, giving a linear decision boundary. A hidden layer with nonlinear activations can represent XOR. No option states this accurately, so this item is excluded from the score.",
+    "difficulty": "medium",
+    "source": "Part 1, question 22 · PDF page 5",
+    "sourceRefs": [
+      {
+        "path": "IN3050/old_exams/trial-exam-2025.pdf",
+        "location": "Part 1, question 22 · PDF page 5"
+      }
+    ],
+    "trial2025": true,
+    "originalExam": "trial-2025",
+    "unscored": true,
+    "practiceKey": "in3050-exact-c11940877cd0645f",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-sample-2026-01",
+    "courseId": "IN3050",
+    "topicId": "ai-optimization-search",
+    "type": "choice",
+    "prompt": "What is common for algorithms such as greedy search, hill climbing, and gradient descent/ascent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They find local optima"
+      },
+      {
+        "id": "b",
+        "text": "They explore the entire search space"
+      },
+      {
+        "id": "c",
+        "text": "They will stop if they find a better neighboring solution"
+      },
+      {
+        "id": "d",
+        "text": "Initial solution does not matter for them"
+      },
+      {
+        "id": "e",
+        "text": "They use temperature and reduce temperature over time"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The lecture intends the limitation to local optima (A). These methods use local or greedy decisions and do not generally guarantee a global optimum; the starting point can matter. Simulated annealing, unlike the listed methods, uses a temperature. The solution slide labels E and describes a differently ordered option list, so the original is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 1 · PDF page 2; solution page 3"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The solution letter and explanation do not match the displayed option order.",
+    "practiceKey": "in3050-exact-ee8f2997c7abf22f",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-sample-2026-11",
+    "courseId": "IN3050",
+    "topicId": "ai-context-history",
+    "type": "choice",
+    "prompt": "In Support Vector Machines (SVMs) with a linear kernel, what is the primary purpose of maximizing the margin between classes, and how does it impact the decision boundary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizing the margin reduces the generalization error by increasing the distance between support vectors."
+      },
+      {
+        "id": "b",
+        "text": "The decision boundary becomes a non-linear function, making it suitable for complex datasets."
+      },
+      {
+        "id": "c",
+        "text": "Maximizing the margin reduces the impact of outliers by minimizing the distance of each data point from the boundary."
+      },
+      {
+        "id": "d",
+        "text": "The support vectors themselves are adjusted to minimize the classification error within each class."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A is the intended answer, but its wording is imprecise. The margin is the perpendicular distance from the separating hyperplane to the nearest training points, not the arbitrary distance between support vectors. Training points are fixed; the boundary changes. A wider margin can support generalization, but cannot guarantee lower error. This original is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 11 · PDF page 22; solution page 23"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The intended option confuses the margin with distance between support vectors.",
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-sample-2026-13",
+    "courseId": "IN3050",
+    "topicId": "ai-logistic-regression",
+    "type": "choice",
+    "prompt": "For a multiclass classification problem using softmax as the activation function, which of the following loss functions is most appropriate? Here, Y is the predicted probability for each class, and T is the true one-hot label vector.",
+    "options": [
+      {
+        "id": "a",
+        "text": "np.mean(T*np.log(Y) + (1-T)*np.log(1-Y))"
+      },
+      {
+        "id": "b",
+        "text": "np.mean(T*np.log(Y))"
+      },
+      {
+        "id": "c",
+        "text": "np.mean((Y-T)**2)"
+      },
+      {
+        "id": "d",
+        "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "No option states the standard minimized categorical cross-entropy. B omits the minus sign and averages over classes as well as examples. For rows of samples, the usual expression is -np.mean(np.sum(T * np.log(Y), axis=1)). B is the source intention, but the item is not scored.",
+    "source": "Lecture sample questions (2026)",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/in3050_4050_question_2026.pdf",
+        "location": "Question 13 · PDF page 26; solution page 27"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "sample-2026",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The intended loss expression is missing the minus sign.",
+    "practiceKey": "in3050-exact-031d679d93a36975",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-evaluation-slides-55",
+    "courseId": "IN3050",
+    "topicId": "ai-evaluation-generalization",
+    "type": "choice",
+    "prompt": "For a classifier, you have a confusion matrix with the following values: True Positives (TP) = 40, False Positives (FP) = 10, True Negatives (TN) = 30, and False Negatives (FN) = 20. Calculate the precision and recall for the positive class.",
+    "options": [
+      {
+        "id": "a",
+        "text": "0.50"
+      },
+      {
+        "id": "b",
+        "text": "0.60"
+      },
+      {
+        "id": "c",
+        "text": "0.67"
+      },
+      {
+        "id": "d",
+        "text": "0.71"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The displayed stem asks for both precision and recall but gives single-number answers. Its counts imply precision 0.80, recall 2/3 and F1=8/11≈0.727. The solution instead assumes an unstated F1 of 0.75 and obtains recall≈0.706. These are different problems, so this original is not scored.",
+    "source": "Evaluation lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture-9-more-on-supervised-learning_1-evaluation.pdf",
+        "location": "PDF page 55 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "evaluation-slides",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
+    "practiceKey": "in3050-exact-04147fc37d9a2d1b",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-45",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase the number of clusters"
+      },
+      {
+        "id": "b",
+        "text": "Decrease the number of clusters"
+      },
+      {
+        "id": "c",
+        "text": "Leave the number of clusters unchanged"
+      },
+      {
+        "id": "d",
+        "text": "Only change the leaf order"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The number of clusters cannot increase when the cut threshold rises. It decreases only when the new cut crosses a merge height; otherwise it stays unchanged. The stem does not state that a merge is crossed, so both B and C can describe a higher cut and the original is not scored.",
+    "source": "Unsupervised learning lecture questions",
+    "difficulty": "medium",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Slides/lecture_12_unsupervised_learning_lecture_fall_2026.pdf",
+        "location": "PDF page 45 · question and supplied solution"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-slides",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
+    "practiceKey": "in3050-exact-2bfdb8e93b199808",
+    "retired": true
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-04",
+    "courseId": "IN3050",
+    "topicId": "ai-unsupervised-learning",
+    "type": "choice",
+    "prompt": "You cut a dendrogram at a higher distance threshold. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "More clusters"
+      },
+      {
+        "id": "b",
+        "text": "Fewer clusters"
+      },
+      {
+        "id": "c",
+        "text": "Same number"
+      },
+      {
+        "id": "d",
+        "text": "Only leaf ordering changes"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The intended answer is fewer clusters, but only if a merge height is crossed. Raising a cut within a gap leaves the count unchanged. Without that assumption the original admits both B and C, so it is not scored.",
+    "source": "Unsupervised group checks",
+    "difficulty": "easy",
+    "sourceRefs": [
+      {
+        "path": "IN3050/Github/IN3050-main/Lecture_12_Unsupervised_Learning/01_mentimeter_clustering.pdf",
+        "location": "PDF page 5 · original poll; answer verified against lecture slides"
+      }
+    ],
+    "instructorOriginal": true,
+    "handoutSet": "unsupervised-checks",
+    "examPrep": true,
+    "unscored": true,
+    "sourceIssue": "Raising a cut need not cross a merge; both fewer and unchanged cluster counts are possible.",
+    "practiceKey": "in3050-exact-f68f6c2a935634c6",
+    "retired": true
   }
 ]

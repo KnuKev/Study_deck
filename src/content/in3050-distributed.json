@@ -1,6 +1,6 @@
 [
   {
-    "id": "in3050-course-sample-2026-01",
+    "id": "in3050-course-sample-2026-01-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-optimization-search",
     "type": "choice",
@@ -28,7 +28,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "The lecture intends the limitation to local optima (A). These methods use local or greedy decisions and do not generally guarantee a global optimum; the starting point can matter. Simulated annealing, unlike the listed methods, uses a temperature. The solution slide labels E and describes a differently ordered option list, so the original is not scored.",
+    "explanation": "A is the best available answer: the listed methods make local or greedy choices and can get stuck at local optima rather than finding a global optimum. This is a limitation, not a guarantee that every run converges to a local optimum. Initial conditions can matter. Temperature schedules belong to simulated annealing, not these methods.",
     "source": "Lecture sample questions (2026)",
     "difficulty": "medium",
     "sourceRefs": [
@@ -40,9 +40,12 @@
     "instructorOriginal": true,
     "handoutSet": "sample-2026",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "The solution letter and explanation do not match the displayed option order.",
-    "practiceKey": "in3050-exact-ee8f2997c7abf22f"
+    "practiceKey": "in3050-exact-ee8f2997c7abf22f",
+    "supersedes": "in3050-course-sample-2026-01",
+    "aiAssessment": {
+      "note": "AI selects A from the displayed alternatives; the solution slide uses an inconsistent letter order."
+    }
   },
   {
     "id": "in3050-course-sample-2026-02",
@@ -425,7 +428,7 @@
     "practiceKey": "in3050-exact-7b9c7426350334ae"
   },
   {
-    "id": "in3050-course-sample-2026-11",
+    "id": "in3050-course-sample-2026-11-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-context-history",
     "type": "choice",
@@ -449,7 +452,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "A is the intended answer, but its wording is imprecise. The margin is the perpendicular distance from the separating hyperplane to the nearest training points, not the arbitrary distance between support vectors. Training points are fixed; the boundary changes. A wider margin can support generalization, but cannot guarantee lower error. This original is not scored.",
+    "explanation": "A is the closest available answer and agrees with the lecture solution. More precisely, a linear SVM adjusts a linear hyperplane to obtain a wide margin to the nearest training points, subject to its constraints and any soft-margin penalty. Training points do not move. A wider margin can support generalization, but does not guarantee lower test error. “Distance between support vectors” in A should be understood as the separation of the supporting margin hyperplanes, not arbitrary pairwise distances between fixed data points.",
     "source": "Lecture sample questions (2026)",
     "difficulty": "medium",
     "sourceRefs": [
@@ -461,9 +464,12 @@
     "instructorOriginal": true,
     "handoutSet": "sample-2026",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "The intended option confuses the margin with distance between support vectors.",
-    "practiceKey": "in3050-exact-c45b8233cc7f09b1"
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1",
+    "supersedes": "in3050-course-sample-2026-11",
+    "aiAssessment": {
+      "note": "AI selects A as the intended best available answer, with the geometric wording caveat explained below."
+    }
   },
   {
     "id": "in3050-course-sample-2026-12",
@@ -505,7 +511,7 @@
     "practiceKey": "in3050-exact-4ab78ad72b42c2cd"
   },
   {
-    "id": "in3050-course-sample-2026-13",
+    "id": "in3050-course-sample-2026-13-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-logistic-regression",
     "type": "choice",
@@ -526,10 +532,14 @@
       {
         "id": "d",
         "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+      },
+      {
+        "id": "e",
+        "text": "-np.mean(np.sum(T * np.log(Y), axis=1))"
       }
     ],
-    "correctOptionId": "b",
-    "explanation": "No option states the standard minimized categorical cross-entropy. B omits the minus sign and averages over classes as well as examples. For rows of samples, the usual expression is -np.mean(np.sum(T * np.log(Y), axis=1)). B is the source intention, but the item is not scored.",
+    "correctOptionId": "e",
+    "explanation": "For one-hot targets, categorical cross-entropy is \\(-\\frac{1}{N}\\sum_i\\sum_c T_{ic}\\log Y_{ic}\\). Sum over classes for each sample, then average the negative log-likelihood over samples. The original intended expression has the wrong sign for a minimized loss. In numerical implementations, use stable log-softmax or clip probabilities to avoid log(0).",
     "source": "Lecture sample questions (2026)",
     "difficulty": "medium",
     "sourceRefs": [
@@ -541,9 +551,13 @@
     "instructorOriginal": true,
     "handoutSet": "sample-2026",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "The intended loss expression is missing the minus sign.",
-    "practiceKey": "in3050-exact-031d679d93a36975"
+    "practiceKey": "in3050-exact-031d679d93a36975",
+    "supersedes": "in3050-course-sample-2026-13",
+    "aiAssessment": {
+      "note": "AI selects the added alternative E: the mean negative log probability of the true class.",
+      "changes": "Added alternative E with the missing minus sign and the sum over classes. Samples are rows, classes are columns, and log probabilities are assumed finite."
+    }
   },
   {
     "id": "in3050-course-sample-2026-14",
@@ -913,7 +927,7 @@
     "practiceKey": "in3050-exact-663234e23c8c79a2"
   },
   {
-    "id": "in3050-course-evaluation-slides-55",
+    "id": "in3050-course-evaluation-slides-55-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-evaluation-generalization",
     "type": "choice",
@@ -934,10 +948,14 @@
       {
         "id": "d",
         "text": "0.71"
+      },
+      {
+        "id": "e",
+        "text": "Precision = 0.80; recall = 0.67 (rounded)."
       }
     ],
-    "correctOptionId": "d",
-    "explanation": "The displayed stem asks for both precision and recall but gives single-number answers. Its counts imply precision 0.80, recall 2/3 and F1=8/11≈0.727. The solution instead assumes an unstated F1 of 0.75 and obtains recall≈0.706. These are different problems, so this original is not scored.",
+    "correctOptionId": "e",
+    "explanation": "Precision is \\(TP/(TP+FP)=40/50=0.80\\). Recall is \\(TP/(TP+FN)=40/60\\approx0.67\\). The source solution instead uses an F1 value of 0.75 that is not in the question, producing 0.71 for a different problem. TN is not used in either positive-class calculation.",
     "source": "Evaluation lecture questions",
     "difficulty": "medium",
     "sourceRefs": [
@@ -949,9 +967,13 @@
     "instructorOriginal": true,
     "handoutSet": "evaluation-slides",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
-    "practiceKey": "in3050-exact-04147fc37d9a2d1b"
+    "practiceKey": "in3050-exact-04147fc37d9a2d1b",
+    "supersedes": "in3050-course-evaluation-slides-55",
+    "aiAssessment": {
+      "note": "AI selects the added precision–recall pair E, calculated from the counts in the question.",
+      "changes": "Added a paired answer because the stem asks for two metrics but every original alternative is a single number."
+    }
   },
   {
     "id": "in3050-course-regularization-slides-02",
@@ -1192,11 +1214,11 @@
     "practiceKey": "in3050-exact-040f0ea17d036b7c"
   },
   {
-    "id": "in3050-course-unsupervised-slides-45",
+    "id": "in3050-course-unsupervised-slides-45-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-unsupervised-learning",
     "type": "choice",
-    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will: Assume the higher cut crosses at least one merge height.",
     "options": [
       {
         "id": "a",
@@ -1216,7 +1238,7 @@
       }
     ],
     "correctOptionId": "b",
-    "explanation": "The number of clusters cannot increase when the cut threshold rises. It decreases only when the new cut crosses a merge height; otherwise it stays unchanged. The stem does not state that a merge is crossed, so both B and C can describe a higher cut and the original is not scored.",
+    "explanation": "Moving the cut upward across a merge joins clusters that were separate at the lower cut, so the number of clusters decreases. Raising the threshold within a gap between merge heights leaves the count unchanged. It never increases the count in this agglomerative dendrogram. The added condition makes the intended answer unambiguous.",
     "source": "Unsupervised learning lecture questions",
     "difficulty": "medium",
     "sourceRefs": [
@@ -1228,9 +1250,13 @@
     "instructorOriginal": true,
     "handoutSet": "unsupervised-slides",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "The printed stem and the proposed answer are not unambiguous; see the explanation.",
-    "practiceKey": "in3050-exact-2bfdb8e93b199808"
+    "practiceKey": "in3050-exact-2bfdb8e93b199808",
+    "supersedes": "in3050-course-unsupervised-slides-45",
+    "aiAssessment": {
+      "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+      "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+    }
   },
   {
     "id": "in3050-course-unsupervised-slides-46",
@@ -2008,11 +2034,11 @@
     "practiceKey": "in3050-exact-6fc8e48ea5d17f72"
   },
   {
-    "id": "in3050-course-unsupervised-checks-04",
+    "id": "in3050-course-unsupervised-checks-04-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-unsupervised-learning",
     "type": "choice",
-    "prompt": "You cut a dendrogram at a higher distance threshold. What happens?",
+    "prompt": "You cut a dendrogram at a higher distance threshold. What happens? Assume the higher cut crosses at least one merge height.",
     "options": [
       {
         "id": "a",
@@ -2032,7 +2058,7 @@
       }
     ],
     "correctOptionId": "b",
-    "explanation": "The intended answer is fewer clusters, but only if a merge height is crossed. Raising a cut within a gap leaves the count unchanged. Without that assumption the original admits both B and C, so it is not scored.",
+    "explanation": "Moving the cut upward across a merge joins clusters that were separate at the lower cut, so the number of clusters decreases. Raising the threshold within a gap between merge heights leaves the count unchanged. It never increases the count in this agglomerative dendrogram. The added condition makes the intended answer unambiguous.",
     "source": "Unsupervised group checks",
     "difficulty": "easy",
     "sourceRefs": [
@@ -2044,9 +2070,13 @@
     "instructorOriginal": true,
     "handoutSet": "unsupervised-checks",
     "examPrep": true,
-    "unscored": true,
     "sourceIssue": "Raising a cut need not cross a merge; both fewer and unchanged cluster counts are possible.",
-    "practiceKey": "in3050-exact-f68f6c2a935634c6"
+    "practiceKey": "in3050-exact-f68f6c2a935634c6",
+    "supersedes": "in3050-course-unsupervised-checks-04",
+    "aiAssessment": {
+      "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+      "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+    }
   },
   {
     "id": "in3050-course-unsupervised-checks-05",

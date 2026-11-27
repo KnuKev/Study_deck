@@ -1,0 +1,443 @@
+[
+  {
+    "id": "in3050-original-final-2024-2",
+    "scoringRecord": {
+      "prompt": "Which statement is true? (you may interpret “kind of” as “subset of”)",
+      "options": [
+        {
+          "id": "a",
+          "text": "AI is a kind of Machine Learning"
+        },
+        {
+          "id": "b",
+          "text": "Machine Learning is a kind of AI"
+        },
+        {
+          "id": "c",
+          "text": "Machine Learning is a kind of Deep Learning"
+        },
+        {
+          "id": "d",
+          "text": "Deep Learning is a kind of Machine Learning"
+        }
+      ],
+      "correctOptionId": "d",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2024-15",
+    "scoringRecord": {
+      "prompt": "A single-layer perceptron with a step activation function can only classify linearly separable data. Which of the following statements explains why a single-layer perceptron fails to classify data that is not linearly separable, such as data points forming an XOR pattern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is computationally infeasible to adjust the weights and bias of a single-layer perceptron to learn non-linear decision boundaries."
+        },
+        {
+          "id": "b",
+          "text": "The perceptron activation function can only produce outputs of 0 or 1, which limits its ability to handle continuous outputs."
+        },
+        {
+          "id": "c",
+          "text": "A single-layer perceptron lacks multiple layers and non-linear activation functions that would allow it to model complex relationships in data."
+        },
+        {
+          "id": "d",
+          "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+        }
+      ],
+      "correctOptionId": "c",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2024-32",
+    "scoringRecord": {
+      "prompt": "If an evolutionary algorithm applies fitness sharing with a niche size 𝜎_share=2, and three individuals with fitness values [9, 8, 7] are located within a distance less than 𝜎_share, calculate the shared fitness for the individual with fitness 8. Assume sharing function sh(d)=1−d/𝜎_share.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8.1"
+        }
+      ],
+      "correctOptionId": "b",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2024-46-reviewed-2026",
+    "scoringRecord": {
+      "prompt": "In Support Vector Machines (SVMs) with a linear kernel, what is the primary purpose of maximizing the margin between classes, and how does it impact the decision boundary?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maximizing the margin reduces the generalization error by increasing the distance between support vectors."
+        },
+        {
+          "id": "b",
+          "text": "The decision boundary becomes a non-linear function, making it suitable for complex datasets."
+        },
+        {
+          "id": "c",
+          "text": "Maximizing the margin reduces the impact of outliers by minimizing the distance of each data point from the boundary."
+        },
+        {
+          "id": "d",
+          "text": "The support vectors themselves are adjusted to minimize the classification error within each class."
+        }
+      ],
+      "correctOptionId": "a",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2025-1-ab",
+    "scoringRecord": {
+      "prompt": "Which of the following statements about evolutionary algorithms are correct? (Select TWO)",
+      "options": [
+        {
+          "id": "a",
+          "text": "When a GA shows high diversity in offspring but very slow improvement in fitness, adding elitism (keeping the best individuals each generation) can help preserve good solutions and speed up progress."
+        },
+        {
+          "id": "b",
+          "text": "In a genetic algorithm solving a traveling salesman problem (TSP), replacing a city with a random city is a good mutation operator because it preserves the validity of the tour."
+        },
+        {
+          "id": "c",
+          "text": "Genetic Algorithms (GA) are generally effective in discrete optimization problems with a continuous fitness landscap."
+        },
+        {
+          "id": "d",
+          "text": "Rank-based selection in an evolutionary algorithm is more likely than fitness- proportionate selection to cause premature convergence."
+        },
+        {
+          "id": "e",
+          "text": "If a genetic algorithm is stuck in a local minimum, increasing the selection pressure is most likely to help it escape."
+        }
+      ],
+      "correctOptionId": "a,c",
+      "type": "multi",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2025-1-al-reviewed-2026",
+    "scoringRecord": {
+      "prompt": "In Ridge regression, the regularization term added to the loss is 2 times the sum of squared feature weights (the bias term is not penalized). Suppose λ = 0.5 and the learned weights are w = [ w 0 , w 1 , w 2 , w 3, ] = [1, 2, −1, 3], where w 0 is the bias. What is the value of the Ridge penalty term added to the loss?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.5"
+        },
+        {
+          "id": "b",
+          "text": "8.8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3.5"
+        }
+      ],
+      "correctOptionId": "c",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2025-1-an-reviewed-2026",
+    "scoringRecord": {
+      "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase the number of clusters"
+        },
+        {
+          "id": "b",
+          "text": "Leave the number of clusters unchanged"
+        },
+        {
+          "id": "c",
+          "text": "Decrease the number of clusters"
+        },
+        {
+          "id": "d",
+          "text": "Only change the leaf order"
+        }
+      ],
+      "correctOptionId": "c",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2025-2-a",
+    "scoringRecord": {
+      "prompt": "For a multiclass classification problem using softmax as the activation function, which of the following loss functions is most appropriate? Here, Y is the predicted probability for each class, and T is the true one-hot label vector.",
+      "options": [
+        {
+          "id": "a",
+          "text": "np.mean(T*np.log(Y) + (1-T)*np.log(1-Y))"
+        },
+        {
+          "id": "b",
+          "text": "np.mean((Y-T)**2)"
+        },
+        {
+          "id": "c",
+          "text": "np.mean(T*np.log(Y))"
+        },
+        {
+          "id": "d",
+          "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+        }
+      ],
+      "correctOptionId": "c",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-original-final-2025-2-c",
+    "scoringRecord": {
+      "prompt": "What’s Missing?\n\nWhich line should replace # TODO so the code computes PCA correctly (minimal required step)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = X - X.mean(axis=0) — center columns"
+        },
+        {
+          "id": "b",
+          "text": "X = X / X.std(axis=0) — scale only (no centering)"
+        },
+        {
+          "id": "c",
+          "text": "X = X - X.mean(axis=1, keepdims=True) — row centering"
+        },
+        {
+          "id": "d",
+          "text": "Nothing is missing; the code is already correct."
+        }
+      ],
+      "correctOptionId": "a",
+      "type": "choice",
+      "unscored": true,
+      "code": "import numpy as np\n\n# Create a small toy data set with 100 samples and 2 features\nfrom random import normalvariate as rnorm\nx = [rnorm(2,0.8) for e in range(100)]\ny = [x[e] + rnorm(0,0.8) for e in range(100)]\nX = np.transpose(np.array([x,y]))\n\n# TODO: missing step here\n\n# Calculate weight vector w\nZ = np.transpose(Y) @ Y\neigenvalues, eigenvectors = np.linalg.eig(Z)\nw = eigenvectors[:, np.argmax(eigenvalues)]"
+    }
+  },
+  {
+    "id": "in3050-original-trial-2025-22",
+    "scoringRecord": {
+      "prompt": "A perceptron with a step activation function can only classify linearly separable data. Which of the following statements explains why such a perceptron fails to classify data that is not linearly separable, such as data points forming an XOR pattern?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is computationally infeasible to adjust the weights and bias of a perceptron to learn non-linear decision boundaries."
+        },
+        {
+          "id": "b",
+          "text": "The perceptron activation function can only produce outputs of 0 or 1, which limits its ability to handle continuous outputs."
+        },
+        {
+          "id": "c",
+          "text": "A classical perceptron lacks non-linear activation functions that would allow it to model complex relationships in data."
+        },
+        {
+          "id": "d",
+          "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+        }
+      ],
+      "correctOptionId": "c",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-sample-2026-01",
+    "scoringRecord": {
+      "prompt": "What is common for algorithms such as greedy search, hill climbing, and gradient descent/ascent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They find local optima"
+        },
+        {
+          "id": "b",
+          "text": "They explore the entire search space"
+        },
+        {
+          "id": "c",
+          "text": "They will stop if they find a better neighboring solution"
+        },
+        {
+          "id": "d",
+          "text": "Initial solution does not matter for them"
+        },
+        {
+          "id": "e",
+          "text": "They use temperature and reduce temperature over time"
+        }
+      ],
+      "correctOptionId": "a",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-sample-2026-11",
+    "scoringRecord": {
+      "prompt": "In Support Vector Machines (SVMs) with a linear kernel, what is the primary purpose of maximizing the margin between classes, and how does it impact the decision boundary?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maximizing the margin reduces the generalization error by increasing the distance between support vectors."
+        },
+        {
+          "id": "b",
+          "text": "The decision boundary becomes a non-linear function, making it suitable for complex datasets."
+        },
+        {
+          "id": "c",
+          "text": "Maximizing the margin reduces the impact of outliers by minimizing the distance of each data point from the boundary."
+        },
+        {
+          "id": "d",
+          "text": "The support vectors themselves are adjusted to minimize the classification error within each class."
+        }
+      ],
+      "correctOptionId": "a",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-sample-2026-13",
+    "scoringRecord": {
+      "prompt": "For a multiclass classification problem using softmax as the activation function, which of the following loss functions is most appropriate? Here, Y is the predicted probability for each class, and T is the true one-hot label vector.",
+      "options": [
+        {
+          "id": "a",
+          "text": "np.mean(T*np.log(Y) + (1-T)*np.log(1-Y))"
+        },
+        {
+          "id": "b",
+          "text": "np.mean(T*np.log(Y))"
+        },
+        {
+          "id": "c",
+          "text": "np.mean((Y-T)**2)"
+        },
+        {
+          "id": "d",
+          "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+        }
+      ],
+      "correctOptionId": "b",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-evaluation-slides-55",
+    "scoringRecord": {
+      "prompt": "For a classifier, you have a confusion matrix with the following values: True Positives (TP) = 40, False Positives (FP) = 10, True Negatives (TN) = 30, and False Negatives (FN) = 20. Calculate the precision and recall for the positive class.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.50"
+        },
+        {
+          "id": "b",
+          "text": "0.60"
+        },
+        {
+          "id": "c",
+          "text": "0.67"
+        },
+        {
+          "id": "d",
+          "text": "0.71"
+        }
+      ],
+      "correctOptionId": "d",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-unsupervised-slides-45",
+    "scoringRecord": {
+      "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Increase the number of clusters"
+        },
+        {
+          "id": "b",
+          "text": "Decrease the number of clusters"
+        },
+        {
+          "id": "c",
+          "text": "Leave the number of clusters unchanged"
+        },
+        {
+          "id": "d",
+          "text": "Only change the leaf order"
+        }
+      ],
+      "correctOptionId": "b",
+      "type": "choice",
+      "unscored": true
+    }
+  },
+  {
+    "id": "in3050-course-unsupervised-checks-04",
+    "scoringRecord": {
+      "prompt": "You cut a dendrogram at a higher distance threshold. What happens?",
+      "options": [
+        {
+          "id": "a",
+          "text": "More clusters"
+        },
+        {
+          "id": "b",
+          "text": "Fewer clusters"
+        },
+        {
+          "id": "c",
+          "text": "Same number"
+        },
+        {
+          "id": "d",
+          "text": "Only leaf ordering changes"
+        }
+      ],
+      "correctOptionId": "b",
+      "type": "choice",
+      "unscored": true
+    }
+  }
+]

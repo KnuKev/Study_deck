@@ -27,7 +27,7 @@ test('every prior IN3050 question retains its original scoring record for saved 
   }
   // A corrected source issue must not silently re-score an old session.
   const old = QUESTION_INDEX.get('in3050-original-final-2025-1-al')!
-  const reviewed = QUESTIONS.find(q => q.supersedes === old.id)!
+  const reviewed = ALL_QUESTIONS.find(q => q.supersedes === old.id)!
   assert(old.retired && !old.unscored && reviewed.unscored)
   const session = { ...createSession({ courseId: 'IN3050', mode: 'practice', questionIds: [old.id], durationMinutes: null }, 1000), answers: { [old.id]: old.correctOptionId } }
   assert.equal(summarizeSession(session, ALL_QUESTIONS, 2000).percentage, 100)
@@ -37,7 +37,7 @@ test('every prior IN3050 question retains its original scoring record for saved 
 test('all 61 newly transcribed course questions preserve their reviewed source options and order', () => {
   assert.equal(distributed.length, 61)
   for (const fixture of distributed) {
-    const q = QUESTIONS.find(q => q.id === fixture.id)!
+    const q = QUESTION_INDEX.get(fixture.id)!
     assert(q?.instructorOriginal && q.handoutSet, fixture.id)
     assert.equal(q.prompt, fixture.prompt)
     assert.deepEqual(q.options, fixture.options)

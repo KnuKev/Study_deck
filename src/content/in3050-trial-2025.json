@@ -810,7 +810,7 @@
     "practiceKey": "in3050-exact-7a9307e3498e6247"
   },
   {
-    "id": "in3050-original-trial-2025-22",
+    "id": "in3050-original-trial-2025-22-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-perceptron-regression",
     "type": "choice",
@@ -831,10 +831,14 @@
       {
         "id": "d",
         "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+      },
+      {
+        "id": "e",
+        "text": "Thresholding one affine score gives a linear decision boundary, which cannot separate the XOR classes."
       }
     ],
-    "correctOptionId": "c",
-    "explanation": "Source issue: C is the intended answer, but a step activation is nonlinear. The actual limitation is that a single perceptron thresholds one affine score, giving a linear decision boundary. A hidden layer with nonlinear activations can represent XOR. No option states this accurately, so this item is excluded from the score.",
+    "correctOptionId": "e",
+    "explanation": "A single perceptron predicts from a thresholded affine score, so its decision boundary is one hyperplane. XOR cannot be separated by one such boundary. Changing the learning rate or training longer cannot fix this representational limitation. A suitable hidden layer with nonlinear activations can represent XOR.",
     "difficulty": "medium",
     "source": "Part 1, question 22 · PDF page 5",
     "sourceRefs": [
@@ -845,8 +849,13 @@
     ],
     "trial2025": true,
     "originalExam": "trial-2025",
-    "unscored": true,
-    "practiceKey": "in3050-exact-c11940877cd0645f"
+    "practiceKey": "in3050-exact-c11940877cd0645f",
+    "supersedes": "in3050-original-trial-2025-22",
+    "aiAssessment": {
+      "note": "AI selects the added alternative E. A step activation is nonlinear, but a single perceptron still has a linear decision boundary.",
+      "changes": "Added alternative E because the original intended alternative C incorrectly suggests that the step activation is not nonlinear."
+    },
+    "sourceIssue": "The intended source answer incorrectly says that a step perceptron lacks a nonlinear activation."
   },
   {
     "id": "in3050-original-trial-2025-23",

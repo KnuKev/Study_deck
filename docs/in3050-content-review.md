@@ -1,5 +1,7 @@
 # IN3050 content review — 26 November 2026
 
+**27 November follow-up:** the 16 unscored source items described below now have separately versioned, scored AI assessments. See [AI-assessed answers](ai-assessed-answers.md) for current behavior and counts. The original review and its counts below describe the 26 November state.
+
 This review uses the professor’s announcement supplied in the chat and the local course resources. Lecture slides determine topic coverage; personal notes supply context and do not override the announcement. Original course files and personal-note documents remain outside this repository.
 
 ## What changed

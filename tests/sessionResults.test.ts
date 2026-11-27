@@ -9,6 +9,9 @@ import { deckQuestions } from '../src/decks.ts'
 import { saveProgress, loadProgress } from '../src/storage.ts'
 import type { Deck, Question, SessionMode } from '../src/model.ts'
 
+// Reconstruct the reported pre-review source selection from immutable old IDs.
+const historicalPool = () => getGroupSessionPool(QUESTIONS, 'all', true).map(q => q.aiAssessment ? ALL_QUESTIONS.find(old => old.id === q.supersedes)! : q)
+
 const wrong = (q: Question) => {
   const correct = q.correctOptionId.split(',')
   return [...correct.slice(1), q.options.find(option => !correct.includes(option.id))!.id].sort().join(',')
@@ -21,7 +24,7 @@ function attempt(questions: Question[], correctCount: number, incorrectCount: nu
 }
 
 test('the reported 84-question source session scores 10 of 19 valid answers, not 10 of 78', () => {
-  const pool = getGroupSessionPool(QUESTIONS, 'all', true)
+  const pool = historicalPool()
   assert.equal(pool.length, 84)
   const session = attempt(pool, 10, 9)
   const excluded = pool.find(q => q.unscored)!
@@ -49,7 +52,7 @@ test('10 of 20 scorable answers gives 50% in both courses and both session modes
 })
 
 test('unanswered and unscored items have neutral status and separate practice queues', () => {
-  const pool = getGroupSessionPool(QUESTIONS, 'all', true)
+  const pool = historicalPool()
   const session = attempt(pool, 1, 1)
   const excluded = pool.find(q => q.unscored)!
   session.answers[excluded.id] = excluded.correctOptionId
@@ -68,7 +71,7 @@ test('unanswered and unscored items have neutral status and separate practice qu
 })
 
 test('empty or exclusively unscored attempts have no topic scores and no errors', () => {
-  const pool = getGroupSessionPool(QUESTIONS, 'all', true)
+  const pool = historicalPool()
   const session = attempt(pool, 0, 0)
   for (const q of pool.filter(q => q.unscored)) session.answers[q.id] = q.correctOptionId
   const score = summarizeSession(session, pool)
@@ -83,7 +86,7 @@ test('empty or exclusively unscored attempts have no topic scores and no errors'
 test('saved answers survive reload and use the corrected denominator without a data migration', () => {
   const values = new Map<string, string>()
   Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: (key: string) => values.get(key) ?? null, setItem: (key: string, value: string) => values.set(key, value) } })
-  const session = attempt(getGroupSessionPool(QUESTIONS, 'all', true), 10, 10)
+  const session = attempt(historicalPool(), 10, 10)
   assert(saveProgress({ active: null, history: [session] }))
   const restored = loadProgress(ALL_QUESTIONS).history[0]!
   assert.deepEqual(restored, session)

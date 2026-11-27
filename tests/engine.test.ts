@@ -68,12 +68,12 @@ test('score uses submitted answers while unfinished questions remain neutral and
 })
 
 test('broken source items remain answerable but do not change scores or topic totals', () => {
-  const broken = QUESTIONS.find(question => question.unscored)!
+  const broken = { ...first, id: 'historical-unscored', unscored: true }
   const session = createSession({ courseId: 'IN3050', mode: 'practice', questionIds: [first.id, broken.id], durationMinutes: null }, 1000)
-  const correct = answerQuestion(session, first.id, first.correctOptionId, QUESTIONS, 1500)
-  const answered = answerQuestion(correct, broken.id, broken.options[0]!.id, QUESTIONS, 2000)
+  const correct = answerQuestion(session, first.id, first.correctOptionId, [...QUESTIONS, broken], 1500)
+  const answered = answerQuestion(correct, broken.id, broken.options[0]!.id, [...QUESTIONS, broken], 2000)
   for (const attempt of [correct, answered]) {
-    const summary = summarizeSession(attempt, QUESTIONS, 2500)
+    const summary = summarizeSession(attempt, [...QUESTIONS, broken], 2500)
     assert.equal(summary.total, 1)
     assert.equal(summary.unscored, 1)
     assert.equal(summary.correct, 1)
@@ -82,5 +82,5 @@ test('broken source items remain answerable but do not change scores or topic to
     assert.equal(summary.topics.reduce((sum, topic) => sum + topic.total, 0), 1)
   }
   const onlyBroken = createSession({ courseId: 'IN3050', mode: 'exam', questionIds: [broken.id], durationMinutes: null }, 1000)
-  assert.equal(summarizeSession(onlyBroken, QUESTIONS, 2000).total, 0)
+  assert.equal(summarizeSession(onlyBroken, [...QUESTIONS, broken], 2000).total, 0)
 })

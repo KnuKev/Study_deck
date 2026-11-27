@@ -38,11 +38,11 @@
     "practiceKey": "in3050-exact-fcb7021d94fa8f92"
   },
   {
-    "id": "in3050-original-final-2024-2",
+    "id": "in3050-original-final-2024-2-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-supervised-knn",
-    "type": "choice",
-    "prompt": "Which statement is true? (you may interpret “kind of” as “subset of”)",
+    "type": "multi",
+    "prompt": "Which statement is true? (you may interpret “kind of” as “subset of”) (Select TWO)",
     "options": [
       {
         "id": "a",
@@ -61,8 +61,8 @@
         "text": "Deep Learning is a kind of Machine Learning"
       }
     ],
-    "correctOptionId": "d",
-    "explanation": "Source issue: the paper asks for one true statement and marks D, but B and D are both true. Deep learning is a subset of machine learning, which is a subset of AI. This item is excluded from the score.",
+    "correctOptionId": "b,d",
+    "explanation": "Both B and D are true. The usual inclusion is deep learning ⊂ machine learning ⊂ AI. A and C reverse these subset relations. The original asks for one answer and marks D, even though B is also true.",
     "difficulty": "easy",
     "source": "Question 2 · page 1",
     "sourceRefs": [
@@ -73,8 +73,13 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true,
-    "practiceKey": "in3050-exact-1e88eef4daa3ee75"
+    "practiceKey": "in3050-exact-1e88eef4daa3ee75",
+    "supersedes": "in3050-original-final-2024-2",
+    "aiAssessment": {
+      "note": "AI selects B and D: machine learning is a subset of AI, and deep learning is a subset of machine learning.",
+      "changes": "Changed the single-answer question to Select TWO. The original alternatives are unchanged."
+    },
+    "sourceIssue": "The single-answer source has two true subset statements."
   },
   {
     "id": "in3050-original-final-2024-3",
@@ -595,7 +600,7 @@
     "practiceKey": "in3050-exact-bcac7c687a82cf27"
   },
   {
-    "id": "in3050-original-final-2024-15",
+    "id": "in3050-original-final-2024-15-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-perceptron-regression",
     "type": "choice",
@@ -616,10 +621,14 @@
       {
         "id": "d",
         "text": "The learning rate in a perceptron is too low to converge on non-linear patterns."
+      },
+      {
+        "id": "e",
+        "text": "Thresholding one affine score gives a linear decision boundary, which cannot separate the XOR classes."
       }
     ],
-    "correctOptionId": "c",
-    "explanation": "Source issue: C is the intended answer, but the wording is misleading: a step activation is already nonlinear. The limitation is that thresholding a single affine score produces a linear decision boundary. XOR needs a nonlinear boundary, obtainable using a suitable hidden layer. This item is excluded from the score.",
+    "correctOptionId": "e",
+    "explanation": "A single perceptron predicts from a thresholded affine score, so its decision boundary is one hyperplane. XOR cannot be separated by one such boundary. Changing the learning rate or training longer cannot fix this representational limitation. A suitable hidden layer with nonlinear activations can represent XOR.",
     "difficulty": "medium",
     "source": "Question 15 · page 4",
     "sourceRefs": [
@@ -630,8 +639,13 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true,
-    "practiceKey": "in3050-exact-d2ca0d509e77f2c8"
+    "practiceKey": "in3050-exact-d2ca0d509e77f2c8",
+    "supersedes": "in3050-original-final-2024-15",
+    "aiAssessment": {
+      "note": "AI selects the added alternative E. A step activation is nonlinear, but a single perceptron still has a linear decision boundary.",
+      "changes": "Added alternative E because the original intended alternative C incorrectly suggests that the step activation is not nonlinear."
+    },
+    "sourceIssue": "The intended source answer misleadingly treats the step activation as lacking nonlinearity."
   },
   {
     "id": "in3050-original-final-2024-16",
@@ -1270,11 +1284,11 @@
     "practiceKey": "in3050-exact-6c2b8036693ca191"
   },
   {
-    "id": "in3050-original-final-2024-32",
+    "id": "in3050-original-final-2024-32-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-evolutionary-applications",
     "type": "choice",
-    "prompt": "If an evolutionary algorithm applies fitness sharing with a niche size 𝜎_share=2, and three individuals with fitness values [9, 8, 7] are located within a distance less than 𝜎_share, calculate the shared fitness for the individual with fitness 8. Assume sharing function sh(d)=1−d/𝜎_share.",
+    "prompt": "If an evolutionary algorithm applies fitness sharing with a niche size 𝜎_share=2, and three individuals with fitness values [9, 8, 7] are located within a distance less than 𝜎_share, calculate the shared fitness for the individual with fitness 8. Assume sharing function sh(d)=1−d/𝜎_share. For this version, assume both other individuals are at distance 1 from the individual with fitness 8, and include self-sharing.",
     "options": [
       {
         "id": "a",
@@ -1294,7 +1308,7 @@
       }
     ],
     "correctOptionId": "b",
-    "explanation": "Source issue: the distances are not specified, so the shared fitness cannot be uniquely determined. The paper marks B (4), which follows if both neighbor distances are 1 and self-sharing is included: \\(8/(1+0.5+0.5)=4\\). Merely stating that the neighbors are within distance 2 is insufficient. This item is excluded from the score.",
+    "explanation": "The sharing contributions are 1 for the individual itself and \\(1-1/2=0.5\\) for each neighbor. The shared fitness is \\(8/(1+0.5+0.5)=4\\). Raw neighbor fitness values do not enter this denominator. Without the added distances the original cannot determine a unique numeric value.",
     "difficulty": "hard",
     "source": "Question 32 · page 9",
     "sourceRefs": [
@@ -1305,8 +1319,13 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "unscored": true,
-    "practiceKey": "in3050-exact-977c4bf438a2766d"
+    "practiceKey": "in3050-exact-977c4bf438a2766d",
+    "supersedes": "in3050-original-final-2024-32",
+    "aiAssessment": {
+      "note": "AI selects B under the explicitly added distance and self-sharing assumptions.",
+      "changes": "Specified both missing neighbor distances as 1 and included self-sharing; alternatives are unchanged."
+    },
+    "sourceIssue": "The original omits the distances required for a numeric shared-fitness answer."
   },
   {
     "id": "in3050-original-final-2024-33",
@@ -1815,7 +1834,7 @@
     "practiceKey": "in3050-exact-df4caa9f8a15fde6"
   },
   {
-    "id": "in3050-original-final-2024-46-reviewed-2026",
+    "id": "in3050-original-final-2024-46-reviewed-2026-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-evaluation-generalization",
     "type": "choice",
@@ -1839,7 +1858,7 @@
       }
     ],
     "correctOptionId": "a",
-    "explanation": "A is the intended answer, but the margin is distance from the hyperplane to the nearest points, not arbitrary distance between support vectors. Points stay fixed and maximizing the margin does not guarantee lower generalization error. No option states the geometry precisely; this original is not scored.",
+    "explanation": "A is the closest available answer and agrees with the lecture solution. More precisely, a linear SVM adjusts a linear hyperplane to obtain a wide margin to the nearest training points, subject to its constraints and any soft-margin penalty. Training points do not move. A wider margin can support generalization, but does not guarantee lower test error. “Distance between support vectors” in A should be understood as the separation of the supporting margin hyperplanes, not arbitrary pairwise distances between fixed data points.",
     "difficulty": "hard",
     "source": "Question 46 · page 12",
     "sourceRefs": [
@@ -1850,10 +1869,12 @@
     ],
     "examYear": 2024,
     "originalExam": "final-2024",
-    "supersedes": "in3050-original-final-2024-46",
-    "unscored": true,
+    "supersedes": "in3050-original-final-2024-46-reviewed-2026",
     "sourceIssue": "The intended option describes the margin imprecisely.",
-    "practiceKey": "in3050-exact-c45b8233cc7f09b1"
+    "practiceKey": "in3050-exact-c45b8233cc7f09b1",
+    "aiAssessment": {
+      "note": "AI selects A as the intended best available answer, with the geometric wording caveat explained below."
+    }
   },
   {
     "id": "in3050-original-final-2024-47",
@@ -3116,7 +3137,7 @@
     "practiceKey": "in3050-exact-ad1b04f3d9574bf4"
   },
   {
-    "id": "in3050-original-final-2025-1-ab",
+    "id": "in3050-original-final-2025-1-ab-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-evolutionary-algorithms",
     "type": "multi",
@@ -3132,7 +3153,7 @@
       },
       {
         "id": "c",
-        "text": "Genetic Algorithms (GA) are generally effective in discrete optimization problems with a continuous fitness landscap."
+        "text": "Genetic algorithms can search discrete solution spaces without requiring derivatives of the fitness function."
       },
       {
         "id": "d",
@@ -3144,7 +3165,7 @@
       }
     ],
     "correctOptionId": "a,c",
-    "explanation": "Source issue: A is defensible, but the requested second statement is ambiguous. C describes a continuous fitness landscape for a discrete problem without defining what continuity means. Elitism can preserve good solutions, while representation-valid mutation and selection pressure depend on the problem. This item is excluded from the score.",
+    "explanation": "Elitism can retain good solutions that would otherwise be lost, so A is defensible; excessive elitism can still reduce diversity. C is true because a GA can evaluate candidate solutions without differentiating the fitness function. Arbitrary city replacement can invalidate a TSP permutation. Rank selection is not inherently more prone to premature convergence, and stronger selection can worsen diversity loss when the population is trapped.",
     "difficulty": "hard",
     "source": "Question 1(ab) · page 15",
     "sourceRefs": [
@@ -3155,8 +3176,13 @@
     ],
     "examYear": 2025,
     "originalExam": "final-2025",
-    "unscored": true,
-    "practiceKey": "in3050-exact-79e27693179202ba"
+    "practiceKey": "in3050-exact-79e27693179202ba",
+    "supersedes": "in3050-original-final-2025-1-ab",
+    "aiAssessment": {
+      "note": "AI selects A and the clarified C.",
+      "changes": "Replaced the ambiguous reference to a continuous fitness landscape in alternative C with a precise statement about derivative-free discrete search."
+    },
+    "sourceIssue": "The original alternative C uses undefined continuity for a discrete fitness landscape."
   },
   {
     "id": "in3050-original-final-2025-1-ac",
@@ -3521,11 +3547,11 @@
     "practiceKey": "in3050-exact-eacbd5e6b21682b3"
   },
   {
-    "id": "in3050-original-final-2025-1-al-reviewed-2026",
+    "id": "in3050-original-final-2025-1-al-reviewed-2026-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-regularization-ensembles",
     "type": "choice",
-    "prompt": "In Ridge regression, the regularization term added to the loss is 2 times the sum of squared feature weights (the bias term is not penalized). Suppose λ = 0.5 and the learned weights are w = [ w 0 , w 1 , w 2 , w 3, ] = [1, 2, −1, 3], where w 0 is the bias. What is the value of the Ridge penalty term added to the loss?",
+    "prompt": "In Ridge regression, the regularization term added to the loss is λ times the sum of squared feature weights (the bias term is not penalized). Suppose λ = 0.5 and the learned weights are w = [ w 0 , w 1 , w 2 , w 3, ] = [1, 2, −1, 3], where w 0 is the bias. What is the value of the Ridge penalty term added to the loss?",
     "options": [
       {
         "id": "a",
@@ -3545,7 +3571,7 @@
       }
     ],
     "correctOptionId": "c",
-    "explanation": "The original says “2 times” the squared weights, but supplies λ=0.5 and no matching answer for 2×14=28. The options 7 and 3.5 correspond to λ and λ/2 conventions. The printed problem does not identify one consistently, so it is not scored.",
+    "explanation": "Exclude the bias and sum the squared feature weights: \\(2^2+(-1)^2+3^2=14\\). With the stated penalty \\(\\lambda\\sum_jw_j^2\\) and \\(\\lambda=0.5\\), the added penalty is 7. A λ/2 convention would give 3.5; the original printed coefficient 2 would give 28. This version explicitly fixes the convention instead of mixing them.",
     "difficulty": "hard",
     "source": "Question 1(al) · page 21",
     "sourceRefs": [
@@ -3556,10 +3582,13 @@
     ],
     "examYear": 2025,
     "originalExam": "final-2025",
-    "supersedes": "in3050-original-final-2025-1-al",
-    "unscored": true,
+    "supersedes": "in3050-original-final-2025-1-al-reviewed-2026",
     "sourceIssue": "The stated penalty factor is inconsistent with the supplied alternatives.",
-    "practiceKey": "in3050-exact-1d93fd3b6f41f7d0"
+    "practiceKey": "in3050-exact-1d93fd3b6f41f7d0",
+    "aiAssessment": {
+      "note": "AI selects C using the explicitly corrected λ convention in this version.",
+      "changes": "Replaced the printed “2 times” with “λ times”. This version uses λΣw², not (λ/2)Σw²; original alternatives are unchanged."
+    }
   },
   {
     "id": "in3050-original-final-2025-1-am",
@@ -3600,11 +3629,11 @@
     "practiceKey": "in3050-exact-040f0ea17d036b7c"
   },
   {
-    "id": "in3050-original-final-2025-1-an-reviewed-2026",
+    "id": "in3050-original-final-2025-1-an-reviewed-2026-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-unsupervised-learning",
     "type": "choice",
-    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will:",
+    "prompt": "You have a dendrogram from average linkage. Cutting the tree at a higher distance threshold will: Assume the higher cut crosses at least one merge height.",
     "options": [
       {
         "id": "a",
@@ -3624,7 +3653,7 @@
       }
     ],
     "correctOptionId": "c",
-    "explanation": "A higher cut can reduce the cluster count only if it crosses a merge height. It can leave the count unchanged within a gap. Because both are possible and the source requests a single answer, this original is not scored.",
+    "explanation": "Moving the cut upward across a merge joins clusters that were separate at the lower cut, so the number of clusters decreases. Raising the threshold within a gap between merge heights leaves the count unchanged. It never increases the count in this agglomerative dendrogram. The added condition makes the intended answer unambiguous.",
     "difficulty": "medium",
     "source": "Question 1(an) · page 22",
     "sourceRefs": [
@@ -3635,10 +3664,13 @@
     ],
     "examYear": 2025,
     "originalExam": "final-2025",
-    "supersedes": "in3050-original-final-2025-1-an",
-    "unscored": true,
+    "supersedes": "in3050-original-final-2025-1-an-reviewed-2026",
     "sourceIssue": "The cut is not specified to cross a merge height.",
-    "practiceKey": "in3050-exact-2bfdb8e93b199808"
+    "practiceKey": "in3050-exact-2bfdb8e93b199808",
+    "aiAssessment": {
+      "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+      "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+    }
   },
   {
     "id": "in3050-original-final-2025-1-ao",
@@ -4150,7 +4182,7 @@
     "practiceKey": "in3050-exact-47b3dcc5aef13dd0"
   },
   {
-    "id": "in3050-original-final-2025-2-a",
+    "id": "in3050-original-final-2025-2-a-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-logistic-regression",
     "type": "choice",
@@ -4171,10 +4203,14 @@
       {
         "id": "d",
         "text": "np.mean(T*np.log(Y) - (1-T)*np.log(1-Y))"
+      },
+      {
+        "id": "e",
+        "text": "-np.mean(np.sum(T * np.log(Y), axis=1))"
       }
     ],
-    "correctOptionId": "c",
-    "explanation": "Source issue: no option gives the standard categorical cross-entropy loss. C has the intended log-likelihood term but omits the minus sign; its mean also averages over classes. With one-hot targets and examples in rows, use \\(-\\operatorname{mean}_i\\sum_c T_{ic}\\log Y_{ic}\\), or -np.mean(np.sum(T * np.log(Y), axis=1)). This item is excluded from the score.",
+    "correctOptionId": "e",
+    "explanation": "For one-hot targets, categorical cross-entropy is \\(-\\frac{1}{N}\\sum_i\\sum_c T_{ic}\\log Y_{ic}\\). Sum over classes for each sample, then average the negative log-likelihood over samples. The original intended expression has the wrong sign for a minimized loss. In numerical implementations, use stable log-softmax or clip probabilities to avoid log(0).",
     "difficulty": "hard",
     "source": "Question 2(a) · page 28",
     "sourceRefs": [
@@ -4186,8 +4222,13 @@
     "examYear": 2025,
     "codeOptions": true,
     "originalExam": "final-2025",
-    "unscored": true,
-    "practiceKey": "in3050-exact-031d679d93a36975"
+    "practiceKey": "in3050-exact-031d679d93a36975",
+    "supersedes": "in3050-original-final-2025-2-a",
+    "aiAssessment": {
+      "note": "AI selects the added alternative E: the mean negative log probability of the true class.",
+      "changes": "Added alternative E with the missing minus sign and the sum over classes. Samples are rows, classes are columns, and log probabilities are assumed finite."
+    },
+    "sourceIssue": "The original intended categorical loss omits the minus sign."
   },
   {
     "id": "in3050-original-final-2025-2-b",
@@ -4230,7 +4271,7 @@
     "practiceKey": "in3050-exact-6e6f06fc8c60cd9f"
   },
   {
-    "id": "in3050-original-final-2025-2-c",
+    "id": "in3050-original-final-2025-2-c-ai-assessed-2026",
     "courseId": "IN3050",
     "topicId": "ai-unsupervised-learning",
     "type": "choice",
@@ -4251,10 +4292,14 @@
       {
         "id": "d",
         "text": "Nothing is missing; the code is already correct."
+      },
+      {
+        "id": "e",
+        "text": "Y = X - X.mean(axis=0)"
       }
     ],
-    "correctOptionId": "a",
-    "explanation": "Source issue: the snippet uses Y without defining it. A centers X, which is the intended PCA preprocessing, but still leaves Y undefined. The missing line should be Y = X - X.mean(axis=0), or the later calculation should consistently use centered X. None of the original options fully repairs the snippet, so this item is excluded from the score.",
+    "correctOptionId": "e",
+    "explanation": "The columns of X are features. Subtracting each column mean centers the features, and assigning the result to Y defines the variable used in Y.T @ Y. This scatter matrix has the same eigenvectors as the covariance matrix up to its positive scaling factor. Original alternative A only changes X, so Y would remain undefined. PCA needs centering here; unit-variance scaling is a separate modeling choice.",
     "difficulty": "hard",
     "source": "Question 2(c) · page 30",
     "sourceRefs": [
@@ -4265,10 +4310,15 @@
     ],
     "examYear": 2025,
     "code": "import numpy as np\n\n# Create a small toy data set with 100 samples and 2 features\nfrom random import normalvariate as rnorm\nx = [rnorm(2,0.8) for e in range(100)]\ny = [x[e] + rnorm(0,0.8) for e in range(100)]\nX = np.transpose(np.array([x,y]))\n\n# TODO: missing step here\n\n# Calculate weight vector w\nZ = np.transpose(Y) @ Y\neigenvalues, eigenvectors = np.linalg.eig(Z)\nw = eigenvectors[:, np.argmax(eigenvalues)]",
-    "codeOptions": false,
+    "codeOptions": true,
     "originalExam": "final-2025",
-    "unscored": true,
-    "practiceKey": "in3050-exact-04636c8159acc128"
+    "practiceKey": "in3050-exact-04636c8159acc128",
+    "supersedes": "in3050-original-final-2025-2-c",
+    "aiAssessment": {
+      "note": "AI selects the added alternative E, which both centers each feature and defines the Y used below.",
+      "changes": "Added alternative E. The original code and original alternative texts are unchanged."
+    },
+    "sourceIssue": "The code uses Y without defining it, and none of the original options defines Y."
   },
   {
     "id": "in3050-original-final-2025-2-d",

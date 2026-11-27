@@ -666,3 +666,6 @@ body:has(.topic-summary-dialog[open]) { overflow: hidden; }
 .guided-review p, .guided-review li { margin-top: 12px; font-size: 12px; line-height: 1.7; white-space: pre-line; }
 .guided-review ul { padding-left: 20px; }
 .question-after-code { font-size: 15px; font-weight: 500; }
+
+.ai-assessment { margin-block: 16px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-muted); }
+.ai-assessment p { margin: 6px 0 0; }

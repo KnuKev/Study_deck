@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { QUESTIONS } from '../src/data.ts'
+import { ALL_QUESTIONS, QUESTIONS } from '../src/data.ts'
 import { createHash } from 'node:crypto'
 import optionFixtures from './fixtures/past-exam-options.json' with { type: 'json' }
 import { createSession } from '../src/engine.ts'
@@ -40,10 +40,17 @@ test('original options match the reviewed source transcription, including duplic
   const pool = getPastExamPool(QUESTIONS, 'all')
   assert.equal(optionFixtures.length, pool.length)
   for (const fixture of optionFixtures) {
-    const question = pool.find(item => (item.supersedes ?? item.id) === fixture.id)!
+    const question = pool.find(item => {
+      let source = item
+      while (source.supersedes) source = ALL_QUESTIONS.find(q => q.id === source.supersedes)!
+      return source.id === fixture.id
+    })!
     assert(question, fixture.id)
     assert.equal(question.originalExam, fixture.paper)
-    const texts = question.options.map(option => option.text)
+    // Source transcription is immutable, even if the current practice version is adapted.
+    const source = ALL_QUESTIONS.find(q => q.id === fixture.id)!
+    const texts = source.options.map(option => option.text)
+    if (JSON.stringify(question.options) !== JSON.stringify(source.options)) assert(question.aiAssessment?.changes, question.id)
     assert.equal(createHash('sha256').update(JSON.stringify(texts)).digest('hex'), fixture.optionsSha256, fixture.id)
     assert.deepEqual(getOrderedOptions(question, 'session-a'), question.options)
     assert.deepEqual(getOrderedOptions(question, 'session-b'), question.options)

@@ -1,0 +1,114 @@
+[
+  {
+    "previousId": "in3050-original-final-2024-2",
+    "id": "in3050-original-final-2024-2-ai-assessed-2026",
+    "key": "b,d",
+    "note": "AI selects B and D: machine learning is a subset of AI, and deep learning is a subset of machine learning.",
+    "changes": "Changed the single-answer question to Select TWO. The original alternatives are unchanged."
+  },
+  {
+    "previousId": "in3050-original-final-2024-15",
+    "id": "in3050-original-final-2024-15-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added alternative E. A step activation is nonlinear, but a single perceptron still has a linear decision boundary.",
+    "changes": "Added alternative E because the original intended alternative C incorrectly suggests that the step activation is not nonlinear."
+  },
+  {
+    "previousId": "in3050-original-final-2024-32",
+    "id": "in3050-original-final-2024-32-ai-assessed-2026",
+    "key": "b",
+    "note": "AI selects B under the explicitly added distance and self-sharing assumptions.",
+    "changes": "Specified both missing neighbor distances as 1 and included self-sharing; alternatives are unchanged."
+  },
+  {
+    "previousId": "in3050-original-final-2024-46-reviewed-2026",
+    "id": "in3050-original-final-2024-46-reviewed-2026-ai-assessed-2026",
+    "key": "a",
+    "note": "AI selects A as the intended best available answer, with the geometric wording caveat explained below.",
+    "changes": null
+  },
+  {
+    "previousId": "in3050-original-final-2025-1-ab",
+    "id": "in3050-original-final-2025-1-ab-ai-assessed-2026",
+    "key": "a,c",
+    "note": "AI selects A and the clarified C.",
+    "changes": "Replaced the ambiguous reference to a continuous fitness landscape in alternative C with a precise statement about derivative-free discrete search."
+  },
+  {
+    "previousId": "in3050-original-final-2025-1-al-reviewed-2026",
+    "id": "in3050-original-final-2025-1-al-reviewed-2026-ai-assessed-2026",
+    "key": "c",
+    "note": "AI selects C using the explicitly corrected λ convention in this version.",
+    "changes": "Replaced the printed “2 times” with “λ times”. This version uses λΣw², not (λ/2)Σw²; original alternatives are unchanged."
+  },
+  {
+    "previousId": "in3050-original-final-2025-1-an-reviewed-2026",
+    "id": "in3050-original-final-2025-1-an-reviewed-2026-ai-assessed-2026",
+    "key": "c",
+    "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+    "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+  },
+  {
+    "previousId": "in3050-original-final-2025-2-a",
+    "id": "in3050-original-final-2025-2-a-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added alternative E: the mean negative log probability of the true class.",
+    "changes": "Added alternative E with the missing minus sign and the sum over classes. Samples are rows, classes are columns, and log probabilities are assumed finite."
+  },
+  {
+    "previousId": "in3050-original-final-2025-2-c",
+    "id": "in3050-original-final-2025-2-c-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added alternative E, which both centers each feature and defines the Y used below.",
+    "changes": "Added alternative E. The original code and original alternative texts are unchanged."
+  },
+  {
+    "previousId": "in3050-original-trial-2025-22",
+    "id": "in3050-original-trial-2025-22-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added alternative E. A step activation is nonlinear, but a single perceptron still has a linear decision boundary.",
+    "changes": "Added alternative E because the original intended alternative C incorrectly suggests that the step activation is not nonlinear."
+  },
+  {
+    "previousId": "in3050-course-sample-2026-01",
+    "id": "in3050-course-sample-2026-01-ai-assessed-2026",
+    "key": "a",
+    "note": "AI selects A from the displayed alternatives; the solution slide uses an inconsistent letter order.",
+    "changes": null
+  },
+  {
+    "previousId": "in3050-course-sample-2026-11",
+    "id": "in3050-course-sample-2026-11-ai-assessed-2026",
+    "key": "a",
+    "note": "AI selects A as the intended best available answer, with the geometric wording caveat explained below.",
+    "changes": null
+  },
+  {
+    "previousId": "in3050-course-sample-2026-13",
+    "id": "in3050-course-sample-2026-13-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added alternative E: the mean negative log probability of the true class.",
+    "changes": "Added alternative E with the missing minus sign and the sum over classes. Samples are rows, classes are columns, and log probabilities are assumed finite."
+  },
+  {
+    "previousId": "in3050-course-evaluation-slides-55",
+    "id": "in3050-course-evaluation-slides-55-ai-assessed-2026",
+    "key": "e",
+    "note": "AI selects the added precision–recall pair E, calculated from the counts in the question.",
+    "changes": "Added a paired answer because the stem asks for two metrics but every original alternative is a single number."
+  },
+  {
+    "previousId": "in3050-course-unsupervised-slides-45",
+    "id": "in3050-course-unsupervised-slides-45-ai-assessed-2026",
+    "key": "b",
+    "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+    "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+  },
+  {
+    "previousId": "in3050-course-unsupervised-checks-04",
+    "id": "in3050-course-unsupervised-checks-04-ai-assessed-2026",
+    "key": "b",
+    "note": "AI selects fewer clusters under the explicitly added merge-crossing assumption.",
+    "changes": "Specified that the higher cut crosses at least one merge height; alternatives are unchanged."
+  }
+]

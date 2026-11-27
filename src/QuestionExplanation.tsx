@@ -5,6 +5,7 @@ import QuestionIllustrations from './QuestionIllustrations'
 export default function QuestionExplanation({ question }: { question: Question }) {
   const review = question.guidedReview
   return <>
+    {question.aiAssessment && <div className="ai-assessment"><strong>AI-assessed answer</strong><p>{question.aiAssessment.note}</p>{question.aiAssessment.changes && <p><strong>Adaptation:</strong> {question.aiAssessment.changes}</p>}</div>}
     {question.adaptationNote && <p className="small-copy">{question.adaptationNote}</p>}
     {question.sourceIssue && <p><strong>Source issue:</strong> {question.sourceIssue}</p>}
     {question.scopeNote && <p className="small-copy">{question.scopeNote}</p>}

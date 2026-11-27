@@ -3,13 +3,13 @@ import assert from 'node:assert/strict'
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Results from '../src/Results.tsx'
-import { QUESTIONS } from '../src/data.ts'
+import { QUESTIONS, ALL_QUESTIONS } from '../src/data.ts'
 import { createSession, summarizeSession } from '../src/engine.ts'
 import { getGroupSessionPool } from '../src/groupSession.ts'
 
 const noop = () => {}
 test('results graphs and averages exclude sessions with no scored answers and count only graded answers', () => {
-  const pool = getGroupSessionPool(QUESTIONS, 'all', true)
+  const pool = getGroupSessionPool(QUESTIONS, 'all', true).map(q => q.aiAssessment ? ALL_QUESTIONS.find(old => old.id === q.supersedes)! : q)
   const scored = pool.filter(q => !q.unscored)
   const base = createSession({ courseId: 'IN3050', mode: 'practice', questionIds: pool.map(q => q.id), durationMinutes: null }, 1000)
   const session = { ...base, finishedAt: 2000, endReason: 'manual' as const, answers: Object.fromEntries(scored.slice(0, 20).map(q => [q.id, q.correctOptionId])) }

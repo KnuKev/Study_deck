@@ -62,6 +62,8 @@ export interface Question {
   retired?: boolean
   originalExam?: 'final-2024' | 'final-2025' | 'trial-2025'
   unscored?: boolean
+  // AI-selected practice key, with any departure from the source made explicit.
+  aiAssessment?: { note: string; changes?: string }
   examYear?: ExamYear
   trial2025?: boolean
   writtenAdaptation?: boolean
